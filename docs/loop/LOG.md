@@ -848,3 +848,11 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
 - Suchintention: Nachbarn-Anlaufstellen mit „Lärmprotokoll“ und Hinweis, wo Ruhezeiten verbindlich stehen (ohne
   Regeln zu nennen); eigene Meta für „Nachbar zu laut“; Chef-Tool-Titel „Überlastung beim Chef ansprechen: Was sagen?“
   (trennt vom Ratgeber). Zusätzliche Quellen: Rosenberg (Junfermann), Daminger 2019 (DOI per Crossref geprüft), FES.
+
+### Cloudflare-Proxy (Punkt 3) – Vorbereitung 2026-11-29
+- Datenschutzerklärung: neuer Abschnitt „Auslieferung und Schutz über Cloudflare“ (Verbindungsdaten, Art. 6 Abs. 1
+  lit. f, USA-Übermittlung, EU-US DPF – bestätigt in Cloudflares Datenschutzerklärung, mögliches Sicherheits-Cookie
+  nach § 25 Abs. 2 TDDDG), Kurzfassung angepasst, Stand 29. November 2026. Schalter `CF_PROXY_ENABLED` in
+  `src/config/site.ts` (bei Rückkehr zu „DNS only“ auf false).
+- Einstellungen in Cloudflare (durch den Betreiber): Proxy an, SSL „Full“, Always Use HTTPS, Transform Rule mit
+  Sicherheits-Headern, KI-Crawler-Blockade und Bot Fight Mode aus.

@@ -1,13 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { ADS_ENABLED, OPERATOR, GA_ENABLED, CF_ANALYTICS_ENABLED, CONSENT_KEY } from '../config/site';
+import { ADS_ENABLED, OPERATOR, GA_ENABLED, CF_ANALYTICS_ENABLED, CF_PROXY_ENABLED, CONSENT_KEY } from '../config/site';
 
-const stand = '22. Oktober 2026';
+const stand = '29. November 2026';
 
 // Abschnittsnummern zentral vergeben – bedingt gerenderte Abschnitte erzeugen sonst Lücken/Doppelungen.
 const ABSCHNITTE = [
   'verantwortlicher',
   'hosting',
+  ...(CF_PROXY_ENABLED ? ['cdn'] : []),
   'funktionen',
   ...(CF_ANALYTICS_ENABLED ? ['cfAnalytics'] : []),
   ...(GA_ENABLED ? ['ga'] : []),
@@ -53,8 +54,8 @@ const nr = (k: string) => ABSCHNITTE.indexOf(k) + 1;
         {!CF_ANALYTICS_ENABLED && !GA_ENABLED && !ADS_ENABLED && (
           <li><strong>Keine Cookies, keine Analyse, keine Werbung.</strong> Wir setzen derzeit nichts davon ein.</li>
         )}
-        <li><strong>Technisch nötige Verbindungsdaten</strong> verarbeitet nur unser Hoster GitHub, um die Seiten
-          auszuliefern. Wir selbst sehen diese Daten nicht.</li>
+        <li><strong>Technisch nötige Verbindungsdaten</strong> verarbeiten nur unser Hoster GitHub{CF_PROXY_ENABLED && ' und unser Netzwerkdienstleister Cloudflare'}, um die Seiten
+          sicher auszuliefern. Wir selbst sehen diese Daten nicht.</li>
       </ul>
     </section>
 
@@ -86,6 +87,26 @@ const nr = (k: string) => ABSCHNITTE.indexOf(k) + 1;
       {' '}<a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">Datenschutzerklärung</a>.
       Wir selbst haben keinen Zugriff auf diese Protokolldaten und werten sie nicht aus.
     </p>
+
+    {CF_PROXY_ENABLED && (
+      <>
+        <h2>{nr('cdn')}. Auslieferung und Schutz über Cloudflare</h2>
+        <p>
+          Zwischen deinem Browser und GitHub Pages ist der Dienst Cloudflare geschaltet, angeboten von der Cloudflare, Inc.,
+          101 Townsend St., San Francisco, CA 94107, USA. Cloudflare leitet die Seitenaufrufe weiter, hält Kopien der Seiten
+          zwischen, verschlüsselt die Verbindung und schützt die Website vor Überlastung und Angriffen. Dabei verarbeitet
+          Cloudflare technisch notwendige Verbindungsdaten, insbesondere deine IP-Adresse, die aufgerufene Adresse, Datum und
+          Uhrzeit sowie Browser- und Geräteinformationen. Rechtsgrundlage ist unser berechtigtes Interesse an einer
+          sicheren, schnellen und zuverlässigen Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO).
+        </p>
+        <p>
+          Eine Übermittlung in die USA ist möglich. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert. Erkennt
+          Cloudflare ungewöhnliche Zugriffe, kann im Einzelfall eine Sicherheitsprüfung mit einem technisch notwendigen Cookie
+          erfolgen (§ 25 Abs. 2 TDDDG). Wir selbst haben keinen Zugriff auf diese Verbindungsdaten und werten sie nicht aus.
+          Mehr: <a href="https://www.cloudflare.com/de-de/privacypolicy/" rel="noopener noreferrer">Datenschutzerklärung von Cloudflare</a>.
+        </p>
+      </>
+    )}
 
     <h2>{nr('funktionen')}. Übungen, Tests, Baukasten, Suche, Kopieren und Teilen</h2>
     <p>

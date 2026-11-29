@@ -50,5 +50,11 @@ export const GA_ENABLED = GA_ID !== '';
 export const CF_ANALYTICS_TOKEN = /^[a-f0-9]{32}$/.test(rawCf) ? rawCf : '';
 export const CF_ANALYTICS_ENABLED = CF_ANALYTICS_TOKEN !== '';
 
+/**
+ * Cloudflare als Proxy/CDN vor GitHub Pages (orange Wolke im DNS, seit 2026-11-29).
+ * Steuert den Abschnitt in der Datenschutzerklärung – bei Rückkehr zu „DNS only“ auf false setzen.
+ */
+export const CF_PROXY_ENABLED = true;
+
 /** Schlüssel im localStorage, unter dem die GA-Einwilligung gespeichert wird. */
 export const CONSENT_KEY = 'kl-consent-ga';
