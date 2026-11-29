@@ -12,6 +12,7 @@ export default {
   sections: [
     {
       heading: 'Die drei Rollen im Drama-Dreieck',
+      figure: { src: '/img/drama-dreieck.svg', alt: 'Schaubild: Dreieck mit den Rollen Verfolger und Retter oben sowie Opfer unten; die Beteiligten wechseln zwischen den Rollen.', caption: 'Das Drama-Dreieck nach Stephen B. Karpman.', width: 640, height: 400 },
       paragraphs: [
         'Karpman beschreibt drei Rollen, die in eingefahrenen Konflikten immer wieder auftauchen. Es sind Rollen, keine Charaktereigenschaften: Dieselbe Person kann im Lauf eines Gesprächs alle drei einnehmen.',
       ],

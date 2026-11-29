@@ -43,3 +43,25 @@ export const helplineSources = [
   { name: 'Hilfetelefon „Gewalt an Männern“', detail: '0800 1239900 – Mo–Do 8–20 Uhr, Fr 8–15 Uhr', url: 'https://www.maennerhilfetelefon.de/' },
   { name: 'WEISSER RING Opfer-Telefon', detail: '116 006 – täglich 7–22 Uhr', url: 'https://weisser-ring.de/hilfe-fuer-opfer/opfer-telefon' },
 ];
+
+// Belege für Themen-Artikel, die Definitionen oder Fakten nennen. Themen ohne Eintrag zeigen keinen Quellenblock
+// (sie stützen sich auf die verlinkten Methoden). Geprüft am TOPIC_CHECKED.
+export const TOPIC_CHECKED = '2026-11-29';
+export const topicSources = {
+  'mediation-einfach-erklaert': [
+    { text: 'Mediationsgesetz (MediationsG), § 1 Begriffsbestimmungen – Mediation als vertrauliches und strukturiertes Verfahren, freiwillig und eigenverantwortlich', url: 'https://www.gesetze-im-internet.de/mediationsg/__1.html' },
+  ],
+  'konfliktarten': [
+    { text: 'Friedrich Glasl: Konfliktmanagement. Ein Handbuch für Führung, Beratung und Mediation. Haupt Verlag (mehrere Auflagen) – heiße und kalte Konflikte', url: 'https://haupt.ch/konfliktmanagement/2329783258083841' },
+    { text: 'Kenneth W. Thomas, Ralph H. Kilmann: Thomas-Kilmann Conflict Mode Instrument (1974) – fünf Konfliktstile' },
+  ],
+  'mobbing-am-arbeitsplatz': [
+    { text: 'Wikipedia: Mobbing – Begriff, Merkmale und Abgrenzung', url: 'https://de.wikipedia.org/wiki/Mobbing' },
+  ],
+  'mental-load': [
+    { text: 'Wikipedia: Mental Load – Begriff und Abgrenzung zur Care-Arbeit', url: 'https://de.wikipedia.org/wiki/Mental_Load' },
+  ],
+  'ghosting': [
+    { text: 'Wikipedia: Ghosting (Beziehung) – Begriff und Verbreitung', url: 'https://de.wikipedia.org/wiki/Ghosting_(Beziehung)' },
+  ],
+};

@@ -825,3 +825,11 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
   Kennzeichnung, z. B. „Ratgeber · Partner:in“), Daten in `src/data/og-pages.js`. `BaseLayout` nutzt automatisch das
   Bild der Seite; Article-`image` und `primaryImageOfPage` (Tool-Seiten) verweisen darauf. PNGs werden nicht
   eingecheckt (≈ 5 MB im Build). `sharp` jetzt direkte Dev-Abhängigkeit.
+
+### Schaubilder, Quellen, Überschriften
+- **4 Schaubilder** (SVG im Markendesign, mit Alt-Text und Bildunterschrift; neue `figure`-Option in der Vorlage):
+  GFK-Schritte, Vier-Ohren-Modell, Glasl-Treppe (3 Ebenen), Drama-Dreieck. Erste Bildinhalte der Seite überhaupt.
+- **Quellen für Themen** (`topicSources`, geprüft 2026-11-29): Mediation (MediationsG § 1), Konfliktarten (Glasl,
+  Thomas-Kilmann 1974), Mobbing, Mental Load, Ghosting (Wikipedia). Themen ohne Einzelquelle zeigen keinen Block.
+- **Ratgeber-Überschriften für alle Bereiche:** Mechanismus auf Dateien je Bereich verteilt
+  (`src/data/ratgeber-headings/<bereich>.js`), damit parallel geschrieben werden kann.

@@ -1,0 +1,51 @@
+// Eigene Ratgeber-Überschriften für den Bereich „schwiegereltern“ (Format: siehe src/data/ratgeber-headings.js).
+export default {
+  'schwiegereltern/schwiegermutter-kritisiert': {
+    situation: 'Spitzen in Nebensätzen: Wie Kritik von Schwiegereltern klingt',
+    causes: 'Alte Rolle, Verlustangst, Schweigen: Woher die Kritik kommt',
+    mistakes: 'Überanpassung, Alleingang, Gegenkritik: Was dich zermürbt',
+    strategy: 'Als Paar absprechen, gelassen bleiben, ruhig wiederholen',
+    examples: 'Vergleich mit der Ex, Sprüche zum Job, Blicke in der Küche',
+    help: 'Wann aus Kritik Abwertung wird und weniger Kontakt legitim ist',
+  },
+  'schwiegereltern/mischen-sich-in-erziehung-ein': {
+    situation: 'Schokolade, Fernsehen, späte Bettzeit: typische Reibungspunkte',
+    causes: 'Warum Großeltern eure Erziehungsregeln so leicht übergehen',
+    mistakes: 'Allein kämpfen, zu viele Regeln, Streit vor den Kindern',
+    strategy: 'Wenige Kernregeln, klare Rollen: So sprecht ihr die Großeltern an',
+    examples: 'Zeichentrick, Sprüche vor den Enkeln, Süßes: drei Familien',
+    help: 'Erziehungsberatung, Paarberatung und die Grenze beim Kindeswohl',
+  },
+  'schwiegereltern/kommen-unangemeldet': {
+    situation: 'Klingeln ohne Ankündigung, eigener Schlüssel, Sonntagspflicht',
+    causes: 'Was Schwiegereltern immer wieder vor eure Tür führt',
+    mistakes: 'Allein abgrenzen, Ausreden, Nachgeben: Warum Grenzen nicht halten',
+    strategy: 'Grenze plus Angebot: Besuche und Schlüssel gemeinsam regeln',
+    examples: 'Der alte Schlüssel, das Sonntagsessen, die Haustür: drei Paare',
+    help: 'Wann Beratung hilft und wann aus Nähe Kontrolle wird',
+  },
+  'schwiegereltern/partner-steht-nicht-hinter-mir': {
+    situation: 'Eine Spitze beim Besuch, Schweigen daneben: das bekannte Muster',
+    causes: 'Warum es so schwer ist, den eigenen Eltern zu widersprechen',
+    mistakes: 'Muttersöhnchen-Vorwurf, Ultimatum, Stellvertreterkampf',
+    strategy: 'Als Team auftreten: kleine, konkrete Bitten statt großer Appelle',
+    examples: 'Was Miriam, Tobias und Jana über Loyalität gelernt haben',
+    help: 'Paarberatung bei Loyalitätskonflikten, Schutz bei Kontrolle',
+  },
+  'schwiegereltern/feiertage-aufteilen': {
+    situation: 'Heiligabend hier, erster Feiertag dort: Weihnachten im Dauerstress',
+    causes: 'Tradition, eigene Familie, fehlender Plan: Woher der Streit kommt',
+    mistakes: 'Vorschnell zusagen, alle bedienen, Verantwortung abschieben',
+    strategy: 'Erst als Paar entscheiden, dann einen Plan für mehrere Jahre',
+    examples: 'Zu Hause feiern, Tage teilen, jährlich wechseln: drei Paare',
+    help: 'Wenn hinter dem Feiertagsstreit mehr steckt',
+  },
+  'schwiegereltern/mag-mich-nicht': {
+    situation: 'Kein Gruß, kein Name auf der Karte: Wie sich Ablehnung zeigt',
+    causes: 'Warum Schwiegereltern auf Distanz bleiben können',
+    mistakes: 'Verbiegen, Druck auf Partner:in, Diskriminierung kleinreden',
+    strategy: 'Respekt einfordern, statt um Zuneigung zu werben',
+    examples: 'Einladungen für beide, klare Grenze, getrennte Besuche',
+    help: 'Paarberatung, Antidiskriminierungsstellen und klare Grenzen',
+  },
+};

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" role="img" aria-labelledby="t">
+  <title id="t">Die vier Schritte der Gewaltfreien Kommunikation</title>
+  <rect width="760" height="200" fill="#F8F9FA"/>
+  <g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="20" y="50" width="165" height="100" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="102" y="38" font-size="15" font-weight="700" fill="#F4A261">1</text>
+    <text x="102" y="95" font-size="19" font-weight="700" fill="#1B4332">Beobachtung</text>
+    <text x="102" y="122" font-size="14" fill="#5A5A5A">Was ist passiert?</text>
+    <text x="195" y="106" font-size="22" fill="#40916C">›</text>
+    <rect x="205" y="50" width="165" height="100" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="287" y="38" font-size="15" font-weight="700" fill="#F4A261">2</text>
+    <text x="287" y="95" font-size="19" font-weight="700" fill="#1B4332">Gefühl</text>
+    <text x="287" y="122" font-size="14" fill="#5A5A5A">Was löst es aus?</text>
+    <text x="380" y="106" font-size="22" fill="#40916C">›</text>
+    <rect x="390" y="50" width="165" height="100" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="472" y="38" font-size="15" font-weight="700" fill="#F4A261">3</text>
+    <text x="472" y="95" font-size="19" font-weight="700" fill="#1B4332">Bedürfnis</text>
+    <text x="472" y="122" font-size="14" fill="#5A5A5A">Was ist mir wichtig?</text>
+    <text x="565" y="106" font-size="22" fill="#40916C">›</text>
+    <rect x="575" y="50" width="165" height="100" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="657" y="38" font-size="15" font-weight="700" fill="#F4A261">4</text>
+    <text x="657" y="95" font-size="19" font-weight="700" fill="#1B4332">Bitte</text>
+    <text x="657" y="122" font-size="14" fill="#5A5A5A">Was wünsche ich mir?</text>
+  </g>
+</svg>

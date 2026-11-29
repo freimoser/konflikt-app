@@ -1,0 +1,51 @@
+// Eigene Ratgeber-Überschriften für den Bereich „ex-partner“ (Format: siehe src/data/ratgeber-headings.js).
+export default {
+  'ex-partner/jede-nachricht-eskaliert': {
+    situation: 'Eine Frage nach Donnerstag, zwanzig Zeilen Vorwürfe zurück',
+    causes: 'Warum der Eltern-Chat nach der Trennung so leicht entgleist',
+    mistakes: 'Rechtfertigen, sofort antworten, Kinder hineinziehen',
+    strategy: 'Kurz und klar antworten, Vorwürfe stehen lassen, Kanäle ordnen',
+    examples: 'Wie Julia, Deniz und Anna ihre Nachrichten verändert haben',
+    help: 'Wenn Schreiben nicht reicht: Familienberatung, Mediation, Schutz',
+  },
+  'ex-partner/streit-bei-der-uebergabe': {
+    situation: 'Wartende Kinder, Diskussion an der Tür: Wie Übergaben kippen',
+    causes: 'Warum es ausgerechnet bei der Übergabe so oft knallt',
+    mistakes: 'Botschaften über die Kinder und andere Fehler beim Wechsel',
+    strategy: 'Die Übergabe ist kein Gesprächsort: feste Abläufe statt Streit',
+    examples: 'Feste Uhrzeit, Wechsel über die Schule, keine Botschaften mehr',
+    help: 'Wann Beratung oder begleitete Übergaben sinnvoll sind',
+  },
+  'ex-partner/redet-schlecht-vor-kindern': {
+    situation: 'Spitze Bemerkungen und Ausfragen: Was dein Kind dabei erlebt',
+    causes: 'Woher Abwertungen und Ausfragen nach der Trennung kommen',
+    mistakes: 'Zurückschlagen, nachforschen, schweigen: Was nicht hilft',
+    strategy: 'Dein Kind entlasten, mit dem anderen Elternteil sachlich reden',
+    examples: 'Was Mias Mutter, Tom und Aylin konkret getan haben',
+    help: 'Wenn dein Kind dauerhaft belastet wirkt: Beratung und Schutz',
+  },
+  'ex-partner/kosten-fuer-die-kinder': {
+    situation: 'Klassenfahrt, Hobby, Winterjacke: Wo der Geldstreit beginnt',
+    causes: 'Ungeklärte Absprachen, alte Kränkungen, ungleiche Budgets',
+    mistakes: 'Was den Streit um jede Quittung weiter anheizt',
+    strategy: 'Mit Kostenliste und klaren Absprachen Geldfragen versachlichen',
+    examples: 'Geteilte Tabelle, Vorabsprache, Kinder raushalten: drei Wege',
+    help: 'Wo getrennte Eltern Unterstützung bei Geldfragen finden',
+  },
+  'ex-partner/neue-partnerschaft': {
+    situation: 'Wenn jemand Neues dazukommt: Spitzen, Verbote, Loyalitätsdruck',
+    causes: 'Angst, ersetzt zu werden: Was hinter dem Konflikt steckt',
+    mistakes: 'Kränkung als Sorge tarnen, falsches Tempo, Kontrolle',
+    strategy: 'Gefühl und Anliegen trennen, das Kennenlernen behutsam planen',
+    examples: 'Vorher informieren, Treffen im Park, gemeinsame Kernregeln',
+    help: 'Wann Beratung bei Patchwork-Konflikten weiterhilft',
+  },
+  'ex-partner/gemeinsame-freunde': {
+    situation: 'Einladungen bleiben aus, Freund:innen ziehen sich zurück',
+    causes: 'Warum sich ein gemeinsamer Freundeskreis so schwer teilen lässt',
+    mistakes: 'Ausfragen, Lager bilden, Szenen auf Feiern',
+    strategy: 'Niemand muss sich entscheiden: eigene Freundschaften pflegen',
+    examples: 'Wie drei Getrennte mit dem Freundeskreis umgegangen sind',
+    help: 'Isolation, Überwachung, Krise: Wann du dir Hilfe holen solltest',
+  },
+};

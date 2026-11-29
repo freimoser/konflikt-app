@@ -13,6 +13,7 @@ export default {
   sections: [
     {
       heading: 'Die vier Seiten einer Nachricht',
+      figure: { src: '/img/vier-ohren-modell.svg', alt: 'Schaubild: Eine Nachricht in der Mitte, umgeben von ihren vier Seiten Sachinhalt, Selbstkundgabe, Beziehung und Appell, am Beispiel „Der Kühlschrank ist leer“.', caption: 'Das Kommunikationsquadrat nach Friedemann Schulz von Thun.', width: 640, height: 400 },
       paragraphs: [
         'Schulz von Thun geht davon aus, dass jede Äußerung vier Botschaften zugleich enthält, ob du willst oder nicht. Sie lassen sich als Quadrat darstellen, deshalb heißt das Modell auch Kommunikationsquadrat oder Nachrichtenquadrat. Wer spricht, ist dabei der Sender, wer zuhört, der Empfänger – und beide haben vier Seiten im Spiel. Keine Seite ist wichtiger als die andere, aber je nach Situation tritt eine davon in den Vordergrund.',
         'Das bekannteste Lehrbeispiel ist eine Autofahrt: Eine Person sitzt auf dem Beifahrersitz und sagt zur fahrenden Person „Da vorne ist grün“. An diesem kurzen Satz lassen sich alle vier Seiten gut zeigen.',

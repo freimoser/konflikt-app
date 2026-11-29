@@ -1,0 +1,51 @@
+// Eigene Ratgeber-Überschriften für den Bereich „freunde“ (Format: siehe src/data/ratgeber-headings.js).
+export default {
+  'freunde/hoert-nicht-zu': {
+    situation: 'Wenn du dich im Gespräch mit Freund:innen unwichtig fühlst',
+    causes: 'Andere Nähe-Signale, wenig Energie, eingefahrene Rollen',
+    mistakes: 'Stille Beweise, Pauschalurteile, heimliche Tests',
+    strategy: 'Sag genau, was Zuhören für dich gerade bedeutet',
+    examples: 'Ratschläge statt Trost, Handy statt Blick: zwei Situationen',
+    help: 'Wann weniger Kontakt deine Grenzen schützt',
+  },
+  'freunde/sagt-immer-ab': {
+    situation: 'Kurzfristig, vage, ohne Ersatztermin: Absagen genauer ansehen',
+    causes: 'Warum manche Menschen zusagen und dann doch absagen',
+    mistakes: 'Drama, grenzenlose Nachsicht, Gegenabsage: Was nicht hilft',
+    strategy: 'Erst dein Ziel klären, dann über Verbindlichkeit sprechen',
+    examples: 'Nach der Absage und vor dem Ticketkauf: zwei Formulierungen',
+    help: 'Weniger planen, Initiative abgeben: Wann Abstand passt',
+  },
+  'freunde/vertrauen-gebrochen': {
+    situation: 'Weitererzählt, belogen, im Stich gelassen: Formen des Vertrauensbruchs',
+    causes: 'Gedankenlosigkeit, Konfliktscheu, Loyalitätskonflikte',
+    mistakes: 'Wegdrücken, Vergeltung, bloße Entschuldigung: häufige Fehler',
+    strategy: 'Klar benennen, was passiert ist, und Verantwortung einfordern',
+    examples: 'Nach Gerede in der Gruppe und nach einer Lüge: zwei Gespräche',
+    help: 'Kontakt reduzieren, Themen schützen: Wann Abstand sinnvoll ist',
+  },
+  'freunde/geliehenes-geld': {
+    situation: 'Spontan geliehen, mehrfach vertröstet: typische Geldsituationen',
+    causes: 'Unklare Abmachungen, Scham und einseitige Muster',
+    mistakes: 'Schweigen, Mahnung im Gruppenchat, immer weiter leihen',
+    strategy: 'Betrag, Frist, Ratenplan: So sprichst du das offene Geld an',
+    examples: 'Offene Konzertkarten, neue Bitte um Geld: was du sagen kannst',
+    help: 'Wann Abstand oder rechtliche Beratung passend ist',
+  },
+  'freunde/grenzen-nicht-respektiert': {
+    situation: 'Zeit, Privatsphäre, Körper, Witze: Wo Freund:innen Grenzen übergehen',
+    causes: 'Warum dein Nein in der Freundschaft nicht ankommt',
+    mistakes: 'Zu viel erklären, weich formulieren, leere Konsequenzen',
+    strategy: 'Grenze, Wirkung, Bitte oder Konsequenz: ein klares Nein',
+    examples: 'Witze in der Runde, Nachrichten am späten Abend: Beispiele',
+    help: 'Wenn dein Nein ständig getestet wird',
+  },
+  'freunde/fuehle-mich-ausgeschlossen': {
+    situation: 'Fotos danach, fehlender Chat: Wann Ausschluss wehtut',
+    causes: 'Zufall, Auseinanderleben oder Konflikt: Gründe für Ausgrenzung',
+    mistakes: 'Spitze im Gruppenchat, Beweissuche, Selbstabwertung',
+    strategy: 'Beobachtung von Deutung trennen und ehrlich nachfragen',
+    examples: 'Spieleabend, falsche Annahme, weitere Treffen ohne dich',
+    help: 'Stummschalten, weniger teilen: Wann Abstand dir guttut',
+  },
+};

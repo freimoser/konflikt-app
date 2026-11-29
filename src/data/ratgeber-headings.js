@@ -2,7 +2,23 @@
 // dieselben sieben H2 tragen (Vorlagen-Eindruck, „Scaled Content“-Risiko). Schlüssel: 'bereich/thema'.
 // Felder (alle optional, sonst Standard): situation, causes, mistakes, strategy, examples, help, faq.
 // Regeln: als echte Frage oder konkrete Aussage zum Thema, ≤ 70 Zeichen, nichts versprechen, was der Abschnitt nicht hält.
-export const ratgeberHeadings = {
+import h_partner from './ratgeber-headings/partner.js';
+import h_chef from './ratgeber-headings/chef.js';
+import h_freunde from './ratgeber-headings/freunde.js';
+import h_kollegen from './ratgeber-headings/kollegen.js';
+import h_nachbarn from './ratgeber-headings/nachbarn.js';
+import h_eltern from './ratgeber-headings/eltern.js';
+import h_geschwister from './ratgeber-headings/geschwister.js';
+import h_mitbewohner from './ratgeber-headings/mitbewohner.js';
+import h_schwiegereltern from './ratgeber-headings/schwiegereltern.js';
+import h_ex_partner from './ratgeber-headings/ex-partner.js';
+import h_kinder from './ratgeber-headings/kinder.js';
+import h_vermieter from './ratgeber-headings/vermieter.js';
+
+// Zusätzliche Einträge je Bereich (ratgeber-headings/<bereich>.js); bei doppeltem Schlüssel gilt der Eintrag in dieser Datei.
+const extra = Object.assign({}, h_partner, h_chef, h_freunde, h_kollegen, h_nachbarn, h_eltern, h_geschwister, h_mitbewohner, h_schwiegereltern, h_ex_partner, h_kinder, h_vermieter);
+
+export const ratgeberHeadingsBase = {
   'nachbarn/zu-laut': {
     situation: 'Wie Lärm von nebenan zur Dauerbelastung wird',
     causes: 'Woher Lärmstreit unter Nachbar:innen kommt',
@@ -134,6 +150,8 @@ export const DEFAULT_HEADINGS = {
   help: 'Wann Abstand oder Hilfe sinnvoll ist',
   faq: 'Häufige Fragen (FAQ)',
 };
+
+export const ratgeberHeadings = { ...extra, ...ratgeberHeadingsBase };
 
 export function getRatgeberHeadings(categoryId, slug) {
   return { ...DEFAULT_HEADINGS, ...(ratgeberHeadings[`${categoryId}/${slug}`] || {}) };

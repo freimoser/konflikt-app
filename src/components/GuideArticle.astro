@@ -9,7 +9,7 @@ import { getMethod } from '../data/methods/index.js';
 import { topics as allTopics } from '../data/topics/index.js';
 import { getConflict } from '../data/categories/index.js';
 import { AUTHOR_SCHEMA, OPERATOR } from '../config/site';
-import { methodSources, NO_SINGLE_SOURCE, CHECKED } from '../data/sources.js';
+import { methodSources, topicSources, NO_SINGLE_SOURCE, CHECKED, TOPIC_CHECKED } from '../data/sources.js';
 import { glossar } from '../data/glossar.js';
 import { ogImagePath } from '../data/og-pages.js';
 
@@ -39,10 +39,10 @@ const updated = method.updated || published;
 const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const sectionId = (i: number) => `abschnitt-${i + 1}`;
-const sources = section === 'methoden' ? (methodSources[method.slug] || []) : [];
+const sources = (section === 'methoden' ? methodSources[method.slug] : topicSources[method.slug]) || [];
 // Glossarbegriffe, die auf diese Methode bzw. dieses Thema verweisen (Querverlinkung + `mentions` im Schema)
 const glossaryTerms = glossar.filter((g: any) => (section === 'themen' ? g.topic : g.method) === method.slug);
-const checkedLabel = new Date(CHECKED).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+const checkedLabel = new Date(section === 'methoden' ? CHECKED : TOPIC_CHECKED).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const breadcrumbs = [
   { label: 'Start', url: '/' },
@@ -121,11 +121,17 @@ if (method.faqs?.length) {
       </ol>
     </nav>
 
-    {method.sections.map((s: { heading: string; paragraphs: string[]; list?: string[]; table?: { caption: string; head: string[]; rows: string[][] } }, i: number) => (
+    {method.sections.map((s: { heading: string; paragraphs: string[]; list?: string[]; table?: { caption: string; head: string[]; rows: string[][] }; figure?: { src: string; alt: string; caption: string; width: number; height: number } }, i: number) => (
       <>
         <section id={sectionId(i)}>
           <h2>{s.heading}</h2>
           {s.paragraphs.map(p => <p>{p}</p>)}
+          {s.figure && (
+            <figure class="diagram">
+              <img src={`${baseUrl}${s.figure.src}`} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+              <figcaption>{s.figure.caption}</figcaption>
+            </figure>
+          )}
           {s.list && s.list.length > 0 && (
             <ul>{s.list.map(item => <li>{item}</li>)}</ul>
           )}
@@ -258,7 +264,7 @@ if (method.faqs?.length) {
         </div>
       </section>
     )}
-    {section === 'methoden' && (
+    {(section === 'methoden' || sources.length > 0) && (
       <section class="sources" aria-labelledby="quellen">
         <h2 id="quellen">Quellen</h2>
         {sources.length > 0 ? (
@@ -268,7 +274,7 @@ if (method.faqs?.length) {
         ) : (
           <p>{NO_SINGLE_SOURCE}</p>
         )}
-        <p class="checked">Angaben zu Urheber:innen und Jahreszahlen geprüft am {checkedLabel}.</p>
+        <p class="checked">{section === 'methoden' ? 'Angaben zu Urheber:innen und Jahreszahlen' : 'Quellen'} geprüft am {checkedLabel}.</p>
       </section>
     )}
 
@@ -322,6 +328,9 @@ if (method.faqs?.length) {
   .muted { color: var(--text-light); font-size: 0.85rem; }
   .faq { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin-bottom: 0.5rem; }
   .faq summary { cursor: pointer; font-weight: 600; }
+  .diagram { margin: 1rem 0 1.5rem; }
+  .diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-white); }
+  .diagram figcaption { font-size: 0.85rem; color: var(--text-light); margin-top: 0.4rem; }
   .table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; }
   .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--bg-white); }
   .data-table caption { text-align: left; font-weight: 600; padding: 0 0 0.5rem; color: var(--text); }

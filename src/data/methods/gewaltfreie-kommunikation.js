@@ -13,6 +13,7 @@ export default {
   sections: [
     {
       heading: 'Die vier Schritte im Überblick',
+      figure: { src: '/img/gewaltfreie-kommunikation.svg', alt: 'Schaubild: Die vier Schritte der Gewaltfreien Kommunikation – Beobachtung, Gefühl, Bedürfnis, Bitte – als Abfolge von links nach rechts.', caption: 'Die vier Schritte der GFK nach Marshall B. Rosenberg.', width: 760, height: 200 },
       paragraphs: [
         'Rosenberg beschreibt vier Bausteine, die in einem Gespräch zusammenwirken: Du benennst eine konkrete Beobachtung, sagst, welches Gefühl sie in dir auslöst, machst das dahinterliegende Bedürfnis sichtbar und formulierst eine klare Bitte. Diese Reihenfolge ist kein starres Skript, sondern eine Denkhilfe, um in angespannten Momenten sortiert zu bleiben.',
         'Wichtig ist: Die vier Schritte gelten in beide Richtungen. Du kannst sie nutzen, um dich selbst auszudrücken, und du kannst mit ihnen zuhören – also erraten, was dein Gegenüber beobachtet, fühlt, braucht und sich wünscht. Gerade dieser zweite Teil wird oft übersehen.',
