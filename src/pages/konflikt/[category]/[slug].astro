@@ -75,6 +75,7 @@ const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numer
 const jsonLd = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "WebPage",
+  "@id": `${canonicalUrl}#webseite`,
   "name": h1,
   "url": canonicalUrl,
   "inLanguage": "de-DE",

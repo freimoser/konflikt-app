@@ -74,6 +74,7 @@ const getPath = (path: string) => {
     <link rel="apple-touch-icon" href={getPath("apple-touch-icon.png")} />
     <meta name="theme-color" content="#2D6A4F" />
     <meta name="generator" content={Astro.generator} />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content={metaDescription} />
     {noindex
       ? <meta name="robots" content="noindex, follow" />

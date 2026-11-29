@@ -1,4 +1,5 @@
 ---
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { ORGANIZATION_ID, websiteRef } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getAllConflicts } from '../data/categories/index.js';
@@ -36,6 +37,7 @@ const jsonLd = JSON.stringify({
   jsonLd={jsonLd}
   description="Wer hinter Konfliktlotse steht, wie Gesprächspläne und Ratgeber entstehen, nach welchen Grundsätzen wir schreiben und wo die Grenzen liegen."
 >
+  <Breadcrumbs crumbs={[{ label: 'Start', url: '/' }, { label: 'Über uns' }]} />
   <article class="page">
     <h1>Über Konfliktlotse</h1>
     <p class="lead">

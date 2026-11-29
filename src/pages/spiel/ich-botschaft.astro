@@ -1,4 +1,5 @@
 ---
+import { webApplication } from '../../data/structured-data.js';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { areas, feelings, needs, genericRequests } from '../../data/ich-baukasten.js';
@@ -26,17 +27,7 @@ const breadcrumbs = [
   { label: 'Ich-Botschaft-Baukasten' },
 ];
 
-const jsonLd = JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  name: 'Ich-Botschaft-Baukasten',
-  applicationCategory: 'EducationalApplication',
-  operatingSystem: 'Browser',
-  inLanguage: 'de-DE',
-  isAccessibleForFree: true,
-  url: `${Astro.site!.origin}${baseUrl}/spiel/ich-botschaft/`,
-  description: 'Stelle aus Situation, Gefühl, Bedürfnis und Bitte eine Ich-Botschaft zusammen und vergleiche sie mit der passenden Du-Botschaft.',
-});
+const jsonLd = JSON.stringify(webApplication('Ich-Botschaft-Baukasten', '/spiel/ich-botschaft/', 'Stelle aus Situation, Gefühl, Bedürfnis und Bitte eine Ich-Botschaft zusammen und vergleiche sie mit der passenden Du-Botschaft.'));
 ---
 <BaseLayout
   title="Ich-Botschaft-Baukasten"

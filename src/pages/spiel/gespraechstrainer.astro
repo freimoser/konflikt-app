@@ -1,4 +1,5 @@
 ---
+import { webApplication } from '../../data/structured-data.js';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { scenarios } from '../../data/trainer.js';
@@ -24,17 +25,7 @@ const breadcrumbs = [
   { label: 'Gesprächs-Trainer' },
 ];
 
-const jsonLd = JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  name: 'Gesprächs-Trainer: Was antwortest du?',
-  applicationCategory: 'EducationalApplication',
-  operatingSystem: 'Browser',
-  inLanguage: 'de-DE',
-  isAccessibleForFree: true,
-  url: `${Astro.site!.origin}${baseUrl}/spiel/gespraechstrainer/`,
-  description: 'Übe in typischen Alltagskonflikten die passende Antwort: Dein Gegenüber sagt einen schwierigen Satz, du wählst eine von drei Reaktionen und bekommst sofort Feedback.',
-});
+const jsonLd = JSON.stringify(webApplication('Gesprächs-Trainer: Was antwortest du?', '/spiel/gespraechstrainer/', 'Übe in typischen Alltagskonflikten die passende Antwort: Dein Gegenüber sagt einen schwierigen Satz, du wählst eine von drei Reaktionen und bekommst sofort Feedback.'));
 ---
 <BaseLayout
   title="Gesprächs-Trainer: Was antwortest du?"
