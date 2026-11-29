@@ -31,7 +31,8 @@ article: { title, meta, intro, situation, causes[3], mistakes[3], strategy, exam
 - `safety` benennt immer, wann es **kein** Alltagskonflikt mehr ist.
 - Erlaubte Notrufnummern ausschließlich: 110, 112, TelefonSeelsorge 0800 1110111 / 0800 1110222 / 116 123,
   Hilfetelefon Gewalt gegen Frauen 116 016, Hilfetelefon Gewalt an Männern 0800 1239900,
-  WEISSER RING 116 006. Schreibweise genau so.
+  WEISSER RING 116 006; seit 2026-11-29 außerdem Nummer gegen Kummer 116 111 / Elterntelefon 0800 111 0550,
+  Österreich 142 / 147, Schweiz 143 / 147 (nur auf „Hilfe in Krisen“). Schreibweise genau so.
 - In Single-Quote-Strings keine ungeschützten Apostrophe.
 
 ### Parallel schreiben lassen (hat in DL 1 gut funktioniert)

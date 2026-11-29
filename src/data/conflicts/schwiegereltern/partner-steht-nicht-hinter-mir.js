@@ -4,7 +4,7 @@ export default {
   title: 'Partner:in steht nicht hinter mir – bei den Schwiegereltern',
   icon: '🤐',
   summary: 'Deine Schwiegereltern überschreiten Grenzen, und dein:e Partner:in schweigt, wiegelt ab oder gibt den eigenen Eltern sogar recht. Du fühlst dich allein gelassen und willst das ansprechen, ohne ihn oder sie als Muttersöhnchen oder Papakind abzustempeln.',
-  problem: 'Die Schwiegermutter kommentiert beim Sonntagsessen deine Figur, der Schwiegervater erklärt dir zum dritten Mal, wie ihr euer Geld anlegen solltet, oder deine Erziehung wird vor den Kindern infrage gestellt. Du schaust zu deiner Partnerin oder deinem Partner und wartest auf ein Wort. Es kommt keins. Stattdessen fällt auf der Heimfahrt ein Satz wie "So ist sie halt" oder "Das hast du falsch verstanden". Vielleicht bittet dein:e Partner:in dich sogar, dich beim nächsten Mal zusammenzureißen, damit es keinen Ärger gibt. Das tut oft mehr weh als die Bemerkung selbst, denn du erlebst: Im entscheidenden Moment bin ich nicht Teil des Teams. Gleichzeitig steckt dein:e Partner:in in einem echten Loyalitätskonflikt. Die eigenen Eltern zu kritisieren, fühlt sich für viele Menschen wie Verrat an, besonders wenn sie früh gelernt haben, Harmonie über alles zu stellen. Wenn ihr darüber streitet, geht es schnell um Schuld: Du wirfst Feigheit vor, dein Gegenüber fühlt sich angegriffen und verteidigt die Eltern noch mehr. Das eigentliche Gespräch findet deshalb nicht mit den Schwiegereltern statt, sondern zuerst zwischen euch beiden.',
+  problem: 'Die Schwiegermutter kommentiert beim Sonntagsessen deine Figur, der Schwiegervater erklärt dir zum dritten Mal, wie ihr euer Geld anlegen solltet, oder deine Erziehung wird vor den Kindern infrage gestellt. Du schaust zu deiner Partnerin oder deinem Partner und wartest auf ein Wort. Es kommt keins. Stattdessen fällt auf der Heimfahrt ein Satz wie „So ist sie halt“ oder „Das hast du falsch verstanden“. Vielleicht bittet dein:e Partner:in dich sogar, dich beim nächsten Mal zusammenzureißen, damit es keinen Ärger gibt. Das tut oft mehr weh als die Bemerkung selbst, denn du erlebst: Im entscheidenden Moment bin ich nicht Teil des Teams. Gleichzeitig steckt dein:e Partner:in in einem echten Loyalitätskonflikt. Die eigenen Eltern zu kritisieren, fühlt sich für viele Menschen wie Verrat an, besonders wenn sie früh gelernt haben, Harmonie über alles zu stellen. Wenn ihr darüber streitet, geht es schnell um Schuld: Du wirfst Feigheit vor, dein Gegenüber fühlt sich angegriffen und verteidigt die Eltern noch mehr. Das eigentliche Gespräch findet deshalb nicht mit den Schwiegereltern statt, sondern zuerst zwischen euch beiden.',
   causes: [
     'Viele Menschen haben als Kind gelernt, dass Widerspruch gegenüber den Eltern Liebesentzug, Streit oder Schuldgefühle auslöst. Als Erwachsene fallen sie in deren Gegenwart in diese alte Rolle zurück und merken oft selbst nicht, wie still sie werden.',
     'Dein:e Partner:in nimmt die Bemerkungen der eigenen Eltern häufig anders wahr als du. Was für dich eine klare Grenzverletzung ist, klingt für jemanden, der damit aufgewachsen ist, nach normalem Familienton.',
@@ -20,10 +20,10 @@ export default {
     },
     steps: [
       'Sprich das Thema zu Hause in Ruhe an, nicht auf der Heimfahrt und nicht vor den Schwiegereltern.',
-      'Beginne mit dem gemeinsamen Ziel, zum Beispiel: "Ich will, dass wir als Paar gut durch diese Besuche kommen."',
+      'Beginne mit dem gemeinsamen Ziel, zum Beispiel: „Ich will, dass wir als Paar gut durch diese Besuche kommen.“',
       'Schildere eine einzige Situation und beschreibe dein Gefühl, ohne Etiketten wie feige oder Muttersöhnchen.',
       'Frage nach, wie dein:e Partner:in die Situation erlebt hat und was es so schwer macht, etwas zu sagen.',
-      'Formuliere eine konkrete, kleine Bitte für den nächsten Besuch statt eines allgemeinen "Steh endlich zu mir".',
+      'Formuliere eine konkrete, kleine Bitte für den nächsten Besuch statt eines allgemeinen „Steh endlich zu mir“.',
       'Einigt euch, wer bei welcher Familie das Wort führt, und vereinbart ein diskretes Zeichen für eine Pause oder den Aufbruch.',
       'Sprecht nach dem nächsten Besuch kurz darüber, was geklappt hat, und würdigt auch kleine Fortschritte.'
     ],
@@ -34,7 +34,7 @@ export default {
       },
       {
         trigger: 'Ich stelle mich doch nicht gegen meine eigenen Eltern.',
-        reaction: 'Das verlange ich auch nicht. Du kannst deine Eltern lieben und trotzdem sagen: "Mama, das möchte ich nicht so stehen lassen." Für mich zu sprechen heißt nicht, gegen sie zu sein.'
+        reaction: 'Das verlange ich auch nicht. Du kannst deine Eltern lieben und trotzdem sagen: „Mama, das möchte ich nicht so stehen lassen.“ Für mich zu sprechen heißt nicht, gegen sie zu sein.'
       },
       {
         trigger: 'Immer geht es um meine Familie, deine ist auch nicht perfekt.',
@@ -66,7 +66,7 @@ export default {
       'Ihr vereinbart Rollen: Jede:r spricht vorrangig mit den eigenen Eltern und findet dafür eigene Worte.',
       'Ihr plant ein kurzes Nachgespräch nach dem nächsten Besuch, um die Absprache zu überprüfen.'
     ],
-    agreement: 'Wenn deine Eltern mich oder unsere Entscheidungen vor anderen kritisieren, sagst du einen kurzen Satz dazu, etwa: "Das haben wir so entschieden." Bei meinen Eltern mache ich es genauso. Wir sagen einander vorher, wie lange wir bleiben, und wer "Wir müssen dann los" sagt, wird vom anderen unterstützt. Nach jedem Besuch nehmen wir uns zehn Minuten Zeit, um kurz zu besprechen, wie es war.'
+    agreement: 'Wenn deine Eltern mich oder unsere Entscheidungen vor anderen kritisieren, sagst du einen kurzen Satz dazu, etwa: „Das haben wir so entschieden.“ Bei meinen Eltern mache ich es genauso. Wir sagen einander vorher, wie lange wir bleiben, und wer „Wir müssen dann los“ sagt, wird vom anderen unterstützt. Nach jedem Besuch nehmen wir uns zehn Minuten Zeit, um kurz zu besprechen, wie es war.'
   },
   dos: [
     'Das gemeinsame Ziel als Paar in den Mittelpunkt stellen, nicht die Fehler der Schwiegereltern.',

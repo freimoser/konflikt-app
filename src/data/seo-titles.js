@@ -12,7 +12,7 @@ export const seoTitles = {
   'partner/verschiedene-zukunftsplaene': 'Verschiedene Zukunftspläne als Paar',
   'partner/pinkeln-in-der-dusche': 'Partner pinkelt in die Dusche: Was sagen?',
   'chef/nicht-ernst-genommen': 'Vom Chef nicht ernst genommen: Was tun?',
-  'chef/zu-viel-druck': 'Zu viel Druck vom Chef: So sprichst du es an',
+  'chef/zu-viel-druck': 'Überlastung beim Chef ansprechen: Was sagen?',
   'chef/kein-feedback': 'Chef gibt kein Feedback: So fragst du nach',
   'chef/mikromanagement': 'Mikromanagement vom Chef: Was sagen?',
   'chef/unfaire-behandlung': 'Unfair behandelt vom Chef: Was sagen?',

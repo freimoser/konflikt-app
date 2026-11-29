@@ -113,7 +113,7 @@ if (method.faqs?.length) {
         {method.sections.map((s: { heading: string }, i: number) => (
           <li><a href={`#${sectionId(i)}`}>{s.heading}</a></li>
         ))}
-        <li><a href="#anwenden">So wendest du es an</a></li>
+        <li><a href="#anwenden">{section === 'themen' ? 'Schritt für Schritt' : 'So wendest du es an'}</a></li>
         <li><a href="#beispiel">Beispiel: vorher und nachher</a></li>
         <li><a href="#fehler">Typische Fehler</a></li>
         <li><a href="#faq">Häufige Fragen</a></li>
@@ -163,7 +163,7 @@ if (method.faqs?.length) {
     )}
 
     <section id="anwenden" class="card">
-      <h2>So wendest du es an</h2>
+      <h2>{section === 'themen' ? 'Schritt für Schritt' : 'So wendest du es an'}</h2>
       <ol class="steps">
         {method.steps.map((step: string) => <li>{step}</li>)}
       </ol>
@@ -193,8 +193,8 @@ if (method.faqs?.length) {
     </section>
 
     {method.limits && (
-      <aside class="limits" aria-label="Grenzen der Methode">
-        <h2>Wann diese Methode nicht passt</h2>
+      <aside class="limits" aria-label={section === 'themen' ? 'Grenzen dieses Ratgebers' : 'Grenzen der Methode'}>
+        <h2>{section === 'themen' ? 'Wo die Grenzen dieses Ratgebers liegen' : 'Wann diese Methode nicht passt'}</h2>
         <p>{method.limits}</p>
         <p><a href={`${baseUrl}/hilfe-in-krisen/`}>Hilfe in Krisen finden</a></p>
       </aside>

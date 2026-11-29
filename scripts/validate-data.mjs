@@ -15,7 +15,7 @@ import { toolMetas } from '../src/data/tool-metas.js';
 
 const errors = [];
 const warn = [];
-const ALLOWED_NUMBERS = ['110', '112', '0800 1110111', '0800 1110222', '116 123', '116 016', '0800 1239900', '116 006'];
+const ALLOWED_NUMBERS = ['110', '112', '0800 1110111', '0800 1110222', '116 123', '116 016', '0800 1239900', '116 006', '116 111', '0800 111 0550', '142', '143', '147'];
 
 function checkNumbers(where, text) {
   // CHALLENGE: Für das Hilfetelefon „Gewalt an Männern“ keine Erreichbarkeitszeiten pauschal behaupten.

@@ -4,7 +4,7 @@ export default {
   title: 'Funkstille nach Streit',
   icon: '📵',
   summary: 'Dein Bruder oder deine Schwester meldet sich kaum noch oder hat nach einem Streit ganz den Kontakt abgebrochen. Du möchtest wieder anknüpfen, ohne dich aufzudrängen, und lernen, auch Abstand auszuhalten.',
-  problem: 'Früher habt ihr regelmäßig telefoniert, heute kommt höchstens noch ein knapper Glückwunsch zum Geburtstag, oder seit dem letzten großen Streit herrscht komplette Stille. Deine Nachrichten bleiben ungelesen oder werden mit einem Wort beantwortet. Von deiner Schwester erfährst du Neuigkeiten nur noch über die Eltern, und bei Familientreffen weicht dein Bruder dir aus oder kommt gar nicht erst. Vielleicht weißt du genau, welcher Satz das Fass zum Überlaufen gebracht hat, vielleicht ist der Kontakt aber auch einfach leise eingeschlafen, und du fragst dich, ob du etwas falsch gemacht hast. Du schwankst zwischen Ärger ("Warum muss immer ich mich melden?"), Sorge ("Geht es ihr gut?") und Traurigkeit über eine Beziehung, die dir eigentlich wichtig ist. Schwierig ist vor allem die Unsicherheit: Ist eine neue Nachricht ein Zeichen von Zuneigung oder eine Grenzüberschreitung? Und wie lange wartest du, bevor du akzeptierst, dass dein Geschwister im Moment keinen Kontakt will?',
+  problem: 'Früher habt ihr regelmäßig telefoniert, heute kommt höchstens noch ein knapper Glückwunsch zum Geburtstag, oder seit dem letzten großen Streit herrscht komplette Stille. Deine Nachrichten bleiben ungelesen oder werden mit einem Wort beantwortet. Von deiner Schwester erfährst du Neuigkeiten nur noch über die Eltern, und bei Familientreffen weicht dein Bruder dir aus oder kommt gar nicht erst. Vielleicht weißt du genau, welcher Satz das Fass zum Überlaufen gebracht hat, vielleicht ist der Kontakt aber auch einfach leise eingeschlafen, und du fragst dich, ob du etwas falsch gemacht hast. Du schwankst zwischen Ärger („Warum muss immer ich mich melden?“), Sorge („Geht es ihr gut?“) und Traurigkeit über eine Beziehung, die dir eigentlich wichtig ist. Schwierig ist vor allem die Unsicherheit: Ist eine neue Nachricht ein Zeichen von Zuneigung oder eine Grenzüberschreitung? Und wie lange wartest du, bevor du akzeptierst, dass dein Geschwister im Moment keinen Kontakt will?',
   causes: [
     'Nach einem Streit fehlt oft ein gemeinsamer Weg zurück. Beide warten darauf, dass die andere Person den ersten Schritt macht, und je länger die Stille dauert, desto größer wird die Hürde, sie zu durchbrechen.',
     'Erwachsene Geschwister leben häufig in sehr unterschiedlichen Welten: andere Städte, Berufe, Familienphasen und Werte. Ohne bewusste Pflege verliert der Kontakt seinen Alltag, und es bleiben nur noch Pflichttermine, bei denen alte Spannungen hochkommen.',
@@ -41,7 +41,7 @@ export default {
         reaction: 'Das tut mir leid. Ich würde gern verstehen, wie das bei dir angekommen ist, auch wenn es unangenehm für mich ist. Magst du mir erzählen, was dich am meisten getroffen hat?'
       }
     ],
-    boundary: 'Wenn dein Bruder oder deine Schwester klar sagt, dass er oder sie gerade keinen Kontakt möchte, nimmst du das ernst: "In Ordnung, ich respektiere das. Wenn du irgendwann reden möchtest, bin ich da." Danach schreibst du nicht weiter, schickst keine Botschaften über die Eltern und tauchst nicht unangekündigt auf. Deine eigene Grenze darfst du ebenfalls ziehen: Wenn der Wiederkontakt nur aus Vorwürfen, Beschimpfungen oder Schuldzuweisungen besteht, darfst du das Gespräch beenden und sagen, dass du erst weiterredest, wenn ein respektvoller Ton möglich ist.'
+    boundary: 'Wenn dein Bruder oder deine Schwester klar sagt, dass er oder sie gerade keinen Kontakt möchte, nimmst du das ernst: „In Ordnung, ich respektiere das. Wenn du irgendwann reden möchtest, bin ich da.“ Danach schreibst du nicht weiter, schickst keine Botschaften über die Eltern und tauchst nicht unangekündigt auf. Deine eigene Grenze darfst du ebenfalls ziehen: Wenn der Wiederkontakt nur aus Vorwürfen, Beschimpfungen oder Schuldzuweisungen besteht, darfst du das Gespräch beenden und sagen, dass du erst weiterredest, wenn ein respektvoller Ton möglich ist.'
   },
   two_party: {
     goal: 'Einen Weg finden, wieder miteinander in Kontakt zu sein, der für beide passt, mit einem Maß an Nähe, das keiner als Zwang und keiner als Zurückweisung erlebt.',
@@ -62,7 +62,7 @@ export default {
       'Ihr trefft euch an einem neutralen Ort oder telefoniert in Ruhe und klärt zu Beginn, wie viel Zeit ihr habt.',
       'Jede Person beschreibt kurz, wie sie die Zeit der Funkstille erlebt hat, ohne unterbrochen zu werden.',
       'Ihr benennt gemeinsam, was zum Rückzug geführt hat, und jede Person spricht über ihren eigenen Anteil.',
-      'Wenn eine Entschuldigung fällig ist, wird sie ausgesprochen, ohne sie mit einem "aber" wieder abzuschwächen.',
+      'Wenn eine Entschuldigung fällig ist, wird sie ausgesprochen, ohne sie mit einem „aber“ wieder abzuschwächen.',
       'Ihr vereinbart ein realistisches Maß an Kontakt, das beide gut halten können.',
       'Ihr legt fest, wie ihr euch bei künftigen Spannungen meldet, statt still zu verschwinden.'
     ],

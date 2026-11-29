@@ -833,3 +833,18 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
   Thomas-Kilmann 1974), Mobbing, Mental Load, Ghosting (Wikipedia). Themen ohne Einzelquelle zeigen keinen Block.
 - **Ratgeber-Überschriften für alle Bereiche:** Mechanismus auf Dateien je Bereich verteilt
   (`src/data/ratgeber-headings/<bereich>.js`), damit parallel geschrieben werden kann.
+
+### Nach-Audit 2026-11-29 und Nachbesserungen
+- Nach-Audit (5 Agenten + Lighthouse): Technik 91, Inhalt 76, Schema 86, GEO 67, On-Page 78, Performance 100
+  (alle vier Lighthouse-Kategorien 100 auf 4 Seiten).
+- Behoben danach: verschlucktes Leerzeichen „verantwortlich istSerdar“ (+ Übungsseite) – neue Prüfung
+  „Verklebte Wörter“ im SEO-Audit; Themen-Vorlage mit passenden Bezeichnungen („Schritt für Schritt“, „Wo die Grenzen
+  dieses Ratgebers liegen“); Ratgeber-Block „Methoden und Themen, die dir weiterhelfen“; Konflikttyp-Test nennt das
+  Thomas-Kilmann-Modell (vereinfachte eigene Fassung); 615 gerade Anführungszeichen → „…“; Tabellen Mental Load
+  (Einzelaufgabe vs. Zuständigkeit) und Konfliktstile; Emojis aus H3 der Tool-Seiten; WebApplication mit offers für
+  Trainer/Baukasten; Brotkrumen auf Über uns/Krisenseite; WebPage-@id; Referrer-Policy.
+- **Krisenseite ergänzt** (an offiziellen Seiten geprüft 2026-11-29): Nummer gegen Kummer 116 111 / Elterntelefon
+  0800 111 0550, Österreich 142 / 147, Schweiz 143 / 147; Nummernliste in Validierung und Leitfaden erweitert.
+- Suchintention: Nachbarn-Anlaufstellen mit „Lärmprotokoll“ und Hinweis, wo Ruhezeiten verbindlich stehen (ohne
+  Regeln zu nennen); eigene Meta für „Nachbar zu laut“; Chef-Tool-Titel „Überlastung beim Chef ansprechen: Was sagen?“
+  (trennt vom Ratgeber). Zusätzliche Quellen: Rosenberg (Junfermann), Daminger 2019 (DOI per Crossref geprüft), FES.

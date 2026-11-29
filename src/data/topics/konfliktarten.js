@@ -56,13 +56,17 @@ export default {
       paragraphs: [
         'Neben der Frage, worum es geht, spielt eine Rolle, wie Menschen mit Konflikten umgehen. Kenneth Thomas und Ralph Kilmann haben in den 1970er-Jahren ein Modell mit fünf Konfliktstilen bekannt gemacht. Es ordnet Verhalten nach zwei Fragen: Wie stark verfolge ich meine eigenen Anliegen? Und wie stark achte ich auf die Anliegen der anderen? Jeder Stil kann je nach Situation sinnvoll sein:',
       ],
-      list: [
-        'Konkurrenz oder Durchsetzen: Du verfolgst dein Anliegen, auch auf Kosten des Gegenübers. Sinnvoll bei dringenden Entscheidungen oder wenn es um deine Sicherheit geht; dauerhaft eingesetzt belastet es die Beziehung.',
-        'Anpassen oder Entgegenkommen: Du stellst eigene Wünsche zurück, um das Verhältnis zu schützen. Passt, wenn dir das Thema wenig wichtig ist; wer immer nachgibt, sammelt aber leisen Frust an.',
-        'Vermeiden: Du gehst dem Konflikt aus dem Weg oder vertagst ihn. Hilfreich, wenn die Stimmung gerade zu aufgeheizt ist; wichtig ist, einen konkreten neuen Zeitpunkt zu nennen.',
-        'Kompromiss: Beide geben etwas nach und treffen sich in der Mitte. Gut, wenn es schnell gehen muss oder eine bessere Lösung nicht in Sicht ist; manchmal bleiben beide Seiten dabei halb unzufrieden.',
-        'Kooperation oder Zusammenarbeit: Ihr sucht gemeinsam nach einer Lösung, die die wichtigsten Anliegen beider Seiten erfüllt. Das kostet Zeit und Offenheit, führt bei wichtigen Themen aber oft zu den haltbarsten Ergebnissen, wie es auch das Harvard-Konzept beschreibt.',
-      ],
+      table: {
+        caption: 'Die fünf Konfliktstile nach Thomas und Kilmann',
+        head: ['Stil', 'Eigene Anliegen', 'Anliegen der anderen', 'Passt, wenn …'],
+        rows: [
+          ['Durchsetzen', 'stark', 'schwach', 'es dringend ist oder um deine Sicherheit geht – dauerhaft belastet es die Beziehung.'],
+          ['Entgegenkommen', 'schwach', 'stark', 'dir das Thema wenig wichtig ist – wer immer nachgibt, sammelt leisen Frust.'],
+          ['Vermeiden', 'schwach', 'schwach', 'die Stimmung gerade zu aufgeheizt ist – nenne einen neuen Zeitpunkt.'],
+          ['Kompromiss', 'mittel', 'mittel', 'es schnell gehen muss oder keine bessere Lösung in Sicht ist.'],
+          ['Kooperation', 'stark', 'stark', 'das Thema wichtig ist und die Beziehung bleiben soll – kostet Zeit, hält aber am längsten.'],
+        ],
+      },
     },
     {
       heading: 'Welche Konfliktart liegt bei dir vor?',

@@ -8,7 +8,8 @@ export const escalation = {
   nachbarn: {
     intro: 'Wenn mehrere ruhige Gespräche nichts ändern, helfen dir diese Schritte, ohne dass der Streit eskaliert:',
     items: [
-      'Notizen führen: Datum, Uhrzeit, Dauer und Art der Störung festhalten – sachlich, ohne Wertungen. So kannst du später konkret statt pauschal argumentieren.',
+      'Lärmprotokoll führen: Datum, Uhrzeit, Dauer und Art der Störung festhalten – sachlich, ohne Wertungen. So kannst du später konkret statt pauschal argumentieren.',
+      'Ruhezeiten: Was in eurem Haus gilt, steht meist in der Hausordnung oder im Mietvertrag. Allgemeine Informationen zu Nachbarschaftslärm bietet das Umweltbundesamt; verbindlich beraten dich Mietervereine.',
       'Hausverwaltung oder Vermieter:in einbeziehen, wenn ihr zur Miete wohnt: kurz und schriftlich schildern, was passiert ist und was du schon versucht hast.',
       'Schlichtung nutzen: In vielen Bundesländern gibt es Schiedspersonen, Schiedsämter oder Gütestellen, die Streit unter Nachbar:innen vermitteln, bevor es vor Gericht geht.',
       'Bei akuter, erheblicher Ruhestörung – etwa mitten in der Nacht – kannst du das Ordnungsamt oder die Polizei verständigen.',

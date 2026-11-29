@@ -4,7 +4,7 @@ export default {
   title: 'Streit mit den Schwiegereltern: Wo feiern wir Weihnachten?',
   icon: '🎄',
   summary: 'Beide Familien erwarten euch an Heiligabend, die Anreise ist lang, und eigentlich wünscht ihr euch auch einmal ein Fest nur für euch. Hier findest du Worte, um Feiertage fair aufzuteilen und Erwartungen freundlich, aber klar zu klären.',
-  problem: 'Spätestens im Herbst beginnt die Frage: "Ihr kommt doch an Heiligabend zu uns, oder?" Deine Schwiegermutter plant schon das Menü, deine eigenen Eltern rechnen ebenfalls fest mit euch, und irgendwo dazwischen sitzt ihr beide mit Kalender, Kindern und vielleicht mehreren Hundert Kilometern Autobahn. Oft ist es seit Jahren gleich gelaufen: Heiligabend bei der einen Familie, der erste Feiertag bei der anderen, am zweiten Feiertag fallt ihr erschöpft aufs Sofa. Wer davon abweichen will, erlebt enttäuschte Stimmen am Telefon, Sätze wie "Das ist vielleicht unser letztes gemeinsames Weihnachten" oder den stillen Vorwurf, man bevorzuge die andere Seite. Besonders heikel wird es, wenn ihr Kinder habt, eine Familie weit weg wohnt, Eltern getrennt leben und damit plötzlich drei oder vier Haushalte Ansprüche anmelden, oder wenn ihr als Kleinfamilie endlich eigene Traditionen aufbauen wollt. Dazu kommt, dass ihr zwei vielleicht selbst nicht einig seid: Eine:r möchte die Tradition der eigenen Familie unbedingt behalten, die andere Person fühlt sich übergangen. So wird aus dem Fest der Liebe ein jährlich wiederkehrender Verhandlungsmarathon.',
+  problem: 'Spätestens im Herbst beginnt die Frage: „Ihr kommt doch an Heiligabend zu uns, oder?“ Deine Schwiegermutter plant schon das Menü, deine eigenen Eltern rechnen ebenfalls fest mit euch, und irgendwo dazwischen sitzt ihr beide mit Kalender, Kindern und vielleicht mehreren Hundert Kilometern Autobahn. Oft ist es seit Jahren gleich gelaufen: Heiligabend bei der einen Familie, der erste Feiertag bei der anderen, am zweiten Feiertag fallt ihr erschöpft aufs Sofa. Wer davon abweichen will, erlebt enttäuschte Stimmen am Telefon, Sätze wie „Das ist vielleicht unser letztes gemeinsames Weihnachten“ oder den stillen Vorwurf, man bevorzuge die andere Seite. Besonders heikel wird es, wenn ihr Kinder habt, eine Familie weit weg wohnt, Eltern getrennt leben und damit plötzlich drei oder vier Haushalte Ansprüche anmelden, oder wenn ihr als Kleinfamilie endlich eigene Traditionen aufbauen wollt. Dazu kommt, dass ihr zwei vielleicht selbst nicht einig seid: Eine:r möchte die Tradition der eigenen Familie unbedingt behalten, die andere Person fühlt sich übergangen. So wird aus dem Fest der Liebe ein jährlich wiederkehrender Verhandlungsmarathon.',
   causes: [
     'Weihnachten ist in vielen Familien stark mit Kindheitserinnerungen, Ritualen und dem Gefühl von Zusammengehörigkeit verbunden. Wenn ihr nicht kommt, erleben Eltern das schnell als Zeichen, dass sie weniger wichtig geworden sind.',
     'Oft wurden Absprachen nie ausdrücklich getroffen, sondern haben sich eingeschliffen. Was einmal eine Notlösung war, gilt nach ein paar Jahren als feste Regel, und jede Änderung wirkt wie ein Bruch.',
@@ -22,7 +22,7 @@ export default {
       'Setzt euch als Paar zusammen und legt fest, was ihr wollt, bevor eine Familie gefragt wird.',
       'Sprecht früh, möglichst im Oktober, und nicht erst, wenn die Einladung schon feststeht.',
       'Jede:r übermittelt den Plan den eigenen Eltern, freundlich und als gemeinsame Entscheidung formuliert.',
-      'Beginne mit Wertschätzung, zum Beispiel: "Weil ihr uns wichtig seid, haben wir lange überlegt."',
+      'Beginne mit Wertschätzung, zum Beispiel: „Weil ihr uns wichtig seid, haben wir lange überlegt.“',
       'Nenne den Plan klar und ohne lange Rechtfertigung, damit er nicht wie eine offene Verhandlungsfrage wirkt.',
       'Biete eine konkrete Alternative an, etwa ein Adventswochenende, ein Frühstück am ersten Feiertag oder einen Videoanruf bei der Bescherung.',
       'Halte an der Vereinbarung fest, auch wenn Enttäuschung kommt, und frage nach, was euch den Besuch für beide leichter macht.'
@@ -41,7 +41,7 @@ export default {
         reaction: 'Es war lange so, und es hat für viele Jahre gut gepasst. Jetzt haben wir selbst Kinder und zwei Familien, die wir sehen möchten. Deshalb ändern wir es. Die Tradition geht nicht verloren, sie bekommt einen neuen Termin.'
       }
     ],
-    boundary: 'Wenn eure Entscheidung mit Schuldgefühlen, Drohungen mit Kontaktabbruch oder ständigem Nachbohren beantwortet wird, musst du nicht neu verhandeln. Sag ruhig: "Unser Plan steht, und wir freuen uns auf den ersten Feiertag." Beende das Gespräch, wenn es sich im Kreis dreht. Ihr seid nicht dafür verantwortlich, dass alle Erwartungen beider Familien erfüllt werden. Ihr seid dafür verantwortlich, eine faire Lösung zu finden und sie freundlich zu vertreten.'
+    boundary: 'Wenn eure Entscheidung mit Schuldgefühlen, Drohungen mit Kontaktabbruch oder ständigem Nachbohren beantwortet wird, musst du nicht neu verhandeln. Sag ruhig: „Unser Plan steht, und wir freuen uns auf den ersten Feiertag.“ Beende das Gespräch, wenn es sich im Kreis dreht. Ihr seid nicht dafür verantwortlich, dass alle Erwartungen beider Familien erfüllt werden. Ihr seid dafür verantwortlich, eine faire Lösung zu finden und sie freundlich zu vertreten.'
   },
   two_party: {
     goal: 'Hier sitzt ihr als Paar zusammen, idealerweise im Frühherbst, um eine Lösung für die Feiertage zu finden, die ihr beide nach außen vertreten könnt. Ziel ist ein Plan, der für mehrere Jahre gilt, beide Familien fair berücksichtigt, eure Kräfte schont und Raum für eigene Traditionen lässt.',
@@ -76,7 +76,7 @@ export default {
   ],
   donts: [
     'Zusagen an eine Familie machen, bevor du mit deiner Partnerin oder deinem Partner gesprochen hast.',
-    'Die Schuld auf die andere Person schieben, etwa mit "Ich würde ja kommen, aber sie will nicht".',
+    'Die Schuld auf die andere Person schieben, etwa mit „Ich würde ja kommen, aber sie will nicht“.',
     'Aus schlechtem Gewissen drei Besuche an zwei Tagen in den Kalender pressen.',
     'Den Plan nach dem ersten enttäuschten Anruf wieder umwerfen.'
   ],

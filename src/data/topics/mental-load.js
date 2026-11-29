@@ -62,6 +62,16 @@ export default {
         'Nicht nachkontrollieren: Wer einen Bereich abgibt, gibt auch die Verantwortung dafür ab.',
         'Überprüfungstermin: Nach einem Monat gemeinsam schauen, was funktioniert und was nachjustiert werden muss.',
       ],
+      table: {
+        caption: 'Einzelaufgabe oder ganze Zuständigkeit? Beispiele',
+        head: ['Bereich', 'Einzelaufgabe („Sag Bescheid, ich helfe“)', 'Ganze Zuständigkeit'],
+        rows: [
+          ['Einkauf', 'Einkaufen gehen, wenn jemand eine Liste schreibt', 'Vorräte im Blick haben, Liste schreiben, einkaufen'],
+          ['Arzttermine der Kinder', 'Zum Termin fahren', 'Vorsorge im Blick haben, Termine vereinbaren, Unterlagen mitnehmen'],
+          ['Geburtstage', 'Geschenk besorgen, wenn man erinnert wird', 'Termine kennen, Geschenk planen, besorgen, gratulieren'],
+          ['Wäsche', 'Wäsche aufhängen, wenn man gebeten wird', 'Sammeln, waschen, trocknen, wegräumen, Waschmittel nachkaufen'],
+        ],
+      },
     },
     {
       heading: 'Wenn du derzeit weniger im Kopf hast',

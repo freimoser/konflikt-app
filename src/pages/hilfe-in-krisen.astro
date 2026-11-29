@@ -74,6 +74,27 @@ const jsonLd = JSON.stringify({
       <li><strong>Telefon:</strong> <a class="tel" href="tel:116006">116 006</a></li>
       <li><strong>Online:</strong> <a href="https://weisser-ring.de/hilfe-fuer-opfer/opfer-telefon" target="_blank" rel="noopener noreferrer">weisser-ring.de/hilfe-fuer-opfer/opfer-telefon</a></li>
     </ul>
+
+    <h2>Nummer gegen Kummer: für Kinder, Jugendliche und Eltern</h2>
+    <p>Kostenlos und anonym. Das Kinder- und Jugendtelefon ist montags bis samstags von 14 bis 20 Uhr erreichbar, das Elterntelefon montags, mittwochs und freitags von 9 bis 17 Uhr sowie dienstags und donnerstags von 9 bis 19 Uhr.</p>
+    <ul>
+      <li><strong>Kinder und Jugendliche:</strong> <a class="tel" href="tel:116111">116 111</a></li>
+      <li><strong>Eltern und Bezugspersonen:</strong> <a class="tel" href="tel:08001110550">0800 111 0550</a></li>
+      <li><strong>Online:</strong> <a href="https://www.nummergegenkummer.de/" target="_blank" rel="noopener noreferrer">www.nummergegenkummer.de</a></li>
+    </ul>
+
+    <h2>In Österreich</h2>
+    <ul>
+      <li><strong>TelefonSeelsorge (rund um die Uhr, kostenlos):</strong> <a class="tel" href="tel:142">142</a> – <a href="https://www.telefonseelsorge.at/" target="_blank" rel="noopener noreferrer">telefonseelsorge.at</a></li>
+      <li><strong>Rat auf Draht für Kinder und Jugendliche (rund um die Uhr):</strong> <a class="tel" href="tel:147">147</a> – <a href="https://www.rataufdraht.at/" target="_blank" rel="noopener noreferrer">rataufdraht.at</a></li>
+    </ul>
+
+    <h2>In der Schweiz</h2>
+    <ul>
+      <li><strong>Die Dargebotene Hand (rund um die Uhr):</strong> <a class="tel" href="tel:143">143</a> – <a href="https://www.143.ch/" target="_blank" rel="noopener noreferrer">143.ch</a></li>
+      <li><strong>Beratung für Kinder und Jugendliche (rund um die Uhr):</strong> <a class="tel" href="tel:147">147</a> – <a href="https://www.147.ch/" target="_blank" rel="noopener noreferrer">147.ch</a></li>
+    </ul>
+    <p>Die Euro-Notrufnummer 112 erreichst du in allen EU-Ländern. Alle Nummern ohne Länderangabe gelten für Deutschland.</p>
   </div>
 
   <style>
@@ -98,7 +119,7 @@ const jsonLd = JSON.stringify({
 </style>
   <section class="sources" aria-labelledby="quellen">
     <h2 id="quellen">Quellen</h2>
-    <p>Alle Nummern und Erreichbarkeiten haben wir am {checkedLabel} auf den offiziellen Seiten geprüft:</p>
+    <p>Die Nummern und Erreichbarkeiten haben wir auf den offiziellen Seiten geprüft – die deutschen Hilfetelefone zuletzt am {checkedLabel}, die übrigen am angegebenen Datum:</p>
     <ul>
       {helplineSources.map(h => (
         <li><a href={h.url} rel="noopener noreferrer">{h.name}</a>: {h.detail}</li>

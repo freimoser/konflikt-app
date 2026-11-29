@@ -14,6 +14,8 @@ const files = [];
   }
 })(DIST);
 
+// Wörter, die absichtlich Groß-/Kleinschreibung mischen (Marken, Abkürzungen) – alles andere deutet auf verschluckte Leerzeichen hin.
+const MIXED_OK = new Set(['WhatsApp', 'TelefonSeelsorge', 'GitHub', 'iPhone', 'LinkedIn', 'YouTube', 'JavaScript', 'IndexNow', 'localStorage', 'BayLDA', 'MStV', 'PuddleDancer', 'MediationsG', 'WGs', 'PDFs']);
 const decode = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const pages = {};
 const inbound = {};
@@ -35,6 +37,8 @@ for (const file of files) {
     noAlt: (html.match(/<img(?![^>]*\balt=)[^>]*>/g) || []).length,
     ldErrors,
     glued: (html.match(/[A-Za-zäöüÄÖÜß.?!:,;)“"]<a /g) || []).length,
+    gluedWords: [...html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ')
+      .matchAll(/[\wäöüÄÖÜß]*[a-zäöüß][A-ZÄÖÜ][\wäöüÄÖÜß]*/g)].map(m => m[0]).filter(w => !MIXED_OK.has(w)),
   };
 }
 
@@ -51,6 +55,7 @@ const checks = {
   'Bilder ohne alt': indexable.filter(([, p]) => p.noAlt).map(([u]) => u),
   'JSON-LD nicht lesbar': indexable.filter(([, p]) => p.ldErrors).map(([u]) => u),
   'Verklebte Links': indexable.filter(([, p]) => p.glued).map(([u, p]) => `${u} (${p.glued})`),
+  'Verklebte Wörter': indexable.filter(([, p]) => p.gluedWords.length).map(([u, p]) => `${u} (${p.gluedWords.slice(0, 3).join(', ')})`),
   'Titel > 60 Zeichen': indexable.filter(([, p]) => p.title.length > 60).map(([u, p]) => `${u} (${p.title.length})`),
   'Description außerhalb 100–155': indexable
     .filter(([, p]) => p.desc.length < 100 || p.desc.length > 155)

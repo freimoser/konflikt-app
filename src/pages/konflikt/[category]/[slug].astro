@@ -223,11 +223,11 @@ const jsonLd = JSON.stringify({
       {conflict.dos && conflict.dos.length > 0 && (
         <div class="dos-donts-grid">
           <div class="dos-box">
-            <h3>✅ Das hilft</h3>
+            <h3>Das hilft</h3>
             <ul>{conflict.dos.map(d => <li>{d}</li>)}</ul>
           </div>
           <div class="donts-box">
-            <h3>❌ Lieber nicht</h3>
+            <h3>Lieber nicht</h3>
             <ul>{conflict.donts.map(d => <li>{d}</li>)}</ul>
           </div>
         </div>
@@ -243,7 +243,7 @@ const jsonLd = JSON.stringify({
 
         {conflict.two_party?.goal && (
           <div class="section-card goal-box">
-            <h3>🎯 Ziel</h3>
+            <h3>Ziel</h3>
             <p>{conflict.two_party.goal}</p>
           </div>
         )}

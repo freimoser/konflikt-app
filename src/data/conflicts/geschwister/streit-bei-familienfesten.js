@@ -20,8 +20,8 @@ export default {
     },
     steps: [
       'Merke früh, wenn der Ton kippt, zum Beispiel an spitzen Bemerkungen, lauter werdenden Stimmen oder dem ersten alten Vorwurf.',
-      'Steig nicht auf die Provokation ein, sondern benenne ruhig, was gerade passiert: "Wir sind wieder beim alten Thema."',
-      'Schlage einen Aufschub vor: "Das ist mir wichtig, aber nicht heute. Lass uns nächste Woche in Ruhe reden."',
+      'Steig nicht auf die Provokation ein, sondern benenne ruhig, was gerade passiert: „Wir sind wieder beim alten Thema.“',
+      'Schlage einen Aufschub vor: „Das ist mir wichtig, aber nicht heute. Lass uns nächste Woche in Ruhe reden.“',
       'Lenke aktiv um, etwa auf die Kinder, das Essen, ein Spiel oder einen gemeinsamen Spaziergang.',
       'Halte deine Partnerin oder deinen Partner aus dem Schlagabtausch heraus und bitte darum, nicht für dich zu kämpfen.',
       'Nimm dir eine kurze Pause an der frischen Luft, wenn du merkst, dass du selbst wütend wirst.',
@@ -41,7 +41,7 @@ export default {
         reaction: 'Du hast recht, das ist eine Sache zwischen uns beiden. Ich bitte ihn, sich rauszuhalten, und ich bitte dich, dass wir es später in Ruhe besprechen.'
       }
     ],
-    boundary: 'Wenn dein Bruder oder deine Schwester nach deiner Bitte weiter provoziert, ziehst du die Konsequenz ohne Drama: "Ich habe gesagt, dass ich heute nicht darüber streite. Wir fahren jetzt, ich melde mich nächste Woche." Du darfst auch entscheiden, künftig nur für eine begrenzte Zeit zu kommen, getrennt zu feiern oder Feste an neutralen Orten vorzuschlagen. Bei Beleidigungen vor den Kindern, Drohungen oder körperlichen Angriffen gehst du sofort und holst dir Hilfe.'
+    boundary: 'Wenn dein Bruder oder deine Schwester nach deiner Bitte weiter provoziert, ziehst du die Konsequenz ohne Drama: „Ich habe gesagt, dass ich heute nicht darüber streite. Wir fahren jetzt, ich melde mich nächste Woche.“ Du darfst auch entscheiden, künftig nur für eine begrenzte Zeit zu kommen, getrennt zu feiern oder Feste an neutralen Orten vorzuschlagen. Bei Beleidigungen vor den Kindern, Drohungen oder körperlichen Angriffen gehst du sofort und holst dir Hilfe.'
   },
   two_party: {
     goal: 'Familienfeste, bei denen ihr als Geschwister entspannt zusammen feiern könnt, weil Planung, heikle Themen und der Umgang mit Konflikten vorher geklärt sind und niemand den Festtag als Bühne für alte Rechnungen nutzt.',
@@ -66,7 +66,7 @@ export default {
       'Ihr vereinbart ein Stopp-Signal und eine gemeinsame Regel, was passiert, wenn es trotzdem eskaliert.',
       'Nach dem Fest sprecht ihr kurz darüber, was gut lief und was ihr beim nächsten Mal anders machen wollt.'
     ],
-    agreement: 'An Feiertagen sprechen wir nicht über Erbe, Pflege der Eltern und alte Streitgeschichten. Diese Themen besprechen wir in einem eigenen Treffen im Januar. Weihnachten feiern wir abwechselnd: dieses Jahr am Heiligabend bei den Eltern, den ersten Feiertag jede Familie für sich. Wenn es laut wird, sagt eine Person "Pause", und wir unterbrechen das Gespräch ohne Diskussion. Nach den Feiertagen telefonieren wir und schauen, wie es war.'
+    agreement: 'An Feiertagen sprechen wir nicht über Erbe, Pflege der Eltern und alte Streitgeschichten. Diese Themen besprechen wir in einem eigenen Treffen im Januar. Weihnachten feiern wir abwechselnd: dieses Jahr am Heiligabend bei den Eltern, den ersten Feiertag jede Familie für sich. Wenn es laut wird, sagt eine Person „Pause“, und wir unterbrechen das Gespräch ohne Diskussion. Nach den Feiertagen telefonieren wir und schauen, wie es war.'
   },
   dos: [
     'Heikle Themen vor dem Fest in einem eigenen Gespräch klären oder bewusst vertagen.',

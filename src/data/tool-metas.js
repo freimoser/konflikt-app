@@ -17,6 +17,7 @@ export const toolMetas = {
   'partner/unterschiedliche-naehebeduerfnisse': 'Du wünschst dir mehr Nähe oder mehr Abstand als dein:e Partner:in? Mit diesen Sätzen sprecht ihr darüber, ohne Druck und ohne Schuldzuweisung.',
   'partner/verschiedene-zukunftsplaene': 'Kinder, Wohnort, Heirat: Wenn eure Lebenspläne auseinandergehen, helfen dir diese Formulierungen und ein klarer Ablauf, offen und ohne Ultimatum zu reden.',
   'partner/pinkeln-in-der-dusche': 'Ein kleines Badthema mit großer Ekelgrenze: Mit Sätzen in drei Tonlagen sprichst du es locker oder ernst an, und ihr vereinbart eine Regel fürs Bad.',
+  'nachbarn/zu-laut': 'Nachbar zu laut? Mit diesen Sätzen sprichst du Lärm ruhig an – in drei Tonlagen, mit Lärmprotokoll und nächsten Schritten, falls das Gespräch nicht reicht.',
   'nachbarn/beschwert-sich-staendig': 'Zettel, Klopfen, Meldungen an die Hausverwaltung: So sprichst du deine Nachbar:innen fair an, mit Formulierungen und Antworten auf typische Einwände.',
   'nachbarn/muell-und-geruch': 'Volle Tonnen, Säcke im Flur, Gestank in der Wohnung? Hier findest du Formulierungen, um Nachbar:innen ohne Anklage anzusprechen, und einen klaren Ablauf.',
   'nachbarn/haustiere-stoeren': 'Der Hund bellt, die Katze nutzt dein Beet? So sprichst du Tierhalter:innen freundlich an, mit Sätzen in drei Tonlagen und Antworten auf typische Einwände.',
