@@ -7,7 +7,7 @@ export default {
   icon: '🎂',
   h1: 'Geburtstag vergessen: Ehrlich entschuldigen – oder sagen, dass es wehgetan hat',
   meta: 'Geburtstag vergessen? Ehrliche Sätze für Partner:in, Freund:innen, Eltern und Job – und was du sagst, wenn jemand deinen Geburtstag vergessen hat.',
-  summary: 'Du hast einen Geburtstag verpasst oder deiner wurde vergessen: Hier findest du ehrliche Entschuldigungen für Partner:in, Freund:innen, Eltern und Kolleg:innen, Sätze ohne Ausreden und Worte, mit denen du sagst, dass es dich getroffen hat, ohne Vorwurf.',
+  summary: 'Wer einen Geburtstag vergessen hat, meldet sich am besten sofort mit einer kurzen, ehrlichen Entschuldigung ohne Ausreden, gratuliert nachträglich und bietet eine Wiedergutmachung an, die zur Beziehung passt. Wurde dein Geburtstag vergessen, darfst du sagen, dass es dich getroffen hat – als Ich-Botschaft statt als Vorwurf.',
   origin: '',
   intro: 'Du schaust aufs Handy, siehst das Datum und dir wird heiß: Gestern hatte deine beste Freundin Geburtstag, und du hast nichts geschrieben. Oder es ist umgekehrt: Dein Tag ist vorbei, und ausgerechnet die Person, von der du am meisten eine Nachricht erwartet hast, hat sich nicht gemeldet. Ein vergessener Geburtstag ist kein großes Drama, aber er trifft einen empfindlichen Punkt, weil er die Frage berührt: Bin ich dir wichtig? Dieser Ratgeber hilft dir auf beiden Seiten. Wenn du vergessen hast, findest du ehrliche Formulierungen für unterschiedliche Beziehungen und Ideen, wie du es wiedergutmachst, ohne zu übertreiben. Wenn du vergessen wurdest, findest du Sätze, mit denen du deine Enttäuschung zeigst, ohne eine Anklage daraus zu machen.',
   sections: [

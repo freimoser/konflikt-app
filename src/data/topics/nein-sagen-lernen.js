@@ -7,7 +7,7 @@ export default {
   icon: '✋',
   h1: 'Nein sagen lernen: Freundlich ablehnen, ohne schlechtes Gewissen',
   meta: 'Nein sagen lernen: warum es so schwerfällt, Formulierungen für Job, Familie und Freundeskreis, klares Nein statt Vertrösten und Umgang mit Schuldgefühlen.',
-  summary: 'Warum ein Nein so schwer über die Lippen geht, wie du freundlich und klar ablehnst – im Job, in der Familie und unter Freund:innen – und wie du mit Gegendruck und schlechtem Gewissen umgehst.',
+  summary: 'Nein sagen fällt schwer, weil wir Ablehnung und Streit vermeiden wollen. Leichter wird es mit einer kurzen Bedenkzeit, einem freundlichen, klaren Satz ohne lange Rechtfertigung und der Bereitschaft, beim Nein zu bleiben – im Job, in der Familie und unter Freund:innen, auch wenn jemand Druck macht.',
   origin: '',
   intro: 'Du hast Ja gesagt, obwohl du eigentlich Nein meintest. Zur Zusatzaufgabe am Freitagnachmittag, zum Umzugshelfen am einzigen freien Wochenende, zum Familienessen, auf das du keine Kraft hast. Im Moment fühlt sich das Ja leichter an, hinterher ärgerst du dich – über die anderen, vor allem aber über dich selbst. Nein sagen ist keine Frage von Charakterstärke, sondern eine Fähigkeit, die du üben kannst. Ein gutes Nein ist nicht unhöflich. Es schützt deine Zeit, deine Kraft und am Ende auch deine Beziehungen, weil dein Ja wieder etwas bedeutet.',
   sections: [

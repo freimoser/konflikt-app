@@ -7,7 +7,7 @@ export default {
   icon: '🏖️',
   h1: 'Streit im Urlaub vermeiden: So wird die Reise entspannt – zu zweit, mit Familie oder Freund:innen',
   meta: 'Streit im Urlaub vermeiden: Erwartungen vorher klären, Geld und Tempo absprechen, Zeit allein einplanen und akute Streits unterwegs ruhig entschärfen.',
-  summary: 'Warum es ausgerechnet in den schönsten Wochen des Jahres oft kracht und wie du mit klaren Absprachen zu Geld, Tempo und Freiräumen entspannter reist – zu zweit, mit Kindern oder in der Gruppe.',
+  summary: 'Im Urlaub kracht es oft, weil hohe Erwartungen auf ungewohnt viel gemeinsame Zeit, Geldfragen und unterschiedliches Tempo treffen. Entspannter wird es, wenn ihr vorher Budget, Tagesrhythmus und Freiräume absprecht und Unstimmigkeiten früh und kurz ansprecht – zu zweit, mit Kindern oder in der Gruppe.',
   origin: '',
   intro: 'Monatelang hast du dich auf den Urlaub gefreut. Und dann stehst du am zweiten Tag in einer fremden Stadt, es ist heiß, alle haben Hunger, und ihr streitet darüber, ob ihr noch ins Museum geht oder endlich an den Strand. Streit im Urlaub ist so verbreitet, dass viele ihn fast schon einplanen. Das liegt nicht daran, dass ihr nicht zueinander passt. Im Urlaub treffen hohe Erwartungen auf ungewohnte Umgebung, viel gemeinsame Zeit und wenig Rückzugsmöglichkeiten. Mit ein paar Absprachen vor der Reise und einigen Strategien für unterwegs wird es deutlich entspannter.',
   sections: [

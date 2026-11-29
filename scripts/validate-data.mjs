@@ -9,6 +9,7 @@ import { readdirSync } from 'node:fs';
 import { glossar } from '../src/data/glossar.js';
 import { getQuickAnswer } from '../src/data/quick-answers/index.js';
 import { seoTitles } from '../src/data/seo-titles.js';
+import { ratgeberHeadings, DEFAULT_HEADINGS } from '../src/data/ratgeber-headings.js';
 import { areas as ichAreas, genericRequests } from '../src/data/ich-baukasten.js';
 import { toolMetas } from '../src/data/tool-metas.js';
 
@@ -94,6 +95,16 @@ for (const t of topics) {
   if (t.seoTitle && t.seoTitle.length > 44) errors.push(`thema/${t.slug}: seoTitle ${t.seoTitle.length} Zeichen (max. 44)`);
   if (t.meta && t.meta.length > 155) errors.push(`thema/${t.slug}: meta ${t.meta.length} Zeichen (max. 155)`);
   checkNumbers(`thema/${t.slug}`, JSON.stringify(t));
+}
+
+// Eigene Ratgeber-Überschriften: nur für existierende Seiten, bekannte Felder, ≤ 70 Zeichen
+for (const [key, h] of Object.entries(ratgeberHeadings)) {
+  const [cat, slug] = key.split('/');
+  if (!getConflict(cat, slug)) errors.push(`ratgeber-headings: Seite fehlt → ${key}`);
+  for (const [field, text] of Object.entries(h)) {
+    if (!(field in DEFAULT_HEADINGS)) errors.push(`ratgeber-headings/${key}: unbekanntes Feld „${field}“`);
+    if (typeof text !== 'string' || !text.trim() || text.length > 70) errors.push(`ratgeber-headings/${key}.${field}: leer oder > 70 Zeichen`);
+  }
 }
 
 // Hub-Texte (optional je Kategorie, Format docs/loop/HUB-FORMAT.md)

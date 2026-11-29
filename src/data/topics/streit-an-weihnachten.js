@@ -7,7 +7,7 @@ export default {
   icon: '🎄',
   h1: 'Streit an Weihnachten vermeiden: So bleiben die Feiertage friedlich',
   meta: 'Streit an Weihnachten vermeiden: warum es an den Feiertagen knallt, wie du vorbereitest, heikle Themen umschiffst und rausgehst, bevor es eskaliert.',
-  summary: 'Warum es an Weihnachten so oft kracht und wie du mit klaren Absprachen, Zeitlimits und ruhigen Sätzen durch die Feiertage kommst – auch nach einer Trennung oder allein.',
+  summary: 'An Weihnachten treffen hohe Erwartungen, enge Zeitpläne und alte Familienrollen aufeinander – deshalb kracht es so oft. Was hilft: vorher klare Absprachen zu Besuchen und heiklen Themen, feste Zeitlimits und ein paar ruhige Sätze, mit denen du Gespräche freundlich beendest – auch nach einer Trennung oder allein.',
   origin: '',
   intro: 'Du freust dich eigentlich auf die Feiertage – und trotzdem liegt schon im November ein leiser Druck auf dem Magen. Wer fährt zu wem? Was sagt deine Mutter diesmal über deinen Job? Und wird dein Onkel beim dritten Glas Wein wieder über Politik anfangen? Streit an Weihnachten ist kein Zeichen dafür, dass mit deiner Familie etwas grundsätzlich nicht stimmt. Er entsteht, weil an wenigen Tagen besonders viel zusammenkommt: hohe Erwartungen, wenig Platz, alte Rollen und kaum Rückzugsmöglichkeiten. Die gute Nachricht: Vieles davon lässt sich vorher klären, und für den Rest gibt es Sätze und Strategien, die dir am Tisch helfen.',
   sections: [

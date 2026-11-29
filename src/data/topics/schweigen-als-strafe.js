@@ -8,7 +8,7 @@ export default {
   icon: '🤐',
   h1: 'Schweigen als Strafe: Wenn dein Gegenüber dich ignoriert – und was du tun kannst',
   meta: 'Schweigen als Strafe: woran du den Unterschied zu einer Streitpause erkennst, was du sagen kannst, wie du dich schützt und wann Schweigen Kontrolle ist.',
-  summary: 'Wenn jemand dich tagelang ignoriert, tut das weh. Hier erfährst du, wie du Rückzug von Schweigen als Druckmittel unterscheidest, was du sagen kannst und wo deine Grenzen liegen.',
+  summary: 'Schweigen als Strafe heißt, dass dich jemand absichtlich ignoriert, um Druck zu machen – anders als eine angekündigte Streitpause. Hilfreich ist, das Schweigen ruhig anzusprechen, ein Gespräch anzubieten und dich nicht zu entschuldigen, nur damit es aufhört. Wiederholtes Bestrafen durch Schweigen kann psychische Gewalt sein.',
   origin: '',
   intro: 'Du sagst „Guten Morgen“ und bekommst keine Antwort. Deine Nachrichten werden gelesen, aber nicht beantwortet. Am Tisch wird mit allen gesprochen, nur nicht mit dir. Und du weißt nicht einmal genau, was du falsch gemacht haben sollst. Schweigen kann lauter sein als jeder Streit. Es lässt dich im Ungewissen, bringt dich zum Grübeln und oft dazu, dich zu entschuldigen, nur damit es aufhört. Dieser Ratgeber hilft dir, die Situation einzuordnen: Wann braucht jemand einfach Abstand, und wann wird Schweigen zum Druckmittel? Was kannst du sagen, ohne dich klein zu machen? Und was tust du, wenn du selbst zu denen gehörst, die im Streit verstummen?',
   sections: [

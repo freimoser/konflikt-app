@@ -120,13 +120,22 @@ if (method.faqs?.length) {
       </ol>
     </nav>
 
-    {method.sections.map((s: { heading: string; paragraphs: string[]; list?: string[] }, i: number) => (
+    {method.sections.map((s: { heading: string; paragraphs: string[]; list?: string[]; table?: { caption: string; head: string[]; rows: string[][] } }, i: number) => (
       <>
         <section id={sectionId(i)}>
           <h2>{s.heading}</h2>
           {s.paragraphs.map(p => <p>{p}</p>)}
           {s.list && s.list.length > 0 && (
             <ul>{s.list.map(item => <li>{item}</li>)}</ul>
+          )}
+          {s.table && (
+            <div class="table-wrap">
+              <table class="data-table">
+                <caption>{s.table.caption}</caption>
+                <thead><tr>{s.table.head.map(h => <th scope="col">{h}</th>)}</tr></thead>
+                <tbody>{s.table.rows.map(r => <tr>{r.map((c, ci) => ci === 0 ? <th scope="row">{c}</th> : <td data-label={s.table!.head[ci]}>{c}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
           )}
         </section>
         {i === 1 && <AdSlot placement="in-article" sensitive={method.adsSensitive} />}
@@ -312,6 +321,23 @@ if (method.faqs?.length) {
   .muted { color: var(--text-light); font-size: 0.85rem; }
   .faq { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin-bottom: 0.5rem; }
   .faq summary { cursor: pointer; font-weight: 600; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--bg-white); }
+  .data-table caption { text-align: left; font-weight: 600; padding: 0 0 0.5rem; color: var(--text); }
+  .data-table th, .data-table td { border: 1px solid var(--border); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; line-height: 1.5; }
+  .data-table thead th { background: #F0F7F4; color: var(--primary-dark); }
+  .data-table tbody th { font-weight: 600; color: var(--text); }
+  .data-table td { color: var(--text-light); }
+  /* Mobil: jede Zeile als Karte, Spaltenname als Beschriftung – kein seitliches Scrollen. */
+  @media (max-width: 600px) {
+    .data-table caption { display: block; }
+    .data-table thead { display: none; }
+    .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; width: 100%; }
+    .data-table tr { border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 0.75rem; overflow: hidden; }
+    .data-table th, .data-table td { border: none; border-top: 1px solid var(--border); }
+    .data-table tbody th { border-top: none; background: #F0F7F4; color: var(--primary-dark); }
+    .data-table td::before { content: attr(data-label); display: block; font-size: 0.8rem; font-weight: 600; color: var(--text); margin-bottom: 0.15rem; }
+  }
   .glossary-terms div { margin-bottom: 0.75rem; }
   .glossary-terms dt { font-weight: 600; }
   .glossary-terms dd { margin: 0.15rem 0 0; color: var(--text-light); }

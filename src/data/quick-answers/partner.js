@@ -11,27 +11,27 @@ export default {
   },
   'keine-zeit': {
     toolAnswer: 'Sprich das Fehlen von Zweisamkeit ohne Vorwurf an und schlage gleich einen konkreten, festen Termin vor. Zum Beispiel: „Ich vermisse Zeit nur mit dir. Wollen wir uns jeden Donnerstagabend freihalten, ohne Handy und ohne Erledigungen?“',
-    ratgeberAnswer: 'Oft wird Anwesenheit mit Verbindung verwechselt: Gemeinsam essen oder Termine absprechen fühlt sich für eine Person nach Zeit an, für die andere nicht. Dauerhaft hilft es, ungeteilte Paarzeit fest einzuplanen und genauso ernst zu nehmen wie andere Verpflichtungen.',
+    ratgeberAnswer: 'Oft wird Anwesenheit mit Verbindung verwechselt: Gemeinsam essen oder Termine absprechen fühlt sich für eine Person nach Zeit an, für die andere nicht. Auf Dauer hilft es, ungeteilte Paarzeit fest einzuplanen und genauso ernst zu nehmen wie andere Verpflichtungen.',
     ratgeberTitle: 'Warum Paaren die Zeit füreinander fehlt',
   },
   'eifersucht': {
     toolAnswer: 'Trenne im Gespräch das Gefühl vom Verhalten: Unsicherheit darf Thema sein, Kontrolle nicht. Zum Beispiel: „Ich nehme deine Unsicherheit ernst, aber mein Handy bleibt meins. Lass uns lieber darüber reden, was dir Sicherheit geben würde.“',
-    ratgeberAnswer: 'Eifersucht entsteht oft aus alten Verletzungen oder eigener Unsicherheit, die durch heutige Situationen wieder angestoßen werden. Langfristig hilft, Gefühle offen zu besprechen, Vertrauen durch Verlässlichkeit zu stärken und Kontrolle klar auszuschließen.',
+    ratgeberAnswer: 'Eifersucht entsteht oft aus alten Verletzungen oder eigener Unsicherheit, die durch heutige Situationen wieder angestoßen werden. Vertrauen wächst, wenn ihr Gefühle offen besprecht, euch aufeinander verlassen könnt und Kontrolle klar ausschließt.',
     ratgeberTitle: 'Woher Eifersucht kommt und was dagegen hilft',
   },
   'smartphone-staendig': {
     toolAnswer: 'Beschreibe, wie sich die ständigen Blicke aufs Display für dich anfühlen, und schlage handyfreie Momente vor. Zum Beispiel: „Beim Essen fühle ich mich neben deinem Handy oft abgemeldet. Können wir die Telefone dann in die Küche legen?“',
-    ratgeberAnswer: 'Der Griff zum Smartphone ist meist eine eingeübte Gewohnheit, die kaum noch bewusst passiert, und kein Zeichen mangelnder Liebe. Dauerhaft helfen gemeinsame handyfreie Zeiten und Orte, die beide mittragen, statt einzelner Ermahnungen im Moment.',
+    ratgeberAnswer: 'Der Griff zum Smartphone ist meist eine eingeübte Gewohnheit, die kaum noch bewusst passiert, und kein Zeichen mangelnder Liebe. Mit der Zeit helfen gemeinsame handyfreie Zeiten und Orte, die beide mittragen, statt einzelner Ermahnungen im Moment.',
     ratgeberTitle: 'Warum das Handy zwischen Paaren steht',
   },
   'streit-um-geld': {
     toolAnswer: 'Sprecht in einer ruhigen Stunde über Geld und legt gemeinsam fest, ab welchem Betrag ihr euch vorher absprecht. Zum Beispiel: „Ich möchte, dass wir uns beide sicher fühlen. Wollen wir eine Grenze festlegen, ab der wir größere Käufe kurz besprechen?“',
-    ratgeberAnswer: 'Hinter Geldstreit stehen meist unterschiedliche Prägungen: Für die eine Person bedeutet Sparen Sicherheit, für die andere bedeutet Ausgeben Freiheit. Dauerhaft helfen ein offenes Gespräch über diese Werte und klare, faire Regeln für gemeinsame Kosten.',
+    ratgeberAnswer: 'Hinter Geldstreit stehen meist unterschiedliche Prägungen: Für die eine Person bedeutet Sparen Sicherheit, für die andere bedeutet Ausgeben Freiheit. Nachhaltig helfen ein offenes Gespräch über diese Werte und klare, faire Regeln für gemeinsame Kosten.',
     ratgeberTitle: 'Warum Paare über Geld streiten',
   },
   'unterschiedliche-naehebeduerfnisse': {
     toolAnswer: 'Sprich über dein Bedürfnis, ohne Druck zu machen, und frag nach, was dein Gegenüber gerade braucht. Zum Beispiel: „Ich wünsche mir mehr Nähe, will dich aber nicht bedrängen. Was würde dir helfen, damit wir beide auf unsere Kosten kommen?“',
-    ratgeberAnswer: 'Menschen regulieren Stress unterschiedlich: Die einen beruhigen sich durch Nähe und Berührung, die anderen brauchen erst Abstand und Ruhe. Langfristig hilft, beide Bedürfnisse als gleichwertig anzuerkennen und verlässliche Rituale für Nähe und Rückzug zu finden.',
+    ratgeberAnswer: 'Menschen regulieren Stress unterschiedlich: Die einen beruhigen sich durch Nähe und Berührung, die anderen brauchen erst Abstand und Ruhe. Dauerhaft hilft, beide Bedürfnisse als gleichwertig anzuerkennen und verlässliche Rituale für Nähe und Rückzug zu finden.',
     ratgeberTitle: 'Warum Nähebedürfnisse so verschieden sind',
   },
   'verschiedene-zukunftsplaene': {
@@ -41,7 +41,7 @@ export default {
   },
   'pinkeln-in-der-dusche': {
     toolAnswer: 'Sprich das Badthema kurz und ohne Spott an und beschreibe deine persönliche Grenze bei der gemeinsamen Dusche. Zum Beispiel: „Für mich ist das eine echte Ekelgrenze. Könntest du in unserer Dusche bitte darauf verzichten?“',
-    ratgeberAnswer: 'Solche Badgewohnheiten stammen oft aus dem früheren Zuhause und fallen erst im gemeinsamen Bad als Unterschied auf. Dauerhaft hilft, Ekelgrenzen ernst zu nehmen und eine klare Regel für die gemeinsam genutzte Dusche zu vereinbaren.',
+    ratgeberAnswer: 'Solche Badgewohnheiten stammen oft aus dem früheren Zuhause und fallen erst im gemeinsamen Bad als Unterschied auf. Auf Dauer hilft, Ekelgrenzen ernst zu nehmen und eine klare Regel für die gemeinsam genutzte Dusche zu vereinbaren.',
     ratgeberTitle: 'Pinkeln in der Dusche: Warum es so stört',
   },
 };

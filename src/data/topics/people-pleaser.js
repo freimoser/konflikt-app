@@ -7,7 +7,7 @@ export default {
   icon: '🫶',
   h1: 'People Pleaser: Das Muster erkennen und im Gespräch aussteigen',
   meta: 'People Pleaser erkennen: woran du das Muster merkst, woher es kommen kann, was es kostet und mit welchen Sätzen du in Gesprächen ehrlicher wirst.',
-  summary: 'Immer Ja sagen, niemanden enttäuschen, für die Stimmung aller zuständig sein: Hier erfährst du, woran du People Pleasing erkennst, was es dich kostet und wie du in Gesprächen Schritt für Schritt ehrlicher wirst.',
+  summary: 'Ein People Pleaser stellt die Wünsche und Gefühle anderer fast immer über die eigenen, oft aus Angst vor Ablehnung oder Streit. Aus dem Muster kommst du in kleinen Schritten: vor Zusagen kurz innehalten, eigene Vorlieben aussprechen und aushalten, dass andere einmal enttäuscht sind.',
   origin: '',
   intro: 'Du sagst „Klar, kein Problem“, obwohl du eigentlich keine Zeit hast. Du entschuldigst dich, wenn jemand anderes dich anrempelt. Beim Restaurant-Abend sagst du „Mir egal, entscheidet ihr“, und hinterher ärgerst du dich über die Pizza, die du nie wolltest. Wenn deine Partnerin schlecht gelaunt ist, suchst du sofort nach dem Fehler bei dir. Viele Menschen erkennen sich in solchen Szenen wieder und nennen sich selbst People Pleaser. Das ist kein Makel, sondern meist eine Gewohnheit, die einmal gute Gründe hatte. Dieser Ratgeber hilft dir, das Muster bei dir zu erkennen, zu verstehen, was es dich kostet, und in Gesprächen nach und nach ehrlicher zu werden – ohne von heute auf morgen ein anderer Mensch werden zu müssen.',
   sections: [

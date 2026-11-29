@@ -17,12 +17,16 @@ export default {
         'Rosenberg beschreibt vier Bausteine, die in einem Gespräch zusammenwirken: Du benennst eine konkrete Beobachtung, sagst, welches Gefühl sie in dir auslöst, machst das dahinterliegende Bedürfnis sichtbar und formulierst eine klare Bitte. Diese Reihenfolge ist kein starres Skript, sondern eine Denkhilfe, um in angespannten Momenten sortiert zu bleiben.',
         'Wichtig ist: Die vier Schritte gelten in beide Richtungen. Du kannst sie nutzen, um dich selbst auszudrücken, und du kannst mit ihnen zuhören – also erraten, was dein Gegenüber beobachtet, fühlt, braucht und sich wünscht. Gerade dieser zweite Teil wird oft übersehen.',
       ],
-      list: [
-        'Beobachtung: „Als du gestern um 22 Uhr nach Hause kamst …“',
-        'Gefühl: „… war ich beunruhigt …“',
-        'Bedürfnis: „… weil mir Verlässlichkeit wichtig ist.“',
-        'Bitte: „Magst du mir künftig kurz schreiben, wenn es später wird?“',
-      ],
+      table: {
+        caption: 'Die vier Schritte der Gewaltfreien Kommunikation',
+        head: ['Schritt', 'Was du tust', 'Beispielsatz'],
+        rows: [
+          ['1. Beobachtung', 'Beschreiben, was passiert ist – ohne Bewertung', '„Als du gestern um 22 Uhr nach Hause kamst …“'],
+          ['2. Gefühl', 'Sagen, was das in dir auslöst', '„… war ich beunruhigt …“'],
+          ['3. Bedürfnis', 'Benennen, was dir dahinter wichtig ist', '„… weil mir Verlässlichkeit wichtig ist.“'],
+          ['4. Bitte', 'Eine konkrete, erfüllbare Bitte formulieren', '„Magst du mir künftig kurz schreiben, wenn es später wird?“'],
+        ],
+      },
     },
     {
       heading: 'Beobachtung statt Bewertung',
@@ -51,6 +55,22 @@ export default {
         'Eine Bitte ist konkret, positiv formuliert und im Hier und Jetzt machbar. „Hör auf, so egoistisch zu sein“ ist weder konkret noch positiv. „Wärst du bereit, am Wochenende einen Abend mit mir zu planen?“ schon. Der entscheidende Unterschied zur Forderung zeigt sich aber erst, wenn dein Gegenüber Nein sagt: Reagierst du mit Druck, Schuldgefühlen oder Strafe, war es eine Forderung.',
         'Ein Nein ist in der GFK kein Ende, sondern eine Information: Dein Gegenüber sagt Ja zu einem eigenen Bedürfnis. Du kannst nachfragen, was ihm oder ihr gerade wichtig ist, und gemeinsam nach einer Lösung suchen, die beide Seiten berücksichtigt.',
       ],
+    },
+    {
+      heading: 'Gefühle und Bedürfnisse: Wörter für den Alltag',
+      paragraphs: [
+        'Viele Menschen merken beim Üben, wie schwer es ist, das eigene Gefühl genau zu benennen. Eine kleine Auswahl an Wörtern hilft. Wichtig ist die letzte Zeile: Diese Wörter klingen wie Gefühle, beschreiben aber eher, was jemand anderes angeblich getan hat – und kommen deshalb als Vorwurf an.',
+      ],
+      table: {
+        caption: 'Wortauswahl für Schritt 2 und 3',
+        head: ['Kategorie', 'Beispiele'],
+        rows: [
+          ['Gefühle bei erfüllten Bedürfnissen', 'erleichtert, froh, dankbar, ruhig, zuversichtlich, berührt, entspannt, verbunden'],
+          ['Gefühle bei unerfüllten Bedürfnissen', 'traurig, enttäuscht, ärgerlich, gereizt, besorgt, erschöpft, unsicher, einsam'],
+          ['Häufige Bedürfnisse', 'Verlässlichkeit, Ruhe, Wertschätzung, Nähe, Mitsprache, Fairness, Sicherheit, Freiraum'],
+          ['Keine Gefühle, sondern Deutungen', 'übergangen, ignoriert, ausgenutzt, manipuliert, im Stich gelassen, bevormundet'],
+        ],
+      },
     },
     {
       heading: 'Giraffensprache und Wolfssprache',

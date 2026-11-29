@@ -41,7 +41,8 @@ const breadcrumbs = [
       <span class="cat-icon" aria-hidden="true">{category.icon}</span>
       <h1>{h1}</h1>
     </div>
-    {hub ? hub.toolIntro.map((para: string) => <p class="cat-desc">{para}</p>) : <p class="cat-desc">{category.summary}</p>}
+    {/* Mobil soll die Auswahl früh sichtbar sein: nur der erste Einleitungsabsatz steht vor der Liste. */}
+    {hub ? <p class="cat-desc">{hub.toolIntro[0]}</p> : <p class="cat-desc">{category.summary}</p>}
 
     <p class="section-label">Wähle dein Problem:</p>
 
@@ -56,6 +57,8 @@ const breadcrumbs = [
         ))
       }
     </div>
+
+    {hub && hub.toolIntro.slice(1).map((para: string) => <p class="cat-desc cat-desc-after">{para}</p>)}
 
     {hub?.quickTips?.length > 0 && (
       <aside class="quick-tips">
@@ -117,6 +120,7 @@ const breadcrumbs = [
   .cat-header h1 {
     margin: 0;
   }
+  .cat-desc-after { margin-top: 1.5rem; }
   .cat-desc {
     color: var(--text-light);
     margin-bottom: 1.5rem;

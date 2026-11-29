@@ -6,7 +6,7 @@ export default {
   icon: '💼',
   h1: 'Konfliktgespräch am Arbeitsplatz führen: Vorbereitung, Ablauf, Formulierungen',
   meta: 'Konfliktgespräch am Arbeitsplatz: Vorbereitung, Ablauf in Phasen, Formulierungen für den Einstieg, Umgang mit Abwehr und wann Betriebsrat oder HR hilft.',
-  summary: 'Wie du ein Konfliktgespräch mit Kolleg:innen oder Vorgesetzten vorbereitest, strukturiert führst und mit einer klaren Vereinbarung abschließt – und wann ein Einzelgespräch nicht der richtige Weg ist.',
+  summary: 'Ein Konfliktgespräch am Arbeitsplatz gelingt, wenn du es vorbereitest, mit einem konkreten Beispiel statt Vorwürfen einsteigst, beide Sichtweisen hörst und mit einer überprüfbaren Vereinbarung abschließt. Bei Mobbing, starkem Machtgefälle oder Drohungen ist ein Einzelgespräch nicht der richtige erste Schritt.',
   origin: '',
   intro: 'Seit Wochen ärgerst du dich über dieselbe Sache: Aufgaben, die bei dir landen, Kommentare im Meeting, Feedback, das nie kommt. Du nimmst dir vor, es anzusprechen, und schiebst es dann doch wieder auf – aus Sorge, die Stimmung zu verderben oder als schwierig zu gelten. Dabei wird ein ungeklärter Konflikt im Job selten von allein besser. Er kostet Konzentration, Schlaf und Freude an der Arbeit. Ein gut vorbereitetes Konfliktgespräch ist kein Angriff, sondern ein Angebot: Lass uns das klären, damit wir wieder vernünftig zusammenarbeiten können.',
   sections: [

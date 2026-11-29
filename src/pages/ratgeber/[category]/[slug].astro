@@ -14,6 +14,7 @@ import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
 import MethodLinks from '../../../components/MethodLinks.astro';
 import { normalizeConflict } from '../../../data/schema.js';
 import { getEscalation } from '../../../data/escalation.js';
+import { getRatgeberHeadings } from '../../../data/ratgeber-headings.js';
 
 export function getStaticPaths() {
   const paths = [];
@@ -30,6 +31,7 @@ export function getStaticPaths() {
 
 const { conflict, category } = Astro.props;
 const escalationInfo = getEscalation(category.id);
+const H = getRatgeberHeadings(category.id, conflict.slug);
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pageUrl = `${baseUrl}/ratgeber/${category.id}/${conflict.slug}/`;
 const toolUrl = `${baseUrl}/konflikt/${category.id}/${conflict.slug}/`;
@@ -160,27 +162,27 @@ const jsonLd = JSON.stringify(schemas);
     <nav class="toc" aria-label="Inhalt">
       <p class="toc-title">Inhalt</p>
       <ol>
-          {article.situation && <li><a href="#situation">Die Situation</a></li>}
-          {article.causes && article.causes.length > 0 && <li><a href="#ursachen">Warum passiert das? (Ursachen & Dynamiken)</a></li>}
-          {article.mistakes && article.mistakes.length > 0 && <li><a href="#fehler">Häufige Fehler</a></li>}
-          {article.strategy && <li><a href="#strategie">Langfristige Lösungsstrategie</a></li>}
-          {article.examples && article.examples.length > 0 && <li><a href="#beispiele">Beispiele & Perspektiven</a></li>}
-          {article.help && <li><a href="#hilfe">Wann Abstand oder Hilfe sinnvoll ist</a></li>}
-          {article.faqs && article.faqs.length > 0 && <li><a href="#faq">Häufige Fragen (FAQ)</a></li>}
+          {article.situation && <li><a href="#situation">{H.situation}</a></li>}
+          {article.causes && article.causes.length > 0 && <li><a href="#ursachen">{H.causes}</a></li>}
+          {article.mistakes && article.mistakes.length > 0 && <li><a href="#fehler">{H.mistakes}</a></li>}
+          {article.strategy && <li><a href="#strategie">{H.strategy}</a></li>}
+          {article.examples && article.examples.length > 0 && <li><a href="#beispiele">{H.examples}</a></li>}
+          {article.help && <li><a href="#hilfe">{H.help}</a></li>}
+          {article.faqs && article.faqs.length > 0 && <li><a href="#faq">{H.faq}</a></li>}
       </ol>
     </nav>
 
     <div class="content-body">
       {article.situation && (
         <section id="situation">
-          <h2>Die Situation</h2>
+          <h2>{H.situation}</h2>
           <p>{article.situation}</p>
         </section>
       )}
 
       {article.causes && article.causes.length > 0 && (
         <section id="ursachen">
-          <h2>Warum passiert das? (Ursachen & Dynamiken)</h2>
+          <h2>{H.causes}</h2>
           <ul>
             {article.causes.map(cause => <li>{cause}</li>)}
           </ul>
@@ -191,7 +193,7 @@ const jsonLd = JSON.stringify(schemas);
 
       {article.mistakes && article.mistakes.length > 0 && (
         <section id="fehler">
-          <h2>Häufige Fehler</h2>
+          <h2>{H.mistakes}</h2>
           <ul>
             {article.mistakes.map(mistake => <li>{mistake}</li>)}
           </ul>
@@ -200,7 +202,7 @@ const jsonLd = JSON.stringify(schemas);
 
       {article.strategy && (
         <section id="strategie">
-          <h2>Langfristige Lösungsstrategie</h2>
+          <h2>{H.strategy}</h2>
           <p>{article.strategy}</p>
         </section>
       )}
@@ -209,7 +211,7 @@ const jsonLd = JSON.stringify(schemas);
 
       {article.examples && article.examples.length > 0 && (
         <section id="beispiele">
-          <h2>Beispiele & Perspektiven</h2>
+          <h2>{H.examples}</h2>
           <ul>
             {article.examples.map(ex => <li>{ex}</li>)}
           </ul>
@@ -218,7 +220,7 @@ const jsonLd = JSON.stringify(schemas);
 
       {article.help && (
         <section id="hilfe">
-          <h2>Wann Abstand oder Hilfe sinnvoll ist</h2>
+          <h2>{H.help}</h2>
           <p>{article.help}</p>
         </section>
       )}
@@ -234,7 +236,7 @@ const jsonLd = JSON.stringify(schemas);
 
       {article.faqs && article.faqs.length > 0 && (
         <section class="faq-section" id="faq">
-          <h2>Häufige Fragen (FAQ)</h2>
+          <h2>{H.faq}</h2>
           <div class="faq-list">
             {article.faqs.map(faq => (
               <details class="faq-item">

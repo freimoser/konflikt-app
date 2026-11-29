@@ -7,7 +7,7 @@ export default {
   icon: '😒',
   h1: 'Passiv-aggressives Verhalten: Beispiele erkennen und gelassen reagieren',
   meta: 'Passiv-aggressives Verhalten erkennen: typische Beispiele aus Beziehung, Job und WG, was dahinterstecken kann und mit welchen Sätzen du ruhig reagierst.',
-  summary: 'Spitze Bemerkungen, „vergessene“ Absprachen, ein knappes „Wie du meinst“: Hier erfährst du, woran du passiv-aggressives Verhalten erkennst und wie du es ansprichst, ohne selbst zurückzustacheln.',
+  summary: 'Passiv-aggressiv nennt man Verhalten, bei dem Ärger nicht offen ausgesprochen, sondern indirekt gezeigt wird – durch spitze Bemerkungen, „vergessene“ Absprachen oder ein knappes „Wie du meinst“. Am besten reagierst du ruhig: das konkrete Verhalten benennen, nach dem Anliegen fragen und ein direktes Gespräch anbieten.',
   origin: '',
   intro: 'Niemand sagt etwas Böses, und trotzdem liegt Spannung in der Luft. Die Mitbewohnerin hängt einen Zettel mit drei Ausrufezeichen an den Kühlschrank. Der Kollege setzt bei jeder Mail die Chefin in Kopie. Dein Partner sagt „Mach ruhig, ist ja deine Entscheidung“ und schweigt den restlichen Abend. Passiv-aggressives Verhalten ist zermürbend, weil der Ärger zwar spürbar ist, aber nie ausgesprochen wird – und wer ihn anspricht, hört oft: „Was hast du denn? Ich hab doch gar nichts gesagt.“ Dieser Ratgeber hilft dir, solche Muster zu erkennen, sie ruhig anzusprechen und auch bei dir selbst zu merken, wann du Ärger lieber über Umwege zeigst.',
   sections: [

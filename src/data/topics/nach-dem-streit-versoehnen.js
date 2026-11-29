@@ -6,7 +6,7 @@ export default {
   icon: '🤝',
   h1: 'Nach dem Streit versöhnen: Wie ihr wieder zueinanderfindet',
   meta: 'Nach dem Streit versöhnen: abkühlen statt schweigen, den ersten Schritt wagen, ein Reparaturgespräch führen und Entschuldigungen annehmen – mit Beispielen.',
-  summary: 'Wie ihr nach einem Streit wieder zueinanderfindet: vom Abkühlen über den ersten Schritt bis zum Reparaturgespräch, mit konkreten Sätzen für Beziehung, Familie und Freundschaft.',
+  summary: 'Versöhnung nach einem Streit gelingt meist in drei Schritten: erst abkühlen, dann einen kleinen ersten Schritt machen, etwa mit einem ehrlichen Satz zum eigenen Anteil, und schließlich in Ruhe ein Reparaturgespräch führen, in dem beide sagen, was verletzt hat und was sie sich künftig wünschen.',
   origin: '',
   intro: 'Der Streit ist vorbei, aber es fühlt sich nicht so an. Ihr redet nur das Nötigste, die Stimmung ist angespannt, und in deinem Kopf läuft das Gespräch weiter. Vielleicht wartest du darauf, dass die andere Person sich meldet. Vielleicht weißt du auch nicht, wie du anfangen sollst, ohne dass alles wieder hochkocht. Streit gehört zu jeder nahen Beziehung, ob in der Partnerschaft, mit Eltern, Geschwistern oder Freund:innen. Entscheidend ist oft weniger, wie heftig es war, sondern wie ihr danach wieder zusammenfindet. Versöhnung ist kein Zufall und keine Frage von Stolz, sondern etwas, das du bewusst gestalten kannst.',
   sections: [

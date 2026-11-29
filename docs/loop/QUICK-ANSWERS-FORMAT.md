@@ -24,3 +24,7 @@ Regeln
 - Bei Konflikten mit Sicherheitsbezug (Eifersucht, Ex-Partner, Kinder, Vermieter) keine Formulierung, die Kontrolle
   oder Gewalt verharmlost.
 - In Single-Quote-Strings Apostrophe vermeiden bzw. als \' schreiben; Anführungszeichen „…“ verwenden.
+
+
+**Abwechslung (seit 2026-11-29):** Satz 2 nicht mit „Langfristig“ oder „Dauerhaft“ beginnen – sonst wirken die
+Kurzantworten wie aus einer Vorlage. Eigene Zwischenüberschriften für Ratgeber: `src/data/ratgeber-headings.js`.

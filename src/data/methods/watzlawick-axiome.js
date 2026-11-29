@@ -15,13 +15,17 @@ export default {
       paragraphs: [
         'Ein Axiom ist ein Grundsatz, der nicht bewiesen werden muss, sondern als Ausgangspunkt dient. Watzlawick und seine Mitautoren beschrieben fünf solcher Grundsätze für die Kommunikation zwischen Menschen. In eigenen Worten zusammengefasst:',
       ],
-      list: [
-        'Axiom 1: Man kann nicht nicht kommunizieren – auch Schweigen und Wegsehen sagen etwas.',
-        'Axiom 2: Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt, und der Beziehungsaspekt bestimmt, wie der Inhalt ankommt.',
-        'Axiom 3: Wie eine Beziehung erlebt wird, hängt davon ab, wie beide Seiten den Ablauf gliedern – also wo für sie Ursache und Reaktion liegen.',
-        'Axiom 4: Menschen kommunizieren digital (mit Worten) und analog (mit Tonfall, Mimik, Gestik).',
-        'Axiom 5: Kommunikation verläuft symmetrisch, wenn sich beide als gleich sehen, oder komplementär, wenn sie sich ergänzen, etwa als führende und folgende Person.',
-      ],
+      table: {
+        caption: 'Die fünf Axiome nach Watzlawick',
+        head: ['Axiom', 'Kernaussage', 'Im Alltag'],
+        rows: [
+          ['1. Nicht nicht kommunizieren', 'Auch Schweigen und Wegsehen sind Botschaften.', 'Keine Antwort auf eine Nachricht wird als Desinteresse gedeutet.'],
+          ['2. Inhalt und Beziehung', 'Jede Nachricht hat einen Sach- und einen Beziehungsaspekt; der Beziehungsaspekt bestimmt, wie der Inhalt ankommt.', '„Schon wieder den Schlüssel vergessen?“ transportiert Ungeduld.'],
+          ['3. Interpunktion', 'Jede Seite setzt den Anfang des Kreislaufs anders.', '„Ich ziehe mich zurück, weil du nörgelst“ – „Ich nörgle, weil du dich zurückziehst“.'],
+          ['4. Digital und analog', 'Menschen kommunizieren mit Worten und mit Tonfall, Mimik, Gestik.', 'Ein knappes „Ok.“ im Chat wirkt kühler als gemeint.'],
+          ['5. Symmetrisch oder komplementär', 'Austausch unter Gleichen oder mit sich ergänzenden Rollen.', 'Zwei, die beide das letzte Wort wollen, schaukeln sich hoch.'],
+        ],
+      },
     },
     {
       heading: 'Axiom 1: Man kann nicht nicht kommunizieren',

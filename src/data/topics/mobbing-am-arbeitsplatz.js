@@ -9,7 +9,7 @@ export default {
   adsSensitive: true, // sensibles Thema: keine Werbung
   h1: 'Mobbing am Arbeitsplatz: Erkennen, dokumentieren, Unterstützung holen',
   meta: 'Mobbing am Arbeitsplatz erkennen: Unterschied zum Konflikt, typische Formen, Mobbing-Tagebuch führen, Ansprechpersonen finden und dich selbst schützen.',
-  summary: 'Woran du erkennst, ob ein Konflikt im Job zu Mobbing geworden ist, wie du Vorfälle dokumentierst, wer dich unterstützen kann und wie du dich schützt, solange die Situation andauert.',
+  summary: 'Mobbing sind wiederholte, über längere Zeit anhaltende Angriffe oder Ausgrenzung gegen eine Person – ein einzelner Streit ist noch kein Mobbing. Wer betroffen ist, sollte Vorfälle mit Datum festhalten, sich früh Unterstützung holen, etwa beim Betriebsrat oder einer Beratungsstelle, und auf die eigene Gesundheit achten.',
   origin: '',
   intro: 'Vielleicht hat es mit kleinen Dingen angefangen: einer Bemerkung im Meeting, einer Mail, die an dir vorbeiging, einem Gespräch, das verstummt, sobald du den Raum betrittst. Irgendwann merkst du, dass es kein Zufall mehr ist. Du fühlst dich beobachtet, zweifelst an deiner Arbeit und gehst morgens mit einem flauen Gefühl ins Büro. Viele Betroffene fragen sich lange, ob sie überempfindlich sind. Dieser Ratgeber hilft dir, deine Situation einzuordnen, Vorfälle festzuhalten und dir gezielt Unterstützung zu holen. Du musst damit nicht allein bleiben.',
   sections: [

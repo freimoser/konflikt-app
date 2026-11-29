@@ -6,7 +6,7 @@ export default {
   icon: '⚖️',
   h1: 'Mediation einfach erklärt: Ablauf, Nutzen und wann sie sich lohnt',
   meta: 'Mediation einfach erklärt: Was eine Mediation ist, wie sie abläuft, wo sie hilft, wie du seriöse Mediator:innen findest und wann sie nicht passt.',
-  summary: 'Mediation ist ein freiwilliges, vertrauliches Verfahren, in dem eine allparteiliche Person euch hilft, selbst eine Lösung zu finden. Hier erfährst du, wie das abläuft und wann es passt.',
+  summary: 'Mediation ist ein freiwilliges, vertrauliches Verfahren, in dem eine allparteiliche Person euch hilft, selbst eine Lösung zu finden. Sie passt, wenn beide Seiten grundsätzlich reden wollen, aber allein nicht weiterkommen – etwa bei Trennung, Erbe, Nachbarschafts- oder Teamkonflikten.',
   origin: '',
   intro: 'Manche Konflikte lassen sich mit einem guten Gespräch lösen. Andere nicht mehr: Ihr habt schon zehnmal geredet, jedes Gespräch endet im selben Streit, und inzwischen geht es gefühlt nur noch darum, wer recht hat. Vielleicht streitet ihr als Geschwister ums Erbe, als getrennte Eltern um jede Absprache oder als Nachbar:innen um einen Zaun. Irgendwann fällt dann das Wort Mediation – und mit ihm viele Fragen. Was passiert da eigentlich? Muss ich mich mit der anderen Person an einen Tisch setzen? Und entscheidet am Ende jemand anderes über mein Leben? Dieser Ratgeber erklärt dir Mediation in einfachen Worten: wie sie abläuft, wofür sie sich eignet, wie sie sich von Beratung, Therapie oder Gericht unterscheidet und wann sie nicht der richtige Weg ist.',
   sections: [

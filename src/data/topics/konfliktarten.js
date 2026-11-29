@@ -7,7 +7,7 @@ export default {
   icon: '🗂️',
   h1: 'Konfliktarten: Welche Arten von Konflikten es gibt – und was jeweils hilft',
   meta: 'Konfliktarten einfach erklärt: Sach-, Beziehungs-, Verteilungs- und Wertekonflikte mit Alltagsbeispielen und was bei welchem Konflikt wirklich hilft.',
-  summary: 'Nicht jeder Streit ist gleich: Hier erfährst du, welche Konfliktarten häufig unterschieden werden, woran du sie im Alltag erkennst und welche Lösungsstrategie zu welchem Konflikt passt.',
+  summary: 'Konflikte lassen sich nach ihrem Thema unterscheiden – etwa Sach-, Verteilungs-, Beziehungs-, Rollen- oder Wertekonflikte – und nach ihrer Form: heiß oder kalt, offen oder latent. Wer die Art erkennt, wählt leichter die passende Lösung, zum Beispiel Sachfragen klären, Verteilung fair regeln oder Beziehungsthemen direkt ansprechen.',
   origin: '',
   intro: 'Ihr streitet über den Urlaubsort, aber eigentlich geht es um etwas anderes. Im Team wird über eine Excel-Tabelle diskutiert, und trotzdem fühlt sich jede Rückmeldung wie ein Angriff an. Viele Konflikte drehen sich im Kreis, weil die Beteiligten über verschiedene Dinge reden, ohne es zu merken: Die eine Seite will eine Sachfrage klären, die andere fühlt sich nicht respektiert. Wenn du weißt, welche Art von Konflikt gerade vor dir liegt, kannst du gezielter reagieren. Dieser Ratgeber erklärt die gängigen Konfliktarten in Alltagssprache, mit Beispielen aus Beziehung, Familie, WG und Job – und mit je einem konkreten Hinweis, was bei dieser Konfliktart typischerweise hilft.',
   sections: [

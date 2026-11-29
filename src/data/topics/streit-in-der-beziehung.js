@@ -6,7 +6,7 @@ export default {
   icon: '💞',
   h1: 'Streit in der Beziehung: Warum ihr immer wieder streitet – und was hilft',
   meta: 'Streit in der Beziehung: typische Streitthemen, Muster wie Vorwurf und Rückzug, Regeln für fairen Streit und wann Paarberatung sinnvoll ist.',
-  summary: 'Warum Paare immer wieder über dieselben Dinge streiten, welche Muster dahinterstecken und wie ihr fairer miteinander streitet – inklusive klarer Grenze zu Kontrolle und Gewalt.',
+  summary: 'Paare streiten selten nur über den Abwasch, sondern über das, was dahintersteht: Wertschätzung, Nähe, Fairness. Fairer wird Streit, wenn ihr bei einem Thema bleibt, in Ich-Botschaften sprecht und rechtzeitig Pausen macht. Kontrolle, Drohungen oder Gewalt sind kein Beziehungsstreit mehr – dann geht Schutz vor.',
   origin: '',
   intro: 'Es fängt mit einer Kleinigkeit an: der offenen Zahnpastatube, dem Handy beim Abendessen, einer vergessenen Nachricht. Zehn Minuten später geht es um alles – um Respekt, um Liebe, um die letzten drei Jahre. Hinterher fragst du dich, wie es so weit kommen konnte, und ahnst, dass es beim nächsten Mal wieder genauso laufen wird. Streit in der Beziehung ist nichts, wofür du dich schämen musst. Er zeigt, dass zwei Menschen mit eigenen Bedürfnissen zusammenleben. Entscheidend ist nicht, ob ihr streitet, sondern wie – und ob ihr aus dem Streit wieder herausfindet.',
   sections: [

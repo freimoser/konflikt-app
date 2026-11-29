@@ -7,7 +7,7 @@ export default {
   icon: '👻',
   h1: 'Ghosting: Was es bedeutet, warum Menschen plötzlich verschwinden – und was du tun kannst',
   meta: 'Ghosting einfach erklärt: was hinter dem plötzlichen Kontaktabbruch steckt, wie du in Dating und Freundschaft reagierst und wie du selbst fair beendest.',
-  summary: 'Beim Ghosting bricht jemand den Kontakt ohne ein Wort ab. Hier erfährst du, was dahinterstecken kann, wann sich eine Nachricht noch lohnt, wie du loslässt – und wie du selbst Kontakt fair beendest.',
+  summary: 'Ghosting heißt, dass jemand den Kontakt plötzlich und ohne Erklärung abbricht. Eine einzige ruhige Nachricht kann sinnvoll sein; kommt keine Antwort, hilft Loslassen mehr als Hinterherschreiben. Wer selbst einen Kontakt beenden will, sagt es kurz und klar, statt zu verschwinden.',
   origin: '',
   intro: 'Gestern habt ihr noch geschrieben, heute kommt keine Antwort mehr. Nicht morgen, nicht nächste Woche. Die Nachrichten werden vielleicht gelesen, aber nicht beantwortet, und irgendwann ist klar: Die Person ist weg, ohne Erklärung. Ghosting kann nach einem Date passieren, in einer Freundschaft und sogar im Bewerbungsprozess. Es tut weh, weil es keinen Abschluss gibt und die Frage „Was habe ich falsch gemacht?“ offen bleibt. Dieser Ratgeber hilft dir, Ghosting einzuordnen, sinnvoll zu reagieren, ohne dich kleinzumachen, und zeigt, wie du selbst einen Kontakt beenden kannst, ohne zu verschwinden.',
   sections: [
@@ -23,12 +23,16 @@ export default {
       paragraphs: [
         'Ähnlich wirkende Situationen haben unterschiedliche Bedeutungen, und das verändert, wie du reagieren kannst:',
       ],
-      list: [
-        'Ghosting: Der Kontakt endet ganz, ohne Ankündigung und ohne Erklärung. Meist gibt es keine Rückkehr.',
-        'Schweigen als Strafe: Innerhalb einer bestehenden Beziehung wird jemand absichtlich ignoriert, um Druck zu machen. Der Kontakt soll weitergehen, aber zu den Bedingungen der schweigenden Person.',
-        'Kontaktpause: Eine Seite braucht Abstand und sagt das auch, idealerweise mit einem ungefähren Zeitraum.',
-        'Kontaktabbruch zum Selbstschutz: Wer sich von einer Person entfernt, die Grenzen verletzt, bedroht oder kontrolliert, muss sich nicht erklären. Das ist kein unfaires Ghosting, sondern Schutz.',
-      ],
+      table: {
+        caption: 'Ähnliche Situationen im Vergleich',
+        head: ['Situation', 'Was passiert', 'Was hilft'],
+        rows: [
+          ['Ghosting', 'Der Kontakt endet ganz, ohne Ankündigung und ohne Erklärung.', 'Höchstens eine ruhige Nachricht, dann loslassen.'],
+          ['Schweigen als Strafe', 'In einer bestehenden Beziehung wird jemand absichtlich ignoriert, um Druck zu machen.', 'Das Schweigen ruhig ansprechen, Gespräch anbieten, dich nicht für Frieden entschuldigen.'],
+          ['Kontaktpause', 'Eine Seite braucht Abstand und sagt das, idealerweise mit ungefährem Zeitraum.', 'Die Pause respektieren und einen Zeitpunkt für das Wiedersehen vereinbaren.'],
+          ['Kontaktabbruch zum Selbstschutz', 'Jemand entfernt sich von einer Person, die Grenzen verletzt, bedroht oder kontrolliert.', 'Keine Erklärung nötig – Schutz geht vor.'],
+        ],
+      },
     },
     {
       heading: 'Warum Menschen ghosten',

@@ -792,3 +792,21 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
 - **404:** kein `canonical`/`og:url` mehr (nur noindex). `BaseLayout` akzeptiert `canonical={false}`.
 - **„Über uns“:** Versprechen an den Bestand angepasst (Quellen mit Prüfdatum: Methoden und Hilfetelefone; Datum auf
   Gesprächsplänen, Ratgebern, Methoden, Themen) und die tatsächlichen automatischen Prüfungen genannt.
+
+### Paket 3 – Inhalte (C, GEO, Suchintention)
+- **Vorlagen-Eindruck der Ratgeber reduziert:** neuer Mechanismus `src/data/ratgeber-headings.js` (validiert);
+  15 meistgesuchte Ratgeber mit eigenen, themenbezogenen H2 (z. B. „Woher kommt Eifersucht in der Beziehung?“).
+  12 Kurzantworten neu formuliert (Satz 2 ohne „Langfristig“), übrige 66 Satzanfänge auf fünf Varianten verteilt
+  (vorher 58× „Langfristig“ + ~22× „Dauerhaft“). Regel in `QUICK-ANSWERS-FORMAT.md` ergänzt.
+- **Themen-„Kurz gesagt“ als echte Antwort:** 18 von 20 Themen-Zusammenfassungen beginnen jetzt mit Definition bzw.
+  Kernantwort statt „Hier erfährst du …“ (zitierfähig für KI-Übersichten).
+- **Tabellen** (neu in der Methoden-/Themenvorlage, mobil als Karten): GFK-Schritte, GFK-Wortliste Gefühle/Bedürfnisse
+  (inkl. „keine Gefühle, sondern Deutungen“), Watzlawicks 5 Axiome, Ghosting vs. Schweigen vs. Kontaktpause vs.
+  Selbstschutz.
+- **Chef-Paar getrennt:** Ratgeber-Titel „Chef macht zu viel Druck: Ursachen und Wege“ (Tool: „Zu viel Druck vom Chef:
+  So sprichst du es an“).
+- **Kategorieseiten mobil:** nur der erste Einleitungsabsatz vor der Auswahl, Rest danach → erste Karte bei 360 px auf
+  dem ersten Bildschirm. Hub-Text „machen dich krank“ entschärft.
+- Nicht übernommen: Nav-Schrift 0,85 rem bei ≤ 390 px (läuft bei 360 px über – zurückgenommen); Descriptions, die mit
+  dem Suchbegriff/Titel beginnen (übliche Praxis, kein Befund); Content-Signal in robots.txt (Entscheidung offen, alles
+  erlaubt ist kein Nachteil).

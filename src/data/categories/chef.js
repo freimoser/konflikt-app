@@ -129,7 +129,7 @@ export const chefCategory = {
       slug: 'zu-viel-druck',
       title: 'Zu viel Druck und Überstunden',
       icon: '😰',
-      summary: 'Die Arbeit nimmt überhand – ständige Überstunden und unrealistische Deadlines machen dich krank.',
+      summary: 'Die Arbeit nimmt überhand – ständige Überstunden und unrealistische Deadlines zehren an deinen Kräften.',
       problem: 'Die Erwartungen deines Chefs sind viel zu hoch. Du arbeitest abends und manchmal am Wochenende, aber die Aufgabenliste wird nie kürzer. Du hast das Gefühl, permanent im roten Bereich zu laufen, und deine Erholung leidet massiv.',
       causes: [
         'Schlechtes Projekt- und Ressourcenmanagement auf Führungsebene.',

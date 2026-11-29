@@ -7,7 +7,7 @@ export default {
   icon: '🧠',
   h1: 'Mental Load in der Beziehung: die unsichtbare Denkarbeit erkennen und fair aufteilen',
   meta: 'Mental Load einfach erklärt: woran du die unsichtbare Denkarbeit erkennst, wie du sie ohne Vorwurf ansprichst und Zuständigkeiten fair aufteilst.',
-  summary: 'Mental Load ist die unsichtbare Arbeit des Vorausdenkens, Planens und Erinnerns. Hier erfährst du, wie du sie sichtbar machst, ohne Vorwurf ansprichst und ganze Zuständigkeiten statt Einzelaufgaben verteilst.',
+  summary: 'Mental Load ist die unsichtbare Arbeit des Vorausdenkens, Planens und Erinnerns. Entlastung bringt vor allem, sie gemeinsam sichtbar zu machen, ohne Vorwurf darüber zu sprechen und ganze Zuständigkeiten statt einzelner Aufgaben zu verteilen – vom Dran-Denken bis zur Erledigung.',
   origin: '',
   intro: 'Du denkst an den Zahnarzttermin, an das Geschenk für den Kindergeburtstag, daran, dass das Waschmittel fast leer ist und die Kita-Liste bis Freitag ausgefüllt sein muss. Dein Gegenüber sagt: „Sag doch einfach, wenn ich etwas machen soll.“ Genau da liegt das Problem. Nicht das Einkaufen selbst erschöpft, sondern das ständige Dran-Denken, Planen und Nachhalten. Diese Denkarbeit nennt man Mental Load. Sie ist unsichtbar, und deshalb wird sie so selten fair verteilt. Dieser Ratgeber hilft dir, sie sichtbar zu machen, sie anzusprechen, ohne dass es zum Grundsatzstreit wird, und mit deinem Gegenüber eine Aufteilung zu finden, die beide entlastet.',
   sections: [
