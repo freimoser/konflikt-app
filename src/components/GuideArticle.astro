@@ -41,6 +41,14 @@ const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numer
 const sectionId = (i: number) => `abschnitt-${i + 1}`;
 const sources = (section === 'methoden' ? methodSources[method.slug] : topicSources[method.slug]) || [];
 // Glossarbegriffe, die auf diese Methode bzw. dieses Thema verweisen (Querverlinkung + `mentions` im Schema)
+// Hauptthema der Seite als Entität mit Wikipedia/Wikidata (nur wo der Glossarbegriff genau das Thema ist)
+const ABOUT_TERM: Record<string, string> = {
+  'gewaltfreie-kommunikation': 'Gewaltfreie Kommunikation', 'aktives-zuhoeren': 'Aktives Zuhören', 'vier-ohren-modell': 'Vier-Ohren-Modell',
+  'harvard-konzept': 'Harvard-Konzept', 'ich-botschaften': 'Ich-Botschaft', 'deeskalation-im-streit': 'Deeskalation', 'drama-dreieck': 'Drama-Dreieck',
+  'richtig-entschuldigen': 'Entschuldigung', 'mental-load': 'Mental Load', 'mobbing-am-arbeitsplatz': 'Mobbing', 'mediation-einfach-erklaert': 'Mediation',
+  'people-pleaser': 'People Pleaser',
+};
+const aboutTerm = glossar.find((g: any) => g.term === ABOUT_TERM[method.slug] && g.wikipedia);
 const glossaryTerms = glossar.filter((g: any) => (section === 'themen' ? g.topic : g.method) === method.slug);
 const checkedLabel = new Date(section === 'methoden' ? CHECKED : TOPIC_CHECKED).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -63,6 +71,7 @@ const schemas: object[] = [
     dateModified: updated,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${Astro.site!.origin}${pageUrl}` },
     isPartOf: websiteRef,
+    ...(aboutTerm ? { about: { '@type': 'Thing', name: aboutTerm.term, sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(aboutTerm.wikipedia.replace(/ /g, '_'))}`, `https://www.wikidata.org/wiki/${aboutTerm.wikidata}`] } } : {}),
     ...(glossaryTerms.length ? { mentions: glossaryTerms.map((g: any) => ({ '@type': 'DefinedTerm', '@id': `${Astro.site!.origin}/glossar/#${g.slug}`, name: g.term, url: `${Astro.site!.origin}/glossar/#${g.slug}`, inDefinedTermSet: { '@id': GLOSSARY_ID } })) } : {}),
     author: AUTHOR_SCHEMA,
     ...(sources.length ? { citation: sources.map((q: any) => (q.url ? { '@type': 'CreativeWork', name: q.text, url: q.url } : q.text)) } : {}),

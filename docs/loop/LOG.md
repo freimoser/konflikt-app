@@ -856,3 +856,10 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
   `src/config/site.ts` (bei Rückkehr zu „DNS only“ auf false).
 - Einstellungen in Cloudflare (durch den Betreiber): Proxy an, SSL „Full“, Always Use HTTPS, Transform Rule mit
   Sicherheits-Headern, KI-Crawler-Blockade und Bot Fight Mode aus.
+
+### Weitere Verbesserungen ohne Betreiber (2026-11-29)
+- **Glossar ↔ Wikipedia/Wikidata:** 33 Begriffe mit geprüfter Entsprechung (Wikipedia-API, nur bei gleicher
+  Bedeutung; z. B. „Grenze“ = Landesgrenze bewusst nicht) als `sameAs`; Methoden/Themen mit `about`-Entität.
+- **Tool-Seiten:** zusätzlich `Article`-Schema (Überschrift, Beschreibung, Bild, Datum, Autor), WebPage verweist.
+- **Ratgeber:** sichtbare „Fachliche Grundlage“ (verlinkte Methoden) und `citation` mit deren Quellen.
+- **Führungskräfte-Hinweis** auf Chef- und Kollegen-Tool-Seiten (Konflikte im Team lösen, Konfliktgespräch).

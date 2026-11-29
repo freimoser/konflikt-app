@@ -14,6 +14,7 @@ import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
 import MethodLinks from '../../../components/MethodLinks.astro';
 import { normalizeConflict } from '../../../data/schema.js';
 import { getEscalation } from '../../../data/escalation.js';
+import { methodSources } from '../../../data/sources.js';
 import { ogImagePath } from '../../../data/og-pages.js';
 import { getRatgeberHeadings } from '../../../data/ratgeber-headings.js';
 
@@ -39,6 +40,8 @@ const toolUrl = `${baseUrl}/konflikt/${category.id}/${conflict.slug}/`;
 
 const relatedConflicts = getRelatedConflicts(category.id, conflict.slug, 4);
 const relatedMethods = getMethodsForConflict(category.id, conflict.slug, 3);
+// Fachliche Grundlagen: Quellen der verlinkten Methoden (dort mit Prüfdatum belegt)
+const basisSources = relatedMethods.flatMap((m: any) => (methodSources[m.slug] || []).filter((q: any) => q.url));
 const relatedTopics = getTopicsForConflict(category.id, conflict.slug, 2);
 const adsSensitive = Boolean(conflict.adsSensitive);
 
@@ -95,6 +98,7 @@ schemas.push({
   "mainEntityOfPage": { "@type": "WebPage", "@id": `${Astro.site.origin}${pageUrl}` },
   "isPartOf": websiteRef,
   "author": AUTHOR_SCHEMA,
+  ...(basisSources.length ? { "citation": basisSources.map((q: any) => ({ "@type": "CreativeWork", "name": q.text, "url": q.url })) } : {}),
   "publisher": publisher
 });
 
@@ -209,6 +213,9 @@ const jsonLd = JSON.stringify(schemas);
       )}
 
       <MethodLinks methods={relatedMethods} topics={relatedTopics} heading="Methoden und Themen, die dir weiterhelfen" />
+      {relatedMethods.length > 0 && (
+        <p class="basis-note">Fachliche Grundlage: Dieser Ratgeber stützt sich auf {relatedMethods.map((m: any, i: number) => <>{i > 0 && (i === relatedMethods.length - 1 ? ' und ' : ', ')}<a href={`${baseUrl}/methoden/${m.slug}/`}>{m.title}</a></>)}. Hintergründe und – wo es eine Einzelquelle gibt – Quellen mit Prüfdatum findest du dort.</p>
+      )}
 
       {article.examples && article.examples.length > 0 && (
         <section id="beispiele">
@@ -299,6 +306,7 @@ const jsonLd = JSON.stringify(schemas);
   .escalation-box { background: #F0F7F4; border-left: 4px solid var(--primary); border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin: 2rem 0; }
   .escalation-box h2 { margin-top: 0; }
   .escalation-note { font-size: 0.85rem; color: var(--text-light); margin: 0.75rem 0 0; }
+  .basis-note { font-size: 0.9rem; color: var(--text-light); margin: 0.5rem 0 1.5rem; }
   .ratgeber-article {
     max-width: var(--max-width);
     margin: 0 auto;

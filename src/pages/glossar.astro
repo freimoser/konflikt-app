@@ -37,6 +37,7 @@ const jsonLd = JSON.stringify({
     '@id': `${pageUrl}#${g.slug}`,
     name: g.term,
     inDefinedTermSet: { '@id': GLOSSARY_ID },
+    ...(g.wikipedia ? { sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(g.wikipedia.replace(/ /g, '_'))}`, `https://www.wikidata.org/wiki/${g.wikidata}`] } : {}),
     description: g.definition,
     url: `${pageUrl}#${g.slug}`,
   })),

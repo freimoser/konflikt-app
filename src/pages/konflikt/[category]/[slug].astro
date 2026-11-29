@@ -72,20 +72,35 @@ const canonicalUrl = `${Astro.site.origin}${pageUrl}`;
 // Datum wie in Sitemap und Ratgeber (`published`/`updated`, sonst Erstveröffentlichung).
 const updated = conflict.updated || conflict.published || '2026-08-03';
 const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
-const jsonLd = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": `${canonicalUrl}#webseite`,
-  "name": h1,
-  "url": canonicalUrl,
-  "inLanguage": "de-DE",
-  "datePublished": conflict.published || '2026-08-03',
-  "dateModified": updated,
-  "author": AUTHOR_SCHEMA,
-  "publisher": publisher,
-  "isPartOf": websiteRef,
-  "primaryImageOfPage": { "@type": "ImageObject", "url": new URL(ogImagePath(pageUrl) || '/og/konfliktlotse.png', Astro.site).toString(), "width": 1200, "height": 630 },
-});
+// WebPage (Seite) + Article (der Gesprächsplan als redaktioneller Inhalt mit Autor, Datum, Bild)
+const ogUrl = new URL(ogImagePath(pageUrl) || '/og/konfliktlotse.png', Astro.site).toString();
+const jsonLd = JSON.stringify([
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${canonicalUrl}#webseite`,
+    "name": h1,
+    "url": canonicalUrl,
+    "inLanguage": "de-DE",
+    "isPartOf": websiteRef,
+    "primaryImageOfPage": { "@type": "ImageObject", "url": ogUrl, "width": 1200, "height": 630 },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${canonicalUrl}#artikel`,
+    "headline": h1,
+    "description": toolMetas[`${category.id}/${conflict.slug}`] || conflict.summary,
+    "image": ogUrl,
+    "inLanguage": "de-DE",
+    "datePublished": conflict.published || '2026-08-03',
+    "dateModified": updated,
+    "author": AUTHOR_SCHEMA,
+    "publisher": publisher,
+    "mainEntityOfPage": { "@id": `${canonicalUrl}#webseite` },
+    "isPartOf": websiteRef,
+  },
+]);
 ---
 <BaseLayout
   title={conflict.seoTitle || seoTitles[`${category.id}/${conflict.slug}`] || `${conflict.title} – was sage ich jetzt?`}
@@ -196,6 +211,10 @@ const jsonLd = JSON.stringify({
         <ul>{escalationInfo.items.map((item: string) => <li>{item}</li>)}</ul>
         <p class="escalation-note">Keine Rechtsberatung: Diese Hinweise zeigen dir, wo du dich verlässlich informieren kannst.</p>
       </section>
+    )}
+
+    {(category.id === 'chef' || category.id === 'kollegen') && (
+      <p class="lead-note">Du bist selbst Führungskraft und willst einen Konflikt im Team klären? Dafür gibt es eigene Leitfäden:{' '}<a href={`${baseUrl}/themen/konflikte-im-team-loesen/`}>Konflikte im Team lösen</a> und{' '}<a href={`${baseUrl}/themen/konfliktgespraech-am-arbeitsplatz/`}>Konfliktgespräch am Arbeitsplatz</a>.</p>
     )}
 
     <section class="background" aria-labelledby="background-heading">
@@ -389,6 +408,7 @@ const jsonLd = JSON.stringify({
   .background > h2 { margin-bottom: 1rem; }
   .escalation-box { border-left: 4px solid var(--primary); }
   .escalation-note { font-size: 0.85rem; margin: 0.75rem 0 0; }
+  .lead-note { font-size: 0.9rem; color: var(--text-light); background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.75rem 1rem; }
   .two-party { margin: 2rem 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-white); }
   .two-party > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; padding: 1rem 1.25rem; min-height: 44px; font-weight: 600; color: var(--primary-dark); }
   .two-party[open] > summary { border-bottom: 1px solid var(--border); margin-bottom: 1rem; }
