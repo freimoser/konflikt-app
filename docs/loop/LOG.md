@@ -763,3 +763,19 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
   → `primary` (≥ 4,5:1); Verwandte-Pillen im Ratgeber und Linklisten in Methoden/Themen auf min. 44 px.
 - Nicht übernommen (bewusst offen): Großbuchstaben-Etiketten über H1, Werbe-/Feedback-Labels – gehören zur offenen
   Aufbau-Entscheidung.
+
+## Umsetzung SEO-Audit (2026-11-29, Freigabe „Löse alles“)
+
+### Paket 1 – Tool-Seiten (A), Anlaufstellen (B), Autorenzeile
+- **Aufbau aller 79 Tool-Seiten:** „Kurz gesagt“ → Krisenhinweis → **Gesprächsplan sofort sichtbar** (Sätze zuerst,
+  „Klar & Direkt“ vorn, dann Vorbereitung, Schritte, Reaktionen, Grenze, nächster Schritt) → Anlaufstellen →
+  Hintergrund („Warum es zu diesem Konflikt kommt“: Problem, Ursachen, „Das hilft / Lieber nicht“) → gemeinsamer Ablauf
+  als aufklappbarer Bereich. Kein Inhalt mehr per `display:none` versteckt; Sätze nach ~120 statt ~700 Wörtern.
+  Alte Links `?mode=one-party|two-party` springen zum passenden Teil (zwei-Parteien-Bereich öffnet sich). Druck öffnet
+  den gemeinsamen Ablauf automatisch.
+- **Autorenzeile** „KI-gestützt erstellt, verantwortet von …“ jetzt auch auf allen 79 Tool-Seiten (vorher nur Schema).
+- **Neu `src/data/escalation.js`:** „Wenn das Gespräch nicht reicht: weitere Schritte und Anlaufstellen“ je
+  Lebensbereich (11 Kategorien) auf Tool- und Ratgeber-Seiten – Notizen, Hausverwaltung, Schiedsämter/Gütestellen,
+  Ordnungsamt, Mieterverein, Betriebsrat, Gewerkschaft, Überlastungsanzeige (mit Beratung), Jugendamt,
+  Familienberatung, Pflegestützpunkte, Fachanwält:innen. Bewusst ohne Paragrafen, Fristen, Ruhezeiten.
+- `npm audit`: Astro 7.3 → 7.4.13 (moderate, Dev-/Node-Adapter-Lücken).

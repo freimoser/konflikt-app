@@ -17,7 +17,8 @@ import { vorlagen } from '../../../data/vorlagen.js';
 import { normalizeConflict } from '../../../data/schema.js';
 import { toolMetas } from '../../../data/tool-metas.js';
 import { glossar } from '../../../data/glossar.js';
-import { AUTHOR_SCHEMA } from '../../../config/site';
+import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
+import { getEscalation } from '../../../data/escalation.js';
 
 export function getStaticPaths() {
   const paths = [];
@@ -37,7 +38,6 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pageUrl = `${baseUrl}/konflikt/${category.id}/${conflict.slug}/`;
 const ratgeberUrl = `${baseUrl}/ratgeber/${category.id}/${conflict.slug}/`;
 
-const mode = Astro.url.searchParams.get('mode') || 'overview';
 
 const relatedConflicts = getRelatedConflicts(category.id, conflict.slug, 4);
 const relatedMethods = getMethodsForConflict(category.id, conflict.slug, 3);
@@ -46,6 +46,7 @@ const relatedTopics = getTopicsForConflict(category.id, conflict.slug, 2);
 const matchingVorlage = vorlagen.find((v: any) => v.slug !== 'gespraech-vorbereiten' &&
   (v.relatedConflicts || []).some((r: any) => r.category === category.id && r.slug === conflict.slug));
 const adsSensitive = Boolean(conflict.adsSensitive);
+const escalationInfo = getEscalation(category.id);
 const glossaryTerms = glossar.filter((g: any) => (g.conflicts || []).some((c: any) => c.category === category.id && c.slug === conflict.slug));
 
 const h1 = displayTitle(category.id, conflict);
@@ -97,178 +98,145 @@ const jsonLd = JSON.stringify({
       <span class="conflict-icon" aria-hidden="true">{conflict.icon}</span>
       <h1>{h1}</h1>
     </div>
-    <p class="conflict-with">{category.icon} Konflikt mit {category.nameDative || category.name} · Stand: <time datetime={updated}>{updatedLabel}</time></p>
+    <p class="conflict-with">{category.icon} Konflikt mit {category.nameDative || category.name}</p>
+    <p class="byline">KI-gestützt erstellt, verantwortet von <a href={`${baseUrl}/ueber-uns/`} rel="author">{OPERATOR.name}</a> · Stand: <time datetime={updated}>{updatedLabel}</time></p>
 
     {quick && (
       <p class="answer"><strong>Kurz gesagt:</strong> {quick.toolAnswer}</p>
     )}
 
-    <div id="mode-view">
-      <noscript>
-        <style>
-          #view-one-party, #view-two-party { display: block !important; margin-top: 3rem; }
-          .mode-cards { display: none; }
-        </style>
-      </noscript>
+    {conflict.safety && <CrisisNotice context={conflict.safety} />}
+    {!conflict.safety && <CrisisNotice />}
 
-      <div id="view-overview" style={mode === 'overview' ? '' : 'display:none'}>
-        <div class="section-card problem-box">
-          <h2>Das Problem</h2>
-          <p>{problemLead}</p>
-          {problemRest && (
-            <details class="more">
-              <summary>Weiterlesen</summary>
-              <p>{problemRest}</p>
-            </details>
+    <section id="gespraechsplan" class="plan" aria-labelledby="plan-heading">
+      <div class="solution-header">
+        <span class="badge badge-one">🧑 Du sprichst es an</span>
+        <h2 id="plan-heading">Dein Gesprächsplan: Was du sagen kannst</h2>
+      </div>
+
+      <div class="section-card script-box">
+        <h3>Sprich genau so (3 Varianten):</h3>
+        <div class="scripts-container">
+          {conflict.one_party?.scripts?.direkt && (
+            <div class="script-variant">
+              <h4>Klar & Direkt</h4>
+              <div class="script-text"><p>„{conflict.one_party.scripts.direkt}“</p></div>
+              <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.direkt} hidden>Satz kopieren</button>
+            </div>
+          )}
+          {conflict.one_party?.scripts?.sanft && (
+            <div class="script-variant">
+              <h4>Sanft & Verbindend</h4>
+              <div class="script-text"><p>„{conflict.one_party.scripts.sanft}“</p></div>
+              <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.sanft} hidden>Satz kopieren</button>
+            </div>
+          )}
+          {conflict.one_party?.scripts?.sachlich && (
+            <div class="script-variant">
+              <h4>Sachlich & Neutral</h4>
+              <div class="script-text"><p>„{conflict.one_party.scripts.sachlich}“</p></div>
+              <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.sachlich} hidden>Satz kopieren</button>
+            </div>
           )}
         </div>
-
-        {conflict.causes && conflict.causes.length > 0 && (
-          <div class="section-card why-box">
-            <h2>Häufige Ursachen & Perspektiven</h2>
-            <ul>
-              {conflict.causes.map(cause => <li>{cause}</li>)}
-            </ul>
-          </div>
-        )}
-
-        {conflict.safety && <CrisisNotice context={conflict.safety} />}
-        {!conflict.safety && <CrisisNotice />}
-
-        <h2 class="mode-heading">Wie willst du lösen?</h2>
-        <div class="mode-cards">
-          <a href={`${pageUrl}?mode=one-party`} class="mode-card" data-mode="one-party">
-            <span class="mode-icon">🧑</span>
-            <span class="mode-title">Nur ich (allein)</span>
-            <span class="mode-desc">Ich will den Konflikt ansprechen, aber mein Gegenüber ist nicht aktiv dabei.</span>
-          </a>
-          <a href={`${pageUrl}?mode=two-party`} class="mode-card mode-card-accent" data-mode="two-party">
-            <span class="mode-icon">👫</span>
-            <span class="mode-title">Beide Seiten</span>
-            <span class="mode-desc">Wir wollen den Konflikt gemeinsam lösen – mit moderierten Fragen.</span>
-          </a>
-        </div>
-
-        {conflict.dos && conflict.dos.length > 0 && (
-          <div class="dos-donts-grid">
-            <div class="dos-box">
-              <h3>✅ Do</h3>
-              <ul>{conflict.dos.map(d => <li>{d}</li>)}</ul>
-            </div>
-            <div class="donts-box">
-              <h3>❌ Don't</h3>
-              <ul>{conflict.donts.map(d => <li>{d}</li>)}</ul>
-            </div>
-          </div>
-        )}
-
-        <AdSlot placement="after-tool" sensitive={adsSensitive} />
-
-        <MethodLinks methods={relatedMethods} topics={relatedTopics} heading="Mehr Hilfe zum Thema" />
-        {glossaryTerms.length > 0 && (
-          <p class="glossary-line">Begriffe aus dem Glossar: {glossaryTerms.map((g: any, i: number) => <>{i > 0 && ', '}<a href={`${baseUrl}/glossar/#${g.slug}`}>{g.term}</a></>)}</p>
-        )}
-
-        {trainerScenario && (
-          <a class="trainer-cta" href={`${baseUrl}/spiel/gespraechstrainer/#${trainerScenario.id}`}>
-            <span class="trainer-cta-icon" aria-hidden="true">🎯</span>
-            <span><strong>Üben vor dem Ernstfall:</strong> Was antwortest du auf „{trainerScenario.says.replace(/^[„"]|[“"]$/g, '')}“? Probier es im Gesprächs-Trainer.</span>
-          </a>
-        )}
-
-        <div class="ratgeber-promo">
-          <h3>Tiefere Einblicke gesucht?</h3>
-          <p>Verstehe die Dynamik hinter diesem Konflikt und finde langfristige Lösungen in unserem ausführlichen Ratgeber.</p>
-          <a href={ratgeberUrl} class="btn-secondary">Zum Ratgeber: {conflict.title}</a>
-        </div>
       </div>
 
-      <div id="view-one-party" style={mode === 'one-party' ? '' : 'display:none'}>
-        <a href={pageUrl} class="back-link mode-switch" data-mode="overview">← Zurück zur Übersicht</a>
-        <div class="solution-header">
-          <span class="badge badge-one">🧑 Nur ich – Allein lösen</span>
-          <h2>Dein Gesprächsplan</h2>
+      {conflict.one_party?.preparation && (
+        <div class="section-card">
+          <h3>Vorbereitung</h3>
+          <p>{conflict.one_party.preparation}</p>
         </div>
+      )}
 
-        {conflict.one_party?.preparation && (
-          <div class="section-card">
-            <h3>Vorbereitung</h3>
-            <p>{conflict.one_party.preparation}</p>
-          </div>
-        )}
+      {conflict.one_party?.steps && conflict.one_party.steps.length > 0 && (
+        <div class="section-card">
+          <h3>Schritt für Schritt:</h3>
+          <ol class="steps-list">
+            {conflict.one_party.steps.map(step => <li class="step-item">{step}</li>)}
+          </ol>
+        </div>
+      )}
 
-        <div class="section-card script-box">
-          <h3>Sprich genau so (3 Varianten):</h3>
-
-          <div class="scripts-container">
-            {conflict.one_party?.scripts?.sanft && (
-              <div class="script-variant">
-                <h4>Sanft & Verbindend</h4>
-                <div class="script-text"><p>„{conflict.one_party.scripts.sanft}“</p></div>
-                <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.sanft} hidden>Satz kopieren</button>
+      {conflict.one_party?.reactions && conflict.one_party.reactions.length > 0 && (
+        <div class="section-card reactions-box">
+          <h3>Wenn das Gegenüber reagiert:</h3>
+          <div class="reactions-list">
+            {conflict.one_party.reactions.map(react => (
+              <div class="reaction-item">
+                <div class="trigger"><strong>Reaktion:</strong> „{react.trigger}“</div>
+                <div class="response"><strong>Deine Antwort:</strong> „{react.reaction}“</div>
               </div>
-            )}
-            {conflict.one_party?.scripts?.direkt && (
-              <div class="script-variant">
-                <h4>Klar & Direkt</h4>
-                <div class="script-text"><p>„{conflict.one_party.scripts.direkt}“</p></div>
-                <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.direkt} hidden>Satz kopieren</button>
-              </div>
-            )}
-            {conflict.one_party?.scripts?.sachlich && (
-              <div class="script-variant">
-                <h4>Sachlich & Neutral</h4>
-                <div class="script-text"><p>„{conflict.one_party.scripts.sachlich}“</p></div>
-                <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.sachlich} hidden>Satz kopieren</button>
-              </div>
-            )}
+            ))}
           </div>
         </div>
+      )}
 
-        {conflict.one_party?.steps && conflict.one_party.steps.length > 0 && (
-          <div class="section-card">
-            <h3>Schritt für Schritt:</h3>
-            <ol class="steps-list">
-              {conflict.one_party.steps.map(step => <li class="step-item">{step}</li>)}
-            </ol>
-          </div>
-        )}
+      {conflict.one_party?.boundary && (
+        <div class="section-card boundary-box">
+          <h3>Deine Grenze (Abbruchkriterium)</h3>
+          <p>{conflict.one_party.boundary}</p>
+        </div>
+      )}
 
-        {conflict.one_party?.reactions && conflict.one_party.reactions.length > 0 && (
-          <div class="section-card reactions-box">
-            <h3>Wenn das Gegenüber reagiert:</h3>
-            <div class="reactions-list">
-              {conflict.one_party.reactions.map(react => (
-                <div class="reaction-item">
-                  <div class="trigger"><strong>Reaktion:</strong> „{react.trigger}“</div>
-                  <div class="response"><strong>Deine Antwort:</strong> „{react.reaction}“</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+      {conflict.next_step && (
+        <div class="section-card next-step-box">
+          <h3>Nächster Schritt (wenn es nicht klappt)</h3>
+          <p>{conflict.next_step}</p>
+        </div>
+      )}
+    </section>
 
-        {conflict.one_party?.boundary && (
-          <div class="section-card boundary-box">
-            <h3>Deine Grenze (Abbruchkriterium)</h3>
-            <p>{conflict.one_party.boundary}</p>
-          </div>
-        )}
+    {escalationInfo && (
+      <section class="section-card escalation-box" aria-labelledby="escalation-heading">
+        <h2 id="escalation-heading">Wenn das Gespräch nicht reicht: weitere Schritte und Anlaufstellen</h2>
+        <p>{escalationInfo.intro}</p>
+        <ul>{escalationInfo.items.map((item: string) => <li>{item}</li>)}</ul>
+        <p class="escalation-note">Keine Rechtsberatung: Diese Hinweise zeigen dir, wo du dich verlässlich informieren kannst.</p>
+      </section>
+    )}
 
-        {conflict.next_step && (
-          <div class="section-card next-step-box">
-            <h3>Nächster Schritt (Wenn es nicht klappt)</h3>
-            <p>{conflict.next_step}</p>
-          </div>
+    <section class="background" aria-labelledby="background-heading">
+      <h2 id="background-heading">Warum es zu diesem Konflikt kommt</h2>
+      <div class="section-card problem-box">
+        <h3>Das Problem</h3>
+        <p>{problemLead}</p>
+        {problemRest && (
+          <details class="more">
+            <summary>Weiterlesen</summary>
+            <p>{problemRest}</p>
+          </details>
         )}
       </div>
 
-      <div id="view-two-party" style={mode === 'two-party' ? '' : 'display:none'}>
-        <a href={pageUrl} class="back-link mode-switch" data-mode="overview">← Zurück zur Übersicht</a>
-        <div class="solution-header">
-          <span class="badge badge-two">👫 Beide Seiten – Gemeinsam lösen</span>
-          <h2>Gemeinsamer Dialog</h2>
+      {conflict.causes && conflict.causes.length > 0 && (
+        <div class="section-card why-box">
+          <h3>Häufige Ursachen & Perspektiven</h3>
+          <ul>
+            {conflict.causes.map(cause => <li>{cause}</li>)}
+          </ul>
         </div>
+      )}
+
+      {conflict.dos && conflict.dos.length > 0 && (
+        <div class="dos-donts-grid">
+          <div class="dos-box">
+            <h3>✅ Das hilft</h3>
+            <ul>{conflict.dos.map(d => <li>{d}</li>)}</ul>
+          </div>
+          <div class="donts-box">
+            <h3>❌ Lieber nicht</h3>
+            <ul>{conflict.donts.map(d => <li>{d}</li>)}</ul>
+          </div>
+        </div>
+      )}
+    </section>
+
+    {conflict.two_party && (
+      <details id="gemeinsam" class="two-party">
+        <summary>
+          <span class="badge badge-two">👫 Beide Seiten</span>
+          <span class="two-party-title">Ihr wollt es gemeinsam klären? Moderierter Ablauf für beide Seiten</span>
+        </summary>
 
         {conflict.two_party?.goal && (
           <div class="section-card goal-box">
@@ -315,7 +283,27 @@ const jsonLd = JSON.stringify({
             <p>{conflict.two_party.agreement}</p>
           </div>
         )}
-      </div>
+      </details>
+    )}
+
+    <AdSlot placement="after-tool" sensitive={adsSensitive} />
+
+    <MethodLinks methods={relatedMethods} topics={relatedTopics} heading="Mehr Hilfe zum Thema" />
+    {glossaryTerms.length > 0 && (
+      <p class="glossary-line">Begriffe aus dem Glossar: {glossaryTerms.map((g: any, i: number) => <>{i > 0 && ', '}<a href={`${baseUrl}/glossar/#${g.slug}`}>{g.term}</a></>)}</p>
+    )}
+
+    {trainerScenario && (
+      <a class="trainer-cta" href={`${baseUrl}/spiel/gespraechstrainer/#${trainerScenario.id}`}>
+        <span class="trainer-cta-icon" aria-hidden="true">🎯</span>
+        <span><strong>Üben vor dem Ernstfall:</strong> Was antwortest du auf „{trainerScenario.says.replace(/^[„"]|[“"]$/g, '')}“? Probier es im Gesprächs-Trainer.</span>
+      </a>
+    )}
+
+    <div class="ratgeber-promo">
+      <h3>Warum kommt das immer wieder?</h3>
+      <p>Ursachen, typische Fehler und was langfristig hilft, erklärt der Ratgeber zu diesem Konflikt.</p>
+      <a href={ratgeberUrl} class="btn-secondary">Zum Ratgeber: {conflict.title}</a>
     </div>
 
     <div class="print-bar no-print">
@@ -348,38 +336,15 @@ const jsonLd = JSON.stringify({
 
 <script>
   (function() {
-    const views = {
-      'overview': document.getElementById('view-overview'),
-      'one-party': document.getElementById('view-one-party'),
-      'two-party': document.getElementById('view-two-party')
-    };
-
-    function showMode(mode) {
-      if (!views[mode]) mode = 'overview';
-      Object.keys(views).forEach(key => {
-        if (views[key]) {
-          views[key].style.display = (key === mode) ? '' : 'none';
-        }
-      });
-      return mode;
+    // Alte Links mit ?mode=… (geteilte URLs) führen weiterhin zum passenden Teil:
+    // one-party → Gesprächsplan, two-party → aufgeklappter gemeinsamer Ablauf.
+    const mode = new URLSearchParams(window.location.search).get('mode');
+    const target = mode === 'two-party' ? document.getElementById('gemeinsam')
+      : mode === 'one-party' ? document.getElementById('gespraechsplan') : null;
+    if (target) {
+      if (target.tagName === 'DETAILS') target.open = true;
+      target.scrollIntoView();
     }
-
-    function setMode(mode) {
-      mode = showMode(mode);
-      const url = new URL(window.location.href);
-      if (mode === 'overview') {
-        url.searchParams.delete('mode');
-      } else {
-        url.searchParams.set('mode', mode);
-      }
-      window.history.pushState({ mode: mode }, '', url);
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-    }
-
-    // Direktaufruf mit ?mode=… (z. B. aus geteilten Links) – die Seite ist
-    // statisch als Übersicht vorgerendert, daher hier clientseitig umschalten.
-    showMode(new URLSearchParams(window.location.search).get('mode') || 'overview');
 
     document.querySelectorAll('[data-print]').forEach(function(btn) {
       btn.addEventListener('click', function() { window.print(); });
@@ -398,21 +363,9 @@ const jsonLd = JSON.stringify({
       });
     }
 
-    // Zugeklappte Abschnitte (z. B. „Weiterlesen“) für den Druck öffnen.
+    // Zugeklappte Abschnitte (gemeinsamer Ablauf, „Weiterlesen“) für den Druck öffnen.
     window.addEventListener('beforeprint', function() {
       document.querySelectorAll('details').forEach(function(d) { d.open = true; });
-    });
-
-    window.addEventListener('popstate', function() {
-      showMode(new URLSearchParams(window.location.search).get('mode') || 'overview');
-    });
-
-    document.querySelectorAll('[data-mode]').forEach(function(el) {
-      el.addEventListener('click', function(e) {
-        e.preventDefault();
-        const mode = this.getAttribute('data-mode');
-        setMode(mode);
-      });
     });
   })();
 </script>
@@ -425,7 +378,19 @@ const jsonLd = JSON.stringify({
   .conflict-icon { font-size: 2.2rem; }
   .conflict-header h1 { margin: 0; line-height: 1.2; }
   .glossary-line { font-size: 0.9rem; color: var(--text-light); margin-top: 0.75rem; }
-  .conflict-with { color: var(--text-light); font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .conflict-with { color: var(--text-light); font-size: 0.9rem; margin: 0.25rem 0 0; }
+  .byline { color: var(--text-light); font-size: 0.85rem; margin: 0.25rem 0 1.25rem; }
+  .byline a { color: var(--text-light); text-decoration: underline; }
+  .plan { margin-top: 1.5rem; }
+  .background { margin-top: 2rem; }
+  .background > h2 { margin-bottom: 1rem; }
+  .escalation-box { border-left: 4px solid var(--primary); }
+  .escalation-note { font-size: 0.85rem; margin: 0.75rem 0 0; }
+  .two-party { margin: 2rem 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-white); }
+  .two-party > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; padding: 1rem 1.25rem; min-height: 44px; font-weight: 600; color: var(--primary-dark); }
+  .two-party[open] > summary { border-bottom: 1px solid var(--border); margin-bottom: 1rem; }
+  .two-party > .section-card { margin: 0 1rem 1rem; }
+  .two-party-title { flex: 1 1 16rem; }
   .section-card { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.25rem; }
   .section-card h2, .section-card h3 { margin-top: 0; margin-bottom: 0.75rem; }
   .section-card p, .section-card li { color: var(--text-light); line-height: 1.7; }
@@ -440,10 +405,9 @@ const jsonLd = JSON.stringify({
   .print-hint { font-size: 0.8rem; color: var(--text-light); }
   .prep-link { text-decoration: underline; font-weight: 600; color: var(--primary-dark); }
   @media print {
-    #view-overview, #view-one-party, #view-two-party { display: block !important; }
-    .mode-cards, .mode-heading, .mode-switch, .ratgeber-promo, .related-section, .method-links, .trainer-cta, .more summary { display: none !important; }
+    .ratgeber-promo, .related-section, .method-links, .trainer-cta, .glossary-line, .more summary, .background, .escalation-note { display: none !important; }
     .section-card { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; }
-    #view-one-party, #view-two-party { break-before: page; }
+    .two-party { break-before: page; }
   }
   .more summary { cursor: pointer; font-weight: 600; color: var(--primary); padding: 0.25rem 0; min-height: 44px; display: flex; align-items: center; }
   .more[open] summary { display: none; }
@@ -466,16 +430,6 @@ const jsonLd = JSON.stringify({
   .reaction-item { background: var(--bg); padding: 1rem; border-radius: var(--radius-sm); border-left: 3px solid var(--border); }
   .trigger { color: var(--text); margin-bottom: 0.5rem; font-size: 0.95rem; }
   .response { color: var(--primary-dark); font-size: 0.95rem; }
-  .mode-heading { margin-bottom: 1rem; margin-top: 2rem; text-align: center; }
-  .mode-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 2rem; }
-  @media (max-width: 500px) { .mode-cards { grid-template-columns: 1fr; } }
-  .mode-card { display: flex; flex-direction: column; gap: 0.5rem; background: var(--bg-white); border: 2px solid var(--border); border-radius: var(--radius); padding: 1.5rem 1.25rem; text-align: center; transition: all 0.15s; color: var(--text); cursor: pointer; text-decoration: none; }
-  .mode-card:hover { border-color: var(--primary-light); transform: translateY(-2px); box-shadow: var(--shadow); }
-  .mode-card-accent { border-color: var(--primary-light); background: #F0F7F4; }
-  .mode-card-accent:hover { border-color: var(--primary); }
-  .mode-icon { font-size: 2rem; }
-  .mode-title { font-weight: 700; font-size: 1.05rem; }
-  .mode-desc { font-size: 0.85rem; color: var(--text-light); }
   .solution-header { margin-bottom: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
   .badge { display: inline-block; padding: 0.3rem 0.75rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; width: fit-content; }
   .badge-one { background: #FFF3E0; color: #9A3A00; } /* ≥ 4,5:1 Kontrast */
