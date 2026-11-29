@@ -1,4 +1,5 @@
 ---
+import { ORGANIZATION_ID, websiteRef } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getAllConflicts } from '../data/categories/index.js';
 import { methods } from '../data/methods/index.js';
@@ -21,10 +22,13 @@ const jsonLd = JSON.stringify({
     '@type': 'Person',
     '@id': PERSON_ID,
     name: OPERATOR.name,
+    description: 'Betreiber von Konfliktlotse und inhaltlich verantwortlich für alle Texte.',
     url: `${Astro.site!.origin}${baseUrl}/ueber-uns/`,
+    worksFor: { '@id': ORGANIZATION_ID },
     address: { '@type': 'PostalAddress', addressLocality: 'München', addressCountry: 'DE' },
   },
-  about: { '@type': 'WebSite', name: 'Konfliktlotse', url: `${Astro.site!.origin}${baseUrl}/` },
+  about: websiteRef,
+  isPartOf: websiteRef,
 });
 ---
 <BaseLayout
@@ -78,9 +82,11 @@ const jsonLd = JSON.stringify({
       oder Therapieauskünfte und bei jedem Thema ein klarer Hinweis, wann es kein Alltagskonflikt mehr ist.
     </p>
     <p>
-      Faktenangaben – etwa wer eine Methode entwickelt hat oder wann ein Hilfetelefon erreichbar ist – prüfen wir an
-      Originalquellen und nennen sie mit Prüfdatum. Notrufnummern verwenden wir nur aus einer geprüften Liste. Jede Seite
-      zeigt, wann sie zuletzt inhaltlich aktualisiert wurde.
+      Methodenartikel nennen ihre Quellen – etwa wer eine Methode entwickelt hat – mit Prüfdatum; die Hilfetelefone auf
+      „Hilfe in Krisen“ sind ebenfalls mit Prüfdatum belegt. Ratgeber und Themen-Artikel stützen sich auf diese Methoden und
+      verlinken sie. Vor jeder Veröffentlichung laufen automatische Prüfungen: Notrufnummern nur aus einer geprüften Liste,
+      keine ungeprüften Paragrafen oder Zahlen, vollständige Struktur jeder Seite. Gesprächspläne, Ratgeber, Methoden und
+      Themen zeigen, wann sie zuletzt inhaltlich aktualisiert wurden.
     </p>
     <p>
       Wenn dir ein Fehler auffällt oder eine Formulierung in der Praxis nicht funktioniert hat, sag uns Bescheid – wir

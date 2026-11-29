@@ -779,3 +779,16 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
   Ordnungsamt, Mieterverein, Betriebsrat, Gewerkschaft, Überlastungsanzeige (mit Beratung), Jugendamt,
   Familienberatung, Pflegestützpunkte, Fachanwält:innen. Bewusst ohne Paragrafen, Fristen, Ruhezeiten.
 - `npm audit`: Astro 7.3 → 7.4.13 (moderate, Dev-/Node-Adapter-Lücken).
+
+### Paket 2 – Performance, Tippflächen, Schema, Vertrauen
+- **Gesprächs-Trainer CLS 0,34 → behoben:** Inline-Skript setzt `trainer-js` vor dem ersten Rendern; bis das
+  Hauptskript läuft, sind Steuerung und nur die erste Situation sichtbar (gleiche Höhe wie danach).
+- **Tippflächen:** Brotkrumen min. 44 px hoch, Notrufnummern min. 44 × 44 px.
+- **Schema:** `WebSite` mit `@id` (`/#website`), alle Seiten verweisen per `isPartOf` darauf (vorher anonyme Kopien,
+  einmal ohne Schrägstrich); Artikel mit eigenem `@id` und `mainEntityOfPage` als `WebPage`; Glossar-Set und -Begriffe
+  mit `@id`, `mentions` verweisen per `inDefinedTermSet`; `WebApplication` mit `offers` (kostenlos), Publisher,
+  `isPartOf`; Person mit Beschreibung und `worksFor`; Organisations-Logo jetzt 512 × 512 (`public/logo-512.png`, aus
+  `favicon.svg` über `scripts/gen-icons.mjs`); „Hilfe in Krisen“ mit `WebPage` inkl. `lastReviewed`.
+- **404:** kein `canonical`/`og:url` mehr (nur noindex). `BaseLayout` akzeptiert `canonical={false}`.
+- **„Über uns“:** Versprechen an den Bestand angepasst (Quellen mit Prüfdatum: Methoden und Hilfetelefone; Datum auf
+  Gesprächsplänen, Ratgebern, Methoden, Themen) und die tatsächlichen automatischen Prüfungen genannt.

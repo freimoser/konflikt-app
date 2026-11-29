@@ -1,12 +1,25 @@
 ---
+import { websiteRef, ORGANIZATION_ID } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { helplineSources, CHECKED } from '../data/sources.js';
 const checkedLabel = new Date(CHECKED).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Hilfe in Krisen',
+  url: 'https://konfliktlotse.app/hilfe-in-krisen/',
+  inLanguage: 'de-DE',
+  description: 'Notruf, TelefonSeelsorge und Beratungsstellen bei akuter Gefahr, Gewalt oder seelischen Krisen.',
+  lastReviewed: CHECKED,
+  isPartOf: websiteRef,
+  publisher: { '@id': ORGANIZATION_ID },
+});
 ---
 <BaseLayout 
   title="Hilfe in Krisen" 
   description="Notruf, TelefonSeelsorge und Beratungsstellen: wichtige Nummern und Adressen bei akuter Gefahr, Gewalt oder seelischen Krisen."
   noAds
+  jsonLd={jsonLd}
 >
   <h1>Hilfe in Krisen</h1>
   <p>Konfliktlotse bietet Tipps für alltägliche Konflikte. Wenn du jedoch Angst hast, bedroht wirst, Gewalt (physisch oder psychisch) erlebst oder dich in einer akuten seelischen Notlage befindest, helfen keine Gesprächsregeln. In diesen Fällen wende dich bitte an professionelle und geschulte Stellen.</p>
@@ -79,7 +92,7 @@ const checkedLabel = new Date(CHECKED).toLocaleDateString('de-DE', { day: 'numer
       margin-bottom: 0.5rem;
     }
     /* Nummern antippbar: große Tippfläche am Handy */
-  .tel { display: inline-block; padding: 0.35rem 0.15rem; min-height: 44px; line-height: 2; font-weight: 700; white-space: nowrap; }
+  .tel { display: inline-block; padding: 0.35rem 0.6rem; min-width: 44px; text-align: center; min-height: 44px; line-height: 2; font-weight: 700; white-space: nowrap; }
 </style>
   <section class="sources" aria-labelledby="quellen">
     <h2 id="quellen">Quellen</h2>

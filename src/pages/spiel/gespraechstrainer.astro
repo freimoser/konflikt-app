@@ -54,6 +54,8 @@ const jsonLd = JSON.stringify({
     </p>
   </header>
 
+  <!-- Vor dem ersten Rendern: Trainer-Zustand setzen, damit die Seite nicht springt (CLS). -->
+  <script is:inline>document.documentElement.classList.add('trainer-js');</script>
   <div class="trainer-controls" data-trainer-controls hidden>
     <label for="trainer-filter">Bereich:</label>
     <select id="trainer-filter" data-trainer-filter>
@@ -148,6 +150,7 @@ const jsonLd = JSON.stringify({
 
     document.documentElement.classList.add('trainer-js');
     controls.hidden = false;
+    document.documentElement.classList.add('trainer-ready');
 
     let deck: HTMLElement[] = [];
     let index = 0;
@@ -272,6 +275,9 @@ const jsonLd = JSON.stringify({
   .trainer-controls select { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-white); min-height: 44px; }
   .trainer-progress { margin: 0; font-size: 0.85rem; color: var(--text-light); flex-basis: 100%; }
   .scenarios { display: flex; flex-direction: column; gap: 1.5rem; }
+  /* Bis das Skript läuft: Steuerung zeigen und nur die erste Situation – gleiche Höhe wie danach, kein Layout-Sprung. */
+  :global(.trainer-js:not(.trainer-ready)) .trainer-controls[hidden] { display: flex; }
+  :global(.trainer-js:not(.trainer-ready)) .scenarios > :not(:first-child) { display: none; }
   .scenario { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; }
   .scenario-meta { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.8rem; color: var(--text-light); margin-bottom: 0.75rem; }
   .scenario-context { color: var(--text-light); }

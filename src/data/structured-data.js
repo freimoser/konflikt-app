@@ -3,6 +3,10 @@ import { OPERATOR, PERSON_ID } from '../config/site';
 
 const SITE = 'https://konfliktlotse.app';
 export const ORGANIZATION_ID = `${SITE}/#organization`;
+export const WEBSITE_ID = `${SITE}/#website`;
+export const GLOSSARY_ID = `${SITE}/glossar/#begriffe`;
+/** Verweis auf die Website-Entität (Startseite definiert sie vollständig). */
+export const websiteRef = { '@id': WEBSITE_ID };
 
 /** Herausgeber-Entität (Startseite). Logo ≥ 112 px, wie von Google verlangt. */
 export const organization = {
@@ -11,7 +15,7 @@ export const organization = {
   '@id': ORGANIZATION_ID,
   name: 'Konfliktlotse',
   url: `${SITE}/`,
-  logo: { '@type': 'ImageObject', url: `${SITE}/apple-touch-icon.png`, width: 180, height: 180 },
+  logo: { '@type': 'ImageObject', url: `${SITE}/logo-512.png`, width: 512, height: 512 },
   email: OPERATOR.email,
   founder: { '@id': PERSON_ID },
 };
@@ -42,8 +46,11 @@ export function webApplication(name, path, description) {
     operatingSystem: 'Browser',
     inLanguage: 'de-DE',
     isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     url: `${SITE}${path}`,
     description,
+    publisher: { '@id': ORGANIZATION_ID },
+    isPartOf: { '@id': WEBSITE_ID },
   };
 }
 

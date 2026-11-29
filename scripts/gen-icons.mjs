@@ -24,7 +24,7 @@ function ico(pngBuf, size) {
   return Buffer.concat([kopf, pngBuf]);
 }
 
-for (const [file, size] of [['favicon-32.png', 32], ['favicon-48.png', 48], ['favicon-96.png', 96], ['apple-touch-icon.png', 180]]) {
+for (const [file, size] of [['favicon-32.png', 32], ['favicon-48.png', 48], ['favicon-96.png', 96], ['apple-touch-icon.png', 180], ['logo-512.png', 512]]) {
   writeFileSync(`public/${file}`, await png(size));
 }
 writeFileSync('public/favicon.ico', ico(await png(48), 48));

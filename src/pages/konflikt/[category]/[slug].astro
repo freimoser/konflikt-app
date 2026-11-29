@@ -1,5 +1,5 @@
 ---
-import { publisher } from '../../../data/structured-data.js';
+import { publisher, websiteRef } from '../../../data/structured-data.js';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisNotice from '../../../components/CrisisNotice.astro';
@@ -81,7 +81,7 @@ const jsonLd = JSON.stringify({
   "dateModified": updated,
   "author": AUTHOR_SCHEMA,
   "publisher": publisher,
-  "isPartOf": { "@type": "WebSite", "name": "Konfliktlotse", "url": Astro.site.origin },
+  "isPartOf": websiteRef,
 });
 ---
 <BaseLayout

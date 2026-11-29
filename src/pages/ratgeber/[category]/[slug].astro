@@ -1,5 +1,5 @@
 ---
-import { publisher } from '../../../data/structured-data.js';
+import { publisher, websiteRef } from '../../../data/structured-data.js';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CrisisNotice from '../../../components/CrisisNotice.astro';
@@ -81,6 +81,7 @@ const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numer
 schemas.push({
   "@context": "https://schema.org",
   "@type": "Article",
+  "@id": `${Astro.site.origin}${pageUrl}#artikel`,
   // Google empfiehlt kurze Headlines: bei sehr langen H1 der (kürzere) Seitentitel.
   "headline": title.length <= 110 ? title : (quick?.ratgeberTitle || title),
   "description": description,
@@ -88,7 +89,8 @@ schemas.push({
   "inLanguage": "de-DE",
   "datePublished": published,
   "dateModified": updated,
-  "mainEntityOfPage": `${Astro.site.origin}${pageUrl}`,
+  "mainEntityOfPage": { "@type": "WebPage", "@id": `${Astro.site.origin}${pageUrl}` },
+  "isPartOf": websiteRef,
   "author": AUTHOR_SCHEMA,
   "publisher": publisher
 });

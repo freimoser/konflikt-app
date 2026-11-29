@@ -1,6 +1,7 @@
 ---
 // Glossar als eine umfangreiche Seite mit Sprungmarken (bewusst keine Einzelseiten je Begriff,
 // um dünne Seiten zu vermeiden). Daten: src/data/glossar.js
+import { GLOSSARY_ID } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import AdSlot from '../components/AdSlot.astro';
@@ -27,12 +28,15 @@ const letters = Array.from(groups.keys());
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'DefinedTermSet',
+  '@id': GLOSSARY_ID,
   name: 'Glossar: Konflikte & Kommunikation von A bis Z',
   url: pageUrl,
   inLanguage: 'de-DE',
   hasDefinedTerm: glossar.map((g: any) => ({
     '@type': 'DefinedTerm',
+    '@id': `${pageUrl}#${g.slug}`,
     name: g.term,
+    inDefinedTermSet: { '@id': GLOSSARY_ID },
     description: g.definition,
     url: `${pageUrl}#${g.slug}`,
   })),

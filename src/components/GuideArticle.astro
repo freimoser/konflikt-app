@@ -2,7 +2,7 @@
 // Gemeinsame Vorlage für Leitartikel: Methoden (/methoden/) und Themen (/themen/).
 // Datenformat: docs/loop/METHODEN-FORMAT.md bzw. docs/loop/THEMEN-FORMAT.md
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { publisher } from '../data/structured-data.js';
+import { publisher, websiteRef, GLOSSARY_ID } from '../data/structured-data.js';
 import Breadcrumbs from './Breadcrumbs.astro';
 import AdSlot from './AdSlot.astro';
 import { getMethod } from '../data/methods/index.js';
@@ -53,14 +53,16 @@ const schemas: object[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'Article',
+    '@id': `${Astro.site!.origin}${pageUrl}#artikel`,
     headline: method.h1,
     description: method.meta,
     image: new URL('/og/konfliktlotse.png', Astro.site).toString(),
     inLanguage: 'de-DE',
     datePublished: published,
     dateModified: updated,
-    mainEntityOfPage: `${Astro.site!.origin}${pageUrl}`,
-    ...(glossaryTerms.length ? { mentions: glossaryTerms.map((g: any) => ({ '@type': 'DefinedTerm', name: g.term, url: `${Astro.site!.origin}/glossar/#${g.slug}` })) } : {}),
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${Astro.site!.origin}${pageUrl}` },
+    isPartOf: websiteRef,
+    ...(glossaryTerms.length ? { mentions: glossaryTerms.map((g: any) => ({ '@type': 'DefinedTerm', '@id': `${Astro.site!.origin}/glossar/#${g.slug}`, name: g.term, url: `${Astro.site!.origin}/glossar/#${g.slug}`, inDefinedTermSet: { '@id': GLOSSARY_ID } })) } : {}),
     author: AUTHOR_SCHEMA,
     ...(sources.length ? { citation: sources.map((q: any) => (q.url ? { '@type': 'CreativeWork', name: q.text, url: q.url } : q.text)) } : {}),
     publisher,

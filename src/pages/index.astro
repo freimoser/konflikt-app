@@ -1,5 +1,5 @@
 ---
-import { organization, ORGANIZATION_ID } from '../data/structured-data.js';
+import { organization, ORGANIZATION_ID, WEBSITE_ID } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { categories, getAllConflicts } from '../data/categories/index.js';
 import { scenarios } from '../data/trainer.js';
@@ -51,6 +51,7 @@ const jsonLd = JSON.stringify([
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': WEBSITE_ID,
     name: 'Konfliktlotse',
     publisher: { '@id': ORGANIZATION_ID },
     url: `${Astro.site.origin}/`,
