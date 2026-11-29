@@ -817,3 +817,11 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
 - Bing Webmaster Tools per Import aus der Search Console, Sitemap eingereicht (Verarbeitung offen).
 - Outreach-Vorlagen für Beratungsstellen/Schulsozialarbeit/Betriebsräte erstellt (Versand durch den Betreiber).
 - Offen: `sameAs`-Profil-URLs vom Betreiber → dann in `src/data/structured-data.js` / Über-uns-Schema eintragen.
+
+## Weg zu 90+ im nächsten Audit (2026-11-29)
+
+### Eigene Vorschaubilder
+- `src/pages/og/[...slug].png.ts` erzeugt beim Build 233 Open-Graph-Bilder (1200×630, Markendesign mit Seitentitel und
+  Kennzeichnung, z. B. „Ratgeber · Partner:in“), Daten in `src/data/og-pages.js`. `BaseLayout` nutzt automatisch das
+  Bild der Seite; Article-`image` und `primaryImageOfPage` (Tool-Seiten) verweisen darauf. PNGs werden nicht
+  eingecheckt (≈ 5 MB im Build). `sharp` jetzt direkte Dev-Abhängigkeit.

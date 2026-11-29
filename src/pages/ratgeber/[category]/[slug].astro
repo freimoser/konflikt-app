@@ -14,6 +14,7 @@ import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
 import MethodLinks from '../../../components/MethodLinks.astro';
 import { normalizeConflict } from '../../../data/schema.js';
 import { getEscalation } from '../../../data/escalation.js';
+import { ogImagePath } from '../../../data/og-pages.js';
 import { getRatgeberHeadings } from '../../../data/ratgeber-headings.js';
 
 export function getStaticPaths() {
@@ -87,7 +88,7 @@ schemas.push({
   // Google empfiehlt kurze Headlines: bei sehr langen H1 der (kürzere) Seitentitel.
   "headline": title.length <= 110 ? title : (quick?.ratgeberTitle || title),
   "description": description,
-  "image": new URL('/og/konfliktlotse.png', Astro.site).toString(),
+  "image": new URL(ogImagePath(pageUrl) || '/og/konfliktlotse.png', Astro.site).toString(),
   "inLanguage": "de-DE",
   "datePublished": published,
   "dateModified": updated,

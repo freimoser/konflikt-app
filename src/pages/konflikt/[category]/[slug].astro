@@ -19,6 +19,7 @@ import { toolMetas } from '../../../data/tool-metas.js';
 import { glossar } from '../../../data/glossar.js';
 import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
 import { getEscalation } from '../../../data/escalation.js';
+import { ogImagePath } from '../../../data/og-pages.js';
 
 export function getStaticPaths() {
   const paths = [];
@@ -82,6 +83,7 @@ const jsonLd = JSON.stringify({
   "author": AUTHOR_SCHEMA,
   "publisher": publisher,
   "isPartOf": websiteRef,
+  "primaryImageOfPage": { "@type": "ImageObject", "url": new URL(ogImagePath(pageUrl) || '/og/konfliktlotse.png', Astro.site).toString(), "width": 1200, "height": 630 },
 });
 ---
 <BaseLayout

@@ -11,6 +11,7 @@ import { getConflict } from '../data/categories/index.js';
 import { AUTHOR_SCHEMA, OPERATOR } from '../config/site';
 import { methodSources, NO_SINGLE_SOURCE, CHECKED } from '../data/sources.js';
 import { glossar } from '../data/glossar.js';
+import { ogImagePath } from '../data/og-pages.js';
 
 export interface Props {
   method: any;
@@ -56,7 +57,7 @@ const schemas: object[] = [
     '@id': `${Astro.site!.origin}${pageUrl}#artikel`,
     headline: method.h1,
     description: method.meta,
-    image: new URL('/og/konfliktlotse.png', Astro.site).toString(),
+    image: new URL(ogImagePath(pageUrl) || '/og/konfliktlotse.png', Astro.site).toString(),
     inLanguage: 'de-DE',
     datePublished: published,
     dateModified: updated,

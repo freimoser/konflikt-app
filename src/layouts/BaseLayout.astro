@@ -1,4 +1,5 @@
 ---
+import { ogImagePath } from '../data/og-pages.js';
 import { ADS_ENABLED, ADSENSE_CLIENT, GA_ENABLED } from '../config/site';
 import Analytics from '../components/Analytics.astro';
 
@@ -18,7 +19,9 @@ export interface Props {
   ogType?: string;
 }
 
-const { title, description, canonical, ogImage = '/og/konfliktlotse.png', jsonLd, noindex = false, fullTitle, noAds = false, ogType = 'website' } = Astro.props;
+const { title, description, canonical, ogImage: ogImageProp, jsonLd, noindex = false, fullTitle, noAds = false, ogType = 'website' } = Astro.props;
+// Eigenes Vorschaubild je Inhaltsseite (src/data/og-pages.js), sonst das Markenbild.
+const ogImage = ogImageProp || ogImagePath(Astro.url.pathname) || '/og/konfliktlotse.png';
 const loadAds = ADS_ENABLED && !noAds && !noindex;
 
 // Google kürzt Descriptions bei ~155–160 Zeichen: auf ganze Sätze kürzen, sonst an einer Wortgrenze.
