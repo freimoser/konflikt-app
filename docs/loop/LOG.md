@@ -810,3 +810,10 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
 - Nicht übernommen: Nav-Schrift 0,85 rem bei ≤ 390 px (läuft bei 360 px über – zurückgenommen); Descriptions, die mit
   dem Suchbegriff/Titel beginnen (übliche Praxis, kein Befund); Content-Signal in robots.txt (Entscheidung offen, alles
   erlaubt ist kein Nachteil).
+
+### Betreiber-Aufgaben (2026-11-29, mit Claude Web erledigt)
+- `www` per CNAME → `freimoser.github.io` (DNS only): geprüft, `https://www.` und `http://www.` → 301 auf
+  `https://konfliktlotse.app/`.
+- Bing Webmaster Tools per Import aus der Search Console, Sitemap eingereicht (Verarbeitung offen).
+- Outreach-Vorlagen für Beratungsstellen/Schulsozialarbeit/Betriebsräte erstellt (Versand durch den Betreiber).
+- Offen: `sameAs`-Profil-URLs vom Betreiber → dann in `src/data/structured-data.js` / Über-uns-Schema eintragen.

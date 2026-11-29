@@ -17,7 +17,7 @@ sondern gegen den Bestand geprüft. Lücken werden geschlossen, das vorhandene D
 | 5 | Bauen | ✅ | | Astro, 232 indexierbare Seiten, strukturierte Daten |
 | 6 | Prüfen und Feinschliff | 🔄 | 2026-11-04 | unabhängige Prüfung: „fix“; eindeutige Fehler + Barrierefreiheit behoben; `DESIGN.md` erstellt; SEO-Audit 2026-11-29 umgesetzt (Tool-Seiten-Aufbau, Anlaufstellen, Schema, Tabellen) |
 | 7 | Livegang | ✅ | 2026-10-22 | live, Rechtstexte geprüft; vor AdSense: zertifizierte CMP (TCF) nötig |
-| 8 | Danach | 🔄 | | Search Console verifiziert, IndexNow aktiv; Auswertung offen |
+| 8 | Danach | 🔄 | 2026-11-29 | Search Console + Bing Webmaster (Import, Sitemap eingereicht), IndexNow aktiv, `www` → 301 auf Hauptdomain; Auswertung offen |
 
 ## Ausgangslage
 
@@ -50,7 +50,6 @@ Gemessen aus dem Live-CSS (`src/layouts/BaseLayout.astro`), 2026-10-22.
 ## Offene Fragen an die Person
 
 - Impressum: zweiter Kontaktweg (Telefon) gewünscht?
-- `www`-Eintrag in Cloudflare (CNAME `www` → `freimoser.github.io`, DNS only)
 
 ## Update-Ablauf nach dem Livegang
 
