@@ -1,2 +1,51 @@
 // Eigene Ratgeber-Überschriften für den Bereich „kollegen“ (Format: siehe src/data/ratgeber-headings.js).
-export default {};
+export default {
+  'kollegen/klaut-ideen': {
+    situation: 'Meeting, Chat, Präsentation: Wo deine Ideen verschwinden',
+    causes: 'Warum Kolleg:innen fremde Ideen als eigene präsentieren',
+    mistakes: 'Anklagen, heimlich Beweise sammeln, verstummen: typische Fehler',
+    strategy: 'Beobachtung, Wirkung, Wunsch: So forderst du Anerkennung ein',
+    examples: 'Was du im Meeting und nach der Präsentation sagen kannst',
+    help: 'Wenn der Ideenklau weitergeht: Führungskraft und Betriebsrat',
+  },
+  'kollegen/keine-zusammenarbeit': {
+    situation: 'Späte Antworten, keine Entscheidungen: So zeigt sich Blockade',
+    causes: 'Rollen, alte Spannungen, Überlastung: Woher Blockaden kommen',
+    mistakes: 'Absicht unterstellen, still einspringen: Was die Blockade festigt',
+    strategy: 'Abhängigkeiten offenlegen und überprüfbar vereinbaren',
+    examples: 'Fehlende Zahlen, unverbindliches Meeting: zwei Gesprächsbeispiele',
+    help: 'Wann Projektleitung oder Führungskraft eingebunden werden sollte',
+  },
+  'kollegen/schiebt-aufgaben-ab': {
+    situation: '„Kannst du kurz drüberschauen?“ Wie Abschieben im Job klingt',
+    causes: 'Warum fremde Aufgaben ausgerechnet bei dir landen',
+    mistakes: 'Automatisches Ja, gereiztes Nein und andere Stolperfallen',
+    strategy: 'Unterstützen statt übernehmen: So ziehst du eine klare Grenze',
+    examples: 'So antwortest du auf Eilbitten und halbfertige Übergaben',
+    help: 'Wenn dein Nein ignoriert wird: Aufgabenverteilung sichtbar machen',
+  },
+  'kollegen/unterbricht-staendig': {
+    situation: 'Ins Wort fallen, Sätze beenden: Wann Unterbrechen zum Muster wird',
+    causes: 'Warum manche Kolleg:innen ständig dazwischenreden',
+    mistakes: 'Zurückunterbrechen, schweigen, Motive deuten: Was nicht hilft',
+    strategy: 'Kurzer Satz im Meeting, Klärung danach, Regeln fürs Team',
+    examples: 'Was du im Meeting und im Gespräch unter vier Augen sagst',
+    help: 'Wann Moderation, Führungskraft oder Betriebsrat helfen können',
+  },
+  'kollegen/anerkennung-fehlt': {
+    situation: 'Du machst die Arbeit, jemand anderes bekommt das Lob',
+    causes: 'Warum Lob oft bei der präsentierenden Person landet',
+    mistakes: 'Gegenanklage, stilles Hoffen, Erbsenzählen: typische Fehler',
+    strategy: 'Beiträge richtig zuordnen, ohne andere kleinzumachen',
+    examples: 'Formulierungen nach der Präsentation und beim Lob im Meeting',
+    help: 'Wenn Bewertungen oder Chancen leiden: Wer dich unterstützt',
+  },
+  'kollegen/aufgaben-unfair-verteilt': {
+    situation: 'Protokolle, Vertretungen, Beschwerden: Wer bleibt darauf sitzen?',
+    causes: 'Zuverlässigkeitsparadox: Wie Schieflagen im Team entstehen',
+    mistakes: '„Die anderen machen nichts“ und weitere Fehler bei Fairnessfragen',
+    strategy: 'Erst Arbeitsübersicht, dann Gespräch, dann feste Regeln im Team',
+    examples: 'Rotation, Prioritätenfrage, Perspektivwechsel: drei Beispiele',
+    help: 'Bei Dauerüberlastung: Führung, Betriebsrat und Arbeitsmedizin',
+  },
+};

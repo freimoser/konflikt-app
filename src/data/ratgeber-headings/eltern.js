@@ -1,2 +1,59 @@
 // Eigene Ratgeber-Überschriften für den Bereich „eltern“ (Format: siehe src/data/ratgeber-headings.js).
-export default {};
+export default {
+  'eltern/mischt-sich-ein': {
+    situation: '„Ich sag das nur, weil ich dich liebe“: Wie Einmischung klingt',
+    causes: 'Alte Rolle, Fürsorge, Abhängigkeit: Warum Eltern mitreden wollen',
+    mistakes: 'Warum Generalabrechnung und langes Rechtfertigen nicht helfen',
+    strategy: 'Anerkennung, Wirkung, Bitte: eine Grenze in drei Sätzen',
+    examples: 'Was du beim Sonntagsessen und bei Hilfe mit Bedingungen sagst',
+    help: 'Wenn Einmischung zu Druck wird: Beratung, Plan, Schutz',
+  },
+  'eltern/versteht-mich-nicht': {
+    situation: 'Kritische Fragen, Enttäuschung, Vergleiche: Wie Unverständnis wirkt',
+    causes: 'Alte Sicherheitsbilder und warum ihr aneinander vorbeiredet',
+    mistakes: 'Beweise liefern, wortlos verschwinden: Was keine Akzeptanz schafft',
+    strategy: 'Respekt statt Zustimmung: So erklärst du deine Entscheidung',
+    examples: 'Berufswechsel und Wohnen bei den Eltern: zwei Gesprächsbeispiele',
+    help: 'Wenn jedes Treffen in Rechtfertigung endet: Hilfe von außen',
+  },
+  'eltern/ueberhoehte-erwartungen': {
+    situation: 'Karriere, Vermögen, Enkel: Wie überhöhte Erwartungen sich zeigen',
+    causes: 'Zweite Chance, alte Sicherheit, Vergleich: Woher der Druck kommt',
+    mistakes: 'Dauerverhandeln, Anpassen, Gegenangriff: Was nicht weiterführt',
+    strategy: 'Erst der eigene Maßstab, dann eine kleine, klare Regel',
+    examples: 'Teilzeit, keine Kinder, Ausbildung statt Studium: drei Beispiele',
+    help: 'Wann Beratung hilft und wo Druck mit Geld beginnt',
+  },
+  'eltern/kritisieren-staendig': {
+    situation: 'Gewicht, Wohnung, Erziehung: Wo Dauerkritik ansetzt',
+    causes: 'Gelernte Strenge, eigene Themen, alte Rollen: Woher Kritik kommt',
+    mistakes: 'Gegenargument, Ausbruch, Gegenkritik: Was das Muster nährt',
+    strategy: 'Innere Haltung, ein klares Gespräch, gleiche Reaktion im Alltag',
+    examples: 'Körper, Enkel, Unordnung: Wie drei Erwachsene reagiert haben',
+    help: 'Wenn Kritik zur Abwertung wird: Beratung, Abstand, Schutz',
+  },
+  'eltern/respektieren-grenzen-nicht': {
+    situation: 'Schlüssel, Dauerbesuch, Enkelregeln: Wo Eltern Grenzen übergehen',
+    causes: 'Familienkultur, neue Rolle, fehlende Folgen: Warum es weitergeht',
+    mistakes: 'Vage Bitten, Streit im Moment, kein gemeinsamer Kurs zuhause',
+    strategy: 'Regel, Angebot, Konsequenz: So setzt du Grenzen bei Eltern',
+    examples: 'Notfallschlüssel, Babysitten, tägliche Anrufe: drei Lösungen',
+    help: 'Beratung, Mediation, Abstand: Wenn Absprachen nichts ändern',
+  },
+  'eltern/akzeptieren-partner-nicht': {
+    situation: 'Bedenken oder Abwertung? Wie Eltern Ablehnung zeigen',
+    causes: 'Geplatzter Lebensplan, Vorurteile, Verlustangst: die Hintergründe',
+    mistakes: 'Warum Rechtfertigen und Schweigen deiner Beziehung schaden',
+    strategy: 'Deine Beziehung ist keine Bitte: klare Regeln für den Umgang',
+    examples: 'Abfällige Sprüche, fehlende Einladung, Altersunterschied',
+    help: 'Paarberatung oder Fachstelle: Wo du Unterstützung findest',
+  },
+  'eltern/streit-um-pflege': {
+    situation: 'Wie ein Kind nach und nach die ganze Pflege übernimmt',
+    causes: 'Kontrollverlust, alte Rollen, Werte: Woher der Pflegestreit kommt',
+    mistakes: 'Stilles Durchhalten und Versprechen wie „Du kommst nie ins Heim“',
+    strategy: 'Pflege gemeinsam planen, statt sie allein zu tragen',
+    examples: 'Aufgaben teilen, Pflegeberatung, feste Tage: drei Familien',
+    help: 'Pflegeberatung, Selbsthilfe, Notruf: Wann du Hilfe holen solltest',
+  },
+};
