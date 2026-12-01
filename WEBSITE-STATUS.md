@@ -17,7 +17,7 @@ sondern gegen den Bestand geprüft. Lücken werden geschlossen, das vorhandene D
 | 5 | Bauen | ✅ | | Astro, 232 indexierbare Seiten, strukturierte Daten |
 | 6 | Prüfen und Feinschliff | 🔄 | 2026-11-04 | unabhängige Prüfung: „fix“; eindeutige Fehler + Barrierefreiheit behoben; `DESIGN.md` erstellt; SEO-Audit 2026-11-29 umgesetzt (Tool-Seiten-Aufbau, Anlaufstellen, Schema, Tabellen) |
 | 7 | Livegang | ✅ | 2026-10-22 | live, Rechtstexte geprüft; vor AdSense: zertifizierte CMP (TCF) nötig |
-| 8 | Danach | 🔄 | 2026-11-29 | Search Console + Bing Webmaster (Import, Sitemap eingereicht), IndexNow aktiv, `www` → 301 auf Hauptdomain; Auswertung offen |
+| 8 | Danach | 🔄 | 2026-11-29 | Search Console + Bing Webmaster (Import, Sitemap eingereicht), IndexNow aktiv, `www` → 301 auf Hauptdomain, Cloudflare-Proxy mit Sicherheits-Headern; erste GSC-Auswertung 2026-12-01 (Titel, lastmod), Nachmessen ab 2026-12-10; Indexierungsanträge über die globale Warteschlange `~/.claude/indexierung` |
 
 ## Ausgangslage
 
@@ -56,5 +56,6 @@ Gemessen aus dem Live-CSS (`src/layouts/BaseLayout.astro`), 2026-10-22.
 1. Änderung in `src/` (Inhalte in `src/data/`)
 2. `npm run verify` und `npm audit`
 3. Commit und Push auf `main` → GitHub Actions baut, deployt und meldet per IndexNow
-4. Cache leeren: entfällt (GitHub Pages)
+4. Cache leeren: entfällt (Cloudflare cacht HTML nicht – `cf-cache-status: DYNAMIC`)
 5. Live prüfen
+6. Wichtige neue/geänderte Seiten in die Indexierungs-Warteschlange eintragen (Skill `indexierung`)
