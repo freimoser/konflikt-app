@@ -134,6 +134,10 @@ export const nachbarnCategory = {
           {
             question: 'Wann sollte ich nicht mehr selbst das Gespräch suchen?',
             answer: 'Wenn du bedroht wirst, Angst hast oder es zu aggressivem Verhalten kommt, steht Sicherheit vor Klärung. Suche Unterstützung und rufe bei akuter Gefahr 110 oder 112.'
+          },
+          {
+            question: 'Was tun, wenn sich Nachbarn nebenan lautstark streiten?',
+            answer: 'Hörst du Schreie, Poltern oder Hilferufe und befürchtest Gewalt, ruf die Polizei unter 110 – im Zweifel lieber einmal zu viel. Geh nicht allein dazwischen. Ist es „nur“ laut, sprich die Lautstärke später in einem ruhigen Moment an, ohne Partei zu ergreifen. Frauen, die Gewalt erleben, finden beim Hilfetelefon Gewalt gegen Frauen unter 116 016 rund um die Uhr Unterstützung.'
           }
         ]
       }

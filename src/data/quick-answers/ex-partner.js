@@ -12,7 +12,7 @@ export default {
   'redet-schlecht-vor-kindern': {
     toolAnswer: 'Sprich das Thema beim anderen Elternteil ruhig und ohne Gegenangriff an und richte den Blick darauf, wie es den Kindern damit geht. Zum Beispiel: „Die Kinder wirken nach dem Wochenende oft hin- und hergerissen. Können wir beide darauf achten, sie aus unseren Themen herauszuhalten?“',
     ratgeberAnswer: 'Hinter abfälligen Bemerkungen steckt häufig unverarbeitete Kränkung aus der Trennung, und die Kinder werden dabei ungewollt zu Zuhörern oder Boten. Langfristig hilft, selbst nicht zurückzuschlagen, den Kindern zu sagen, dass sie beide Eltern lieb haben dürfen, und Erwachsenenthemen unter Erwachsenen zu klären.',
-    ratgeberTitle: 'Warum der Ex vor den Kindern schlecht redet',
+    ratgeberTitle: 'Ex redet vor den Kindern schlecht über mich?',
   },
   'kosten-fuer-die-kinder': {
     toolAnswer: 'Sprich Zusatzkosten möglichst vor der Ausgabe an, nenne Anlass, Betrag und Beleg und frag nach einer gemeinsamen Lösung statt nach Schuld. Zum Beispiel: „Für die Klassenfahrt kommt bald eine Rechnung. Ich schicke dir den Beleg, lass uns in Ruhe überlegen, wie wir das lösen.“',

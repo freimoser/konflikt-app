@@ -863,3 +863,25 @@ Auftrag: App verbessern, kreativ, Fokus auf SEO- und GEO-Wins, gängige SEO-Rege
 - **Tool-Seiten:** zusätzlich `Article`-Schema (Überschrift, Beschreibung, Bild, Datum, Autor), WebPage verweist.
 - **Ratgeber:** sichtbare „Fachliche Grundlage“ (verlinkte Methoden) und `citation` mit deren Quellen.
 - **Führungskräfte-Hinweis** auf Chef- und Kollegen-Tool-Seiten (Konflikte im Team lösen, Konfliktgespräch).
+
+---
+
+## 2026-12-01 – Search-Console-Auswertung und Klickraten
+**Ausgangslage (GSC, 3 Monate):** 115 Klicks, 6.770 Impressionen, CTR 1,7 %, Ø Position 18,4.
+Indexiert 142, nicht indexiert 95 (davon 87 „Gefunden – zurzeit nicht indexiert“, 3 noindex gewollt,
+1 Weiterleitung). Bing: Sitemap „Success“, 233 URLs. Cloudflare-Proxy aktiv, alle sechs
+Sicherheits-Header live geprüft; www und http leiten per 301 weiter; GPTBot/Googlebot erhalten 200.
+
+**Erledigt**
+- Ratgeber-Titel von „Warum …“ auf die tatsächliche Suchformulierung umgestellt, wo die Seiten auf
+  Platz 6–21 viele Impressionen, aber kaum Klicks haben: freunde/sagt-immer-ab, freunde/geliehenes-geld,
+  kinder/ausgehzeiten, kinder/zimmer-aufraeumen, nachbarn/parkplatz-streit,
+  ex-partner/redet-schlecht-vor-kindern (0 Klicks auf Platz 5,8), schwiegereltern/feiertage-aufteilen
+  (saisonal: „Weihnachten bei wem feiern?“), geschwister/funkstille. Tool-Titel bleiben „Was sagen?“-Intention.
+- Eigene Meta-Description für konflikt/nachbarn/parkplatz-streit (0 Klicks auf Platz 6,9).
+- Ratgeber nachbarn/zu-laut: FAQ „Was tun, wenn sich Nachbarn nebenan lautstark streiten?“
+  (Anfrage mit 69 Impressionen; 110 und 116 016 aus der geprüften Liste).
+
+**Nachmessen ab ca. 2026-12-15:** CTR der acht umbenannten Seiten gegen die Werte oben.
+Offen: Methoden-Seiten (vier-ohren-modell, ich-botschaften, /methoden/) stehen auf Platz 56–87 für
+Kopf-Begriffe – langfristig über Inhalt und Verweise, nicht über Titel lösbar.

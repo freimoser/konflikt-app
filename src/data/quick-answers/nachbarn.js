@@ -13,7 +13,7 @@ export default {
       'Starte mit einer offenen Frage statt mit einem Vorwurf und bitte dann klar darum, dass dein Platz künftig frei bleibt. Zum Beispiel: „Weißt du, wem das Auto auf meinem Platz gehört, ich brauche ihn nämlich gleich selbst?“',
     ratgeberAnswer:
       'Oft steckt Unklarheit dahinter, etwa fehlende Markierungen oder neue Nachbarn, und was für die eine Seite nur kurz ist, stört die andere genau im falschen Moment. Langfristig helfen gut sichtbare Kennzeichnungen, eine gemeinsame Absprache für Besuch und ein freundlicher Ton.',
-    ratgeberTitle: 'Warum Parkplatzstreit so schnell eskaliert',
+    ratgeberTitle: 'Parkplatzstreit mit Nachbarn: Was tun?',
   },
   'muell-und-geruch': {
     toolAnswer:

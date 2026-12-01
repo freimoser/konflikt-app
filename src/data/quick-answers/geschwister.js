@@ -26,7 +26,7 @@ export default {
       'Schick eine kurze, druckfreie Nachricht, die zeigt, dass du den Kontakt vermisst, deinen Anteil anerkennt und Zeit zum Antworten lässt. Zum Beispiel: „Mir fehlt unser Kontakt, und mein Teil am Streit tut mir leid. Melde dich, wann immer es für dich passt.“',
     ratgeberAnswer:
       'Funkstille entsteht oft aus einem Streit, der nie abgeschlossen wurde: Beide warten auf den ersten Schritt, und mit jeder Woche wird die Hürde höher. Nachhaltig hilft, ein kleines, ehrliches Signal zu senden, keine Antwort zu erzwingen und auch Abstand aushalten zu lernen.',
-    ratgeberTitle: 'Warum Geschwister den Kontakt abbrechen',
+    ratgeberTitle: 'Funkstille mit Geschwistern: Was jetzt hilft',
   },
   'geld-geliehen': {
     toolAnswer:

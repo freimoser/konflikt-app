@@ -7,7 +7,7 @@ export default {
   'sagt-immer-ab': {
     toolAnswer: 'Sprich die Absagen ohne Vorwurf an und frag ehrlich, ob feste Verabredungen gerade überhaupt passen. Zum Beispiel: „Ich freue mich immer auf unsere Treffen und bin traurig, wenn sie ausfallen. Sollen wir lieber spontan schauen, wann es bei dir geht?“',
     ratgeberAnswer: 'Häufig sagen Menschen im optimistischen Moment zu und merken erst später, dass Kalender und Kraft nicht reichen, sodass die Enttäuschung nur aufgeschoben wird. Langfristig helfen ehrliche Absprachen über Verbindlichkeit und Treffen, die zum Alltag beider passen.',
-    ratgeberTitle: 'Warum Freunde ständig absagen',
+    ratgeberTitle: 'Freund sagt ständig ab? Gründe und was hilft',
   },
   'einseitige-freundschaft': {
     toolAnswer: 'Sprich das Ungleichgewicht ehrlich an und sag, was du dir künftig von der anderen Seite wünschst. Zum Beispiel: „Ich mag dich sehr, aber ich melde mich fast immer zuerst. Es würde mir viel bedeuten, wenn auch mal ein Vorschlag von dir kommt.“',
@@ -22,7 +22,7 @@ export default {
   'geliehenes-geld': {
     toolAnswer: 'Sprich das offene Geld freundlich, aber konkret an und schlage gleich einen festen Rückzahlungsweg vor. Zum Beispiel: „Ich möchte das Geld zwischen uns klären, damit es nicht im Raum steht. Wäre es für dich machbar, es in zwei Raten bis Monatsende zu überweisen?“',
     ratgeberAnswer: 'Häufig wurde beim Verleihen nichts Genaues vereinbart, sodass „später“ für beide etwas völlig anderes bedeutet. Mit der Zeit helfen klare Absprachen zu Betrag, Termin und Zahlungsweg sowie der Mut, offene Beträge früh und ohne Vorwurf anzusprechen.',
-    ratgeberTitle: 'Warum Freunde geliehenes Geld nicht zahlen',
+    ratgeberTitle: 'Geliehenes Geld vom Freund zurückfordern',
   },
   'grenzen-nicht-respektiert': {
     toolAnswer: 'Wiederhole deine Grenze ruhig und klar und sag, was du tust, wenn sie erneut übergangen wird. Zum Beispiel: „Ich habe dir gesagt, dass mir das nicht recht ist. Wenn es noch einmal passiert, gehe ich, auch wenn ich unsere Treffen sonst sehr mag.“',

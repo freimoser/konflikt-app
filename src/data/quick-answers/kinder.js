@@ -17,12 +17,12 @@ export default {
   'zimmer-aufraeumen': {
     toolAnswer: 'Trenne, was gemeinsam geregelt werden muss, etwa Geschirr und Wäsche, von dem, was dein Kind in seinem Zimmer selbst entscheiden darf. Zum Beispiel: „Wie dein Zimmer aussieht, ist größtenteils deine Sache. Mir ist nur wichtig, dass Teller und Wäsche am Sonntagabend wieder unten sind.“',
     ratgeberAnswer: 'Für viele Kinder und gerade Jugendliche ist das eigene Zimmer ein Stück Selbstbestimmung, und ständiges Erinnern fühlt sich für sie wie Kontrolle an. Nachhaltig hilft, wenige klare Mindestregeln für das Gemeinsame zu vereinbaren, feste Aufräumzeiten anzubieten und den Rest bewusst dem Kind zu überlassen.',
-    ratgeberTitle: 'Warum Kinder ihr Zimmer nicht aufräumen',
+    ratgeberTitle: 'Kind räumt nicht auf: Gründe und was hilft',
   },
   'ausgehzeiten': {
     toolAnswer: 'Sprich am nächsten Tag in Ruhe über die Sorge hinter der Regel und vereinbart gemeinsam eine Uhrzeit und eine Nachricht, falls es später wird. Zum Beispiel: „Ich vertraue dir, aber ich mache mir Sorgen, wenn ich nichts höre. Schreib mir kurz, wenn es später wird, dann bleibe ich ruhig.“',
     ratgeberAnswer: 'Jugendliche wollen mehr Freiheit und Vertrauen, Eltern wollen Sicherheit, und wenn beides als Gegensatz verhandelt wird, endet jede Verspätung im Streit. Besser klappt es mit gemeinsam ausgehandelten Zeiten, die mit dem Alter wachsen, verlässlichem Melden bei Änderungen und dem Angebot, dein Kind jederzeit abzuholen.',
-    ratgeberTitle: 'Warum Teenager zu spät nach Hause kommen',
+    ratgeberTitle: 'Teenager kommt zu spät nach Hause – was tun?',
   },
   'geschwisterstreit': {
     toolAnswer: 'Greif nicht als Richter:in ein, sondern lass jedes Kind kurz seine Sicht schildern und hilf ihnen, selbst eine Lösung zu finden, außer jemand wird verletzt. Zum Beispiel: „Ich höre mir beide Seiten an, ohne zu urteilen. Danach überlegt ihr, wie ihr das regelt, und ich helfe, wenn ihr feststeckt.“',

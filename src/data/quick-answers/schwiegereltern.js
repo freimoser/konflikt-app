@@ -33,7 +33,7 @@ export default {
       'Entscheidet als Paar zuerst, was ihr selbst wollt, und teilt es beiden Familien frühzeitig, freundlich und als feste Regel mit. Zum Beispiel: „Dieses Jahr feiern wir Heiligabend bei meinen Eltern, nächstes Jahr bei euch, und am zweiten Feiertag kommen wir gern vorbei.“',
     ratgeberAnswer:
       'Weihnachten trägt in vielen Familien Erinnerungen und Rituale, sodass eine Absage schnell wie ein Zeichen wirkt, dass sich die Familie verändert. Auf Dauer hilft, als Paar eine verlässliche Regel wie das jährliche Wechseln zu finden und eigene Traditionen bewusst mitzudenken.',
-    ratgeberTitle: 'Warum Weihnachten Paare in Streit bringt',
+    ratgeberTitle: 'Weihnachten bei wem feiern? Fair aufteilen',
   },
   'mag-mich-nicht': {
     toolAnswer:
