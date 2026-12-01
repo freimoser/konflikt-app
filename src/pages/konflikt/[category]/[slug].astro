@@ -19,6 +19,7 @@ import { toolMetas } from '../../../data/tool-metas.js';
 import { glossar } from '../../../data/glossar.js';
 import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
 import { getEscalation } from '../../../data/escalation.js';
+import { conflictPublished, conflictUpdated } from '../../../data/content-dates.js';
 import { ogImagePath } from '../../../data/og-pages.js';
 
 export function getStaticPaths() {
@@ -70,7 +71,7 @@ const breadcrumbs = [
 const canonicalUrl = `${Astro.site.origin}${pageUrl}`;
 
 // Datum wie in Sitemap und Ratgeber (`published`/`updated`, sonst Erstveröffentlichung).
-const updated = conflict.updated || conflict.published || '2026-08-03';
+const updated = conflictUpdated(conflict, 'tool', category.id);
 const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 // WebPage (Seite) + Article (der Gesprächsplan als redaktioneller Inhalt mit Autor, Datum, Bild)
 const ogUrl = new URL(ogImagePath(pageUrl) || '/og/konfliktlotse.png', Astro.site).toString();
@@ -93,7 +94,7 @@ const jsonLd = JSON.stringify([
     "description": toolMetas[`${category.id}/${conflict.slug}`] || conflict.summary,
     "image": ogUrl,
     "inLanguage": "de-DE",
-    "datePublished": conflict.published || '2026-08-03',
+    "datePublished": conflictPublished(conflict),
     "dateModified": updated,
     "author": AUTHOR_SCHEMA,
     "publisher": publisher,

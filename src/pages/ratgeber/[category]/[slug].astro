@@ -14,6 +14,7 @@ import { AUTHOR_SCHEMA, OPERATOR } from '../../../config/site';
 import MethodLinks from '../../../components/MethodLinks.astro';
 import { normalizeConflict } from '../../../data/schema.js';
 import { getEscalation } from '../../../data/escalation.js';
+import { conflictPublished, conflictUpdated } from '../../../data/content-dates.js';
 import { methodSources } from '../../../data/sources.js';
 import { ogImagePath } from '../../../data/og-pages.js';
 import { getRatgeberHeadings } from '../../../data/ratgeber-headings.js';
@@ -79,8 +80,8 @@ const schemas = [];
 
 // Veröffentlichungsdaten: pro Konflikt pflegbar (`published`/`updated`),
 // Standard ist die Erstveröffentlichung der Website.
-const published = conflict.published || '2026-08-03';
-const updated = conflict.updated || published;
+const published = conflictPublished(conflict);
+const updated = conflictUpdated(conflict, 'ratgeber', category.id);
 const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 
 // Article Schema

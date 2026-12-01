@@ -885,3 +885,14 @@ Sicherheits-Header live geprüft; www und http leiten per 301 weiter; GPTBot/Goo
 **Nachmessen ab ca. 2026-12-15:** CTR der acht umbenannten Seiten gegen die Werte oben.
 Offen: Methoden-Seiten (vier-ohren-modell, ich-botschaften, /methoden/) stehen auf Platz 56–87 für
 Kopf-Begriffe – langfristig über Inhalt und Verweise, nicht über Titel lösbar.
+
+### Nachtrag 2026-12-01 – „Gefunden, nicht indexiert“ (87 URLs)
+Befund aus GSC: alle gelisteten URLs unter /konflikt/, nie gecrawlt („Letzter Crawl: N/A“). Interne Verlinkung ist
+nicht das Problem (Tool-Seiten im Schnitt 12,4 eingehende interne Links, Ratgeber 6,9), Duplikat auch nicht
+(~12 % gleiche Sätze zum Ratgeber, v. a. Krisen- und Anlaufstellen-Hinweise). Ursache sehr wahrscheinlich:
+Sitemap-lastmod der Tool-Seiten stand auf 2026-08-03, obwohl sie am 2026-11-29 inhaltlich überarbeitet wurden –
+Google sah keinen Anlass zum Crawlen.
+- Neu `src/data/content-dates.js`: eine Datumsquelle für Sitemap, sichtbares „Stand“/„Aktualisiert am“ und
+  dateModified. Überarbeitung 2026-11-29 zählt nur dort, wo sie Inhalt brachte (Tool-Seiten mit Anlaufstellen,
+  alle Ratgeber mit eigenen Überschriften/Grundlage). Freunde-Tool-Seiten (keine Anlaufstellen) bleiben bei 2026-08-03.
+- Nachmessen: GSC „Gefunden – zurzeit nicht indexiert“ ab ca. 2026-12-10.

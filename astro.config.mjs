@@ -6,16 +6,15 @@ import { methods } from './src/data/methods/index.js';
 import { topics } from './src/data/topics/index.js';
 import { categories } from './src/data/categories/index.js';
 import { execSync } from 'node:child_process';
+import { conflictUpdated } from './src/data/content-dates.js';
 import { existsSync } from 'node:fs';
 
 // lastmod nur aus echten Inhaltsdaten (published/updated) – nie das Build-Datum, sonst ignoriert Google es.
 const SITE = 'https://konfliktlotse.app';
-const FIRST_RELEASE = '2026-08-03';
 const lastmod = new Map();
 for (const c of getAllConflicts()) {
-  const d = c.updated || c.published || FIRST_RELEASE;
-  lastmod.set(`${SITE}/konflikt/${c.category}/${c.slug}/`, d);
-  lastmod.set(`${SITE}/ratgeber/${c.category}/${c.slug}/`, d);
+  lastmod.set(`${SITE}/konflikt/${c.category}/${c.slug}/`, conflictUpdated(c, 'tool'));
+  lastmod.set(`${SITE}/ratgeber/${c.category}/${c.slug}/`, conflictUpdated(c, 'ratgeber'));
 }
 for (const m of methods) lastmod.set(`${SITE}/methoden/${m.slug}/`, m.updated || m.published);
 for (const t of topics) lastmod.set(`${SITE}/themen/${t.slug}/`, t.updated || t.published);
@@ -31,7 +30,7 @@ const gitDate = (...files) => {
   } catch { return null; }
 };
 const maxDate = (...dates) => dates.filter(Boolean).sort().at(-1) || null;
-const conflictDates = getAllConflicts().map(c => c.updated || c.published || FIRST_RELEASE);
+const conflictDates = getAllConflicts().map(c => conflictUpdated(c, 'ratgeber'));
 const methodDates = methods.map(m => m.updated || m.published);
 const topicDates = topics.map(t => t.updated || t.published);
 const allDates = [...conflictDates, ...methodDates, ...topicDates];
@@ -41,10 +40,10 @@ setIfMissing('/', maxDate(...allDates, gitDate('src/pages/index.astro')));
 setIfMissing('/konflikt/', maxDate(...conflictDates, gitDate('src/pages/konflikt/index.astro')));
 setIfMissing('/ratgeber/', maxDate(...conflictDates, gitDate('src/pages/ratgeber/index.astro')));
 for (const cat of categories) {
-  const catDates = getAllConflicts().filter(c => c.category === cat.id).map(c => c.updated || c.published || FIRST_RELEASE);
+  const inCat = getAllConflicts().filter(c => c.category === cat.id);
   const hubDate = gitDate(`src/data/hubs/${cat.id}.js`, `src/data/categories/${cat.id}.js`);
-  setIfMissing(`/konflikt/${cat.id}/`, maxDate(...catDates, hubDate));
-  setIfMissing(`/ratgeber/${cat.id}/`, maxDate(...catDates, hubDate));
+  setIfMissing(`/konflikt/${cat.id}/`, maxDate(...inCat.map(c => conflictUpdated(c, 'tool')), hubDate));
+  setIfMissing(`/ratgeber/${cat.id}/`, maxDate(...inCat.map(c => conflictUpdated(c, 'ratgeber')), hubDate));
 }
 setIfMissing('/methoden/', maxDate(...methodDates));
 setIfMissing('/themen/', maxDate(...topicDates));
