@@ -6,7 +6,7 @@ export default {
   icon: '⚡',
   h1: 'Schlagfertigkeit lernen: So reagierst du auf Sticheleien, ohne den Streit anzuheizen',
   meta: 'Schlagfertigkeit lernen: Techniken und fertige Antworten auf Sticheleien, Killerphrasen und spitze Bemerkungen – souverän, ohne zurückzuschlagen.',
-  summary: 'Schlagfertig heißt nicht, die beste Pointe zu haben, sondern ruhig und klar zu antworten. Mit ein paar Techniken und vorbereiteten Sätzen bleibst du handlungsfähig, statt erst Stunden später die passende Antwort zu finden.',
+  summary: 'Schlagfertig ist, wer ruhig und klar antwortet – die beste Pointe braucht es dafür nicht. Mit ein paar Techniken und vorbereiteten Sätzen bleibst du handlungsfähig, statt erst Stunden später die passende Antwort zu finden.',
   origin: 'Schlagfertigkeit geht nicht auf eine einzelne Methode zurück. Die hier beschriebenen Techniken – Nachfragen, Spiegeln, Umdeuten, Teilzustimmung und das Ansprechen der Gesprächsebene – sind verbreitetes Wissen aus Kommunikationstrainings und lassen sich gut mit Ich-Botschaften und Metakommunikation verbinden.',
   intro: 'Beim Familienessen fällt eine spitze Bemerkung über deinen Job, im Meeting wird dein Vorschlag mit „Das haben wir schon immer so gemacht“ abgebügelt, und dir fällt im Moment nichts ein. Die perfekte Antwort kommt abends unter der Dusche. Viele wünschen sich dann mehr Schlagfertigkeit, und meinen damit oft: zurückschlagen können. Doch eine scharfe Retourkutsche gewinnt vielleicht den Moment und verliert das Verhältnis. Dieser Ratgeber zeigt eine andere Art von Schlagfertigkeit: ruhig, klar und so, dass du deine Würde behältst, ohne den Konflikt weiter anzuheizen.',
   sections: [

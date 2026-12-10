@@ -7,15 +7,15 @@ export default {
   icon: '👂',
   h1: 'Vier-Ohren-Modell einfach erklärt: Warum wir aneinander vorbeireden',
   meta: 'Vier-Ohren-Modell nach Schulz von Thun einfach erklärt: Sachinhalt, Selbstkundgabe, Beziehung, Appell – mit Alltagsbeispielen und Tipps zum Nachfragen.',
-  summary: 'Jede Nachricht hat vier Seiten – und jede Person hört mit vier Ohren. Das Modell zeigt, warum ein harmloser Satz plötzlich kränkt und wie du Missverständnisse früh auflöst.',
+  summary: 'Jede Nachricht hat vier Seiten, und jede Person hört mit vier Ohren. Das Modell zeigt, warum ein harmloser Satz plötzlich kränkt und wie du Missverständnisse früh auflöst.',
   origin: 'Das Kommunikationsquadrat stammt vom deutschen Psychologen Friedemann Schulz von Thun, der lange an der Universität Hamburg lehrte. Er stellte es 1981 im ersten Band seiner Reihe „Miteinander reden“ vor und baute dabei unter anderem auf Überlegungen von Paul Watzlawick und Karl Bühler auf.',
-  intro: 'Du sagst etwas ganz Sachliches, und dein Gegenüber reagiert gekränkt. Oder jemand macht eine beiläufige Bemerkung, und du fühlst dich den ganzen Abend angegriffen. Hinterher sagen beide: „So war das doch gar nicht gemeint.“ Das ist kein Zeichen dafür, dass ihr schlecht miteinander könnt. Es zeigt, dass in einem einzigen Satz mehr steckt, als die Worte verraten. Das Vier-Ohren-Modell macht sichtbar, auf welchen Ebenen wir gleichzeitig senden und empfangen – und warum es so leicht passiert, dass zwei Menschen dasselbe Gespräch völlig unterschiedlich erleben.',
+  intro: 'Du sagst etwas ganz Sachliches, und dein Gegenüber reagiert gekränkt. Oder jemand macht eine beiläufige Bemerkung, und du fühlst dich den ganzen Abend angegriffen. Hinterher sagen beide: „So war das doch gar nicht gemeint.“ Mit eurer Beziehung muss das gar nichts zu tun haben. In einem einzigen Satz steckt oft mehr, als die Worte verraten. Das Vier-Ohren-Modell zeigt, auf welchen Ebenen wir gleichzeitig senden und empfangen. Damit wird auch verständlich, warum zwei Menschen dasselbe Gespräch so leicht völlig unterschiedlich erleben.',
   sections: [
     {
       heading: 'Die vier Seiten einer Nachricht',
       figure: { src: '/img/vier-ohren-modell.svg', alt: 'Schaubild: Eine Nachricht in der Mitte, umgeben von ihren vier Seiten Sachinhalt, Selbstkundgabe, Beziehung und Appell, am Beispiel „Der Kühlschrank ist leer“.', caption: 'Das Kommunikationsquadrat nach Friedemann Schulz von Thun.', width: 640, height: 400 },
       paragraphs: [
-        'Schulz von Thun geht davon aus, dass jede Äußerung vier Botschaften zugleich enthält, ob du willst oder nicht. Sie lassen sich als Quadrat darstellen, deshalb heißt das Modell auch Kommunikationsquadrat oder Nachrichtenquadrat. Wer spricht, ist dabei der Sender, wer zuhört, der Empfänger – und beide haben vier Seiten im Spiel. Keine Seite ist wichtiger als die andere, aber je nach Situation tritt eine davon in den Vordergrund.',
+        'Schulz von Thun geht davon aus, dass jede Äußerung vier Botschaften zugleich enthält, ob du willst oder nicht. Sie lassen sich als Quadrat darstellen, deshalb heißt das Modell auch Kommunikationsquadrat oder Nachrichtenquadrat. Wer spricht, ist dabei der Sender, wer zuhört, der Empfänger, und bei beiden sind alle vier Seiten im Spiel. Grundsätzlich wiegen die Seiten gleich viel. Je nach Situation tritt aber eine davon in den Vordergrund.',
         'Das bekannteste Lehrbeispiel ist eine Autofahrt: Eine Person sitzt auf dem Beifahrersitz und sagt zur fahrenden Person „Da vorne ist grün“. An diesem kurzen Satz lassen sich alle vier Seiten gut zeigen.',
       ],
       list: [
@@ -35,8 +35,8 @@ export default {
     {
       heading: 'Wie Missverständnisse entstehen',
       paragraphs: [
-        'Ein Missverständnis entsteht meist nicht, weil jemand falsch zuhört, sondern weil Senden und Empfangen auf unterschiedlichen Ebenen stattfinden. Die eine Person meint den Sachinhalt, die andere hört die Beziehungsbotschaft. Beide haben aus ihrer Sicht recht, und genau deshalb verhakt sich das Gespräch so schnell.',
-        'Hinzu kommt: Viele Menschen haben ein Lieblingsohr. Wer ein sehr empfindliches Beziehungs-Ohr hat, bezieht schnell Dinge auf sich, die gar nicht persönlich gemeint waren. Wer vor allem mit dem Appell-Ohr hört, fühlt sich ständig aufgefordert und versucht, es allen recht zu machen. Wer fast nur mit dem Sach-Ohr hört, überhört dagegen leicht, dass es dem Gegenüber eigentlich um Gefühle oder um die Beziehung geht.',
+        'Bei den meisten Missverständnissen hat niemand schlecht zugehört. Senden und Empfangen finden einfach auf unterschiedlichen Ebenen statt: Die eine Person meint den Sachinhalt, die andere hört die Beziehungsbotschaft. Weil beide aus ihrer Sicht recht haben, verhakt sich das Gespräch so schnell.',
+        'Dazu kommt, dass viele Menschen ein Lieblingsohr haben. Ist das Beziehungs-Ohr sehr empfindlich, bezieht man schnell Dinge auf sich, die gar nicht persönlich gemeint waren. Wer vor allem mit dem Appell-Ohr hört, fühlt sich ständig aufgefordert und versucht, es allen recht zu machen. Und wer fast nur mit dem Sach-Ohr hört, überhört leicht, dass es dem Gegenüber eigentlich um Gefühle oder um die Beziehung geht.',
       ],
       list: [
         'Partnerschaft: „Wir haben keine Milch mehr.“ Gemeint als Info, gehört als Vorwurf: „Du hast wieder nicht eingekauft.“',
@@ -50,8 +50,8 @@ export default {
     {
       heading: 'Nachfragen statt interpretieren',
       paragraphs: [
-        'Das wichtigste Werkzeug aus dem Modell ist schlicht: nachfragen. Statt sofort auf das zu reagieren, was du gehört hast, prüfst du, ob es auch so gemeint war. Das klingt banal, unterbricht aber den Moment, in dem aus einem Missverständnis ein Streit wird.',
-        'Hilfreich ist, das Ohr zu benennen, mit dem du gerade gehört hast. So machst du deine Deutung sichtbar, ohne sie dem anderen zu unterstellen. Du gibst deinem Gegenüber die Chance zu sagen: „Nein, so war das nicht gemeint“ – oder ehrlich zu bestätigen, dass doch mehr dahintersteckt.',
+        'Das wichtigste Werkzeug aus dem Modell ist schlicht das Nachfragen. Bevor du auf das reagierst, was du gehört hast, prüfst du, ob es auch so gemeint war. Das klingt banal, unterbricht aber genau den Moment, in dem aus einem Missverständnis ein Streit wird.',
+        'Es hilft, das Ohr zu benennen, mit dem du gerade gehört hast. So machst du deine Deutung sichtbar, ohne sie dem anderen zu unterstellen. Dein Gegenüber kann dann sagen: „Nein, so war das nicht gemeint.“ Oder es bestätigt ehrlich, dass doch mehr dahintersteckt.',
       ],
       list: [
         '„Ich höre da gerade einen Vorwurf raus. Ist das so gemeint, oder wolltest du nur Bescheid sagen?“',
@@ -63,7 +63,7 @@ export default {
     {
       heading: 'Klar senden: Alle vier Seiten bewusst machen',
       paragraphs: [
-        'Du kannst das Modell auch nutzen, um selbst deutlicher zu sprechen. Viele Konflikte entstehen, weil wir einen Appell oder eine Selbstkundgabe in einen Sachsatz verpacken und hoffen, dass die andere Person schon versteht. „Der Müll ist voll“ ist bequemer als „Ich wünsche mir, dass du den Müll heute runterbringst“ – aber auch missverständlicher.',
+        'Du kannst das Modell auch nutzen, um selbst deutlicher zu sprechen. Viele Konflikte entstehen, weil wir einen Appell oder eine Selbstkundgabe in einen Sachsatz verpacken und hoffen, dass die andere Person schon versteht. „Der Müll ist voll“ ist bequemer als „Ich wünsche mir, dass du den Müll heute runterbringst“, lässt aber viel mehr Raum für Missverständnisse.',
         'Sag also, was du eigentlich meinst: Welche Information willst du geben, wie geht es dir, was wünschst du dir? Statt „Es ist schon halb acht“ kannst du sagen: „Ich mache mir Sorgen, dass wir zu spät kommen. Können wir in fünf Minuten los?“ So muss dein Gegenüber nicht raten, welches Ohr gefragt ist.',
       ],
     },
@@ -71,7 +71,7 @@ export default {
       heading: 'Welches Ohr du bei dir selbst trainieren kannst',
       paragraphs: [
         'Beobachte ein paar Tage lang, wie du auf kleine Bemerkungen reagierst. Fühlst du dich schnell angegriffen, ist wahrscheinlich dein Beziehungs-Ohr sehr laut. Dann hilft es, bewusst das Sach-Ohr und das Selbstkundgabe-Ohr einzuschalten: Was ist die reine Information? Und was sagt der Satz vielleicht über die Stimmung der anderen Person aus, nicht über dich?',
-        'Springst du bei jeder Andeutung sofort auf und erledigst Dinge, um die dich niemand ausdrücklich gebeten hat, ist dein Appell-Ohr sehr aktiv. Übe, erst nachzufragen, ob etwas von dir erwartet wird. Hörst du dagegen fast nur Fakten, lohnt es sich, das Selbstkundgabe-Ohr zu stärken: Frag dich, wie es deinem Gegenüber gerade gehen könnte. Das Ziel ist nicht, ein Ohr abzuschalten, sondern alle vier flexibel nutzen zu können.',
+        'Springst du bei jeder Andeutung sofort auf und erledigst Dinge, um die dich niemand ausdrücklich gebeten hat, ist dein Appell-Ohr sehr aktiv. Übe, erst nachzufragen, ob etwas von dir erwartet wird. Hörst du dagegen fast nur Fakten, lohnt es sich, das Selbstkundgabe-Ohr zu stärken: Frag dich, wie es deinem Gegenüber gerade gehen könnte. Auf Dauer sollst du alle vier Ohren flexibel nutzen können, auch das, das bei dir bisher am lautesten ist.',
       ],
     },
     {
@@ -80,9 +80,9 @@ export default {
         'Das Modell wird erst nützlich, wenn du es an echten Sätzen ausprobierst. Diese Übungen kannst du allein oder zu zweit machen.',
       ],
       list: [
-        'Ein Satz, vier Botschaften: Nimm einen Satz aus deinem Alltag, etwa „Der Müll ist voll.“, und schreib alle vier Seiten auf – Sachinhalt, Selbstkundgabe, Beziehung, Appell.',
+        'Ein Satz, vier Botschaften: Nimm einen Satz aus deinem Alltag, etwa „Der Müll ist voll.“, und schreib alle vier Seiten auf: Sachinhalt, Selbstkundgabe, Beziehung, Appell.',
         'Welches Ohr war es? Erinnere dich an eine Bemerkung, die dich zuletzt geärgert hat. Mit welchem Ohr hast du sie gehört, und was hättest du mit einem anderen Ohr gehört?',
-        'Zu zweit: Eine Person sagt einen Satz, die andere antwortet viermal – so, als hätte sie nur mit dem Sach-, dem Selbstkundgabe-, dem Beziehungs- oder dem Appell-Ohr gehört. So wird sichtbar, wie verschieden derselbe Satz ankommen kann.',
+        'Zu zweit: Eine Person sagt einen Satz, die andere antwortet viermal, jeweils so, als hätte sie nur mit dem Sach-, dem Selbstkundgabe-, dem Beziehungs- oder dem Appell-Ohr gehört. Ihr merkt schnell, wie verschieden derselbe Satz ankommen kann.',
         'Nachfrage-Satz parat haben: Leg dir einen Satz zurecht wie „Meinst du das als Hinweis oder als Bitte an mich?“ und nutze ihn eine Woche lang, wann immer du unsicher bist.',
       ],
     },
@@ -99,7 +99,7 @@ export default {
     situation: 'Ein Paar kommt abends nach Hause. Eine Person öffnet den Kühlschrank und sagt: „Hier ist ja gar nichts mehr drin.“ Die andere hatte versprochen einzukaufen, es aber wegen eines langen Arbeitstags nicht geschafft.',
     before: '„Ja, ich weiß, ich hab es wieder verbockt. Du kannst ja auch mal selbst einkaufen gehen, statt mir ständig Vorwürfe zu machen!“',
     after: '„Das klingt für mich gerade nach einem Vorwurf, weil ich einkaufen wollte. Meinst du das so, oder hast du einfach Hunger und bist genervt?“',
-    why: 'In der ersten Reaktion hat nur das Beziehungs-Ohr gehört – und darauf mit einem Gegenangriff geantwortet. Die zweite Version macht die eigene Deutung offen und fragt nach. Vielleicht war tatsächlich Enttäuschung dabei, vielleicht nur Hunger. In beiden Fällen könnt ihr jetzt über das reden, was wirklich los ist, und gemeinsam überlegen, ob ihr Essen bestellt oder schnell noch losgeht.',
+    why: 'In der ersten Reaktion hat nur das Beziehungs-Ohr gehört, und die Antwort ist ein Gegenangriff. Die zweite Version macht die eigene Deutung offen und fragt nach. Vielleicht war tatsächlich Enttäuschung dabei, vielleicht nur Hunger. In beiden Fällen könnt ihr jetzt über das reden, was wirklich los ist, und gemeinsam überlegen, ob ihr Essen bestellt oder schnell noch losgeht.',
   },
   pitfalls: [
     'Das Modell als Waffe nutzen: „Du hörst ja nur mit dem Beziehungs-Ohr“ ist selbst ein Vorwurf und verschärft den Streit.',
@@ -107,11 +107,11 @@ export default {
     'Eigene Deutung für die Wahrheit halten: Was du hörst, ist eine Möglichkeit, keine Tatsache. Ohne Nachfragen bleibt es eine Vermutung.',
     'Nur auf die anderen schauen: Das Modell wirkt am stärksten, wenn du zuerst deine eigenen Hörgewohnheiten und deine eigene Art zu senden prüfst.',
   ],
-  limits: 'Das Vier-Ohren-Modell hilft bei alltäglichen Missverständnissen, also dort, wo beide grundsätzlich wohlwollend miteinander umgehen. Es ersetzt keine Lösung für Konflikte um echte Interessen, etwa um Geld, Zeit oder Zukunftspläne. Bei Gewalt, Drohungen, Kontrolle, Stalking oder akuter Gefahr ist keine Kommunikationsmethode der richtige erste Schritt – dann gehen Schutz und Hilfe vor, etwa über Beratungsstellen, Hilfetelefone oder die Polizei. Wenn dir jemand wiederholt abwertende Botschaften sendet und sie danach als „nur sachlich gemeint“ abtut, liegt das Problem nicht an deinem Beziehungs-Ohr; dann geht es darum, Grenzen zu setzen und dir Unterstützung zu holen.',
+  limits: 'Das Vier-Ohren-Modell hilft bei alltäglichen Missverständnissen, also dort, wo beide grundsätzlich wohlwollend miteinander umgehen. Es ersetzt keine Lösung für Konflikte um echte Interessen, etwa um Geld, Zeit oder Zukunftspläne. Bei Gewalt, Drohungen, Kontrolle, Stalking oder akuter Gefahr ist keine Kommunikationsmethode der richtige erste Schritt. Dann gehen Schutz und Hilfe vor, etwa über Beratungsstellen, Hilfetelefone oder die Polizei. Wenn dir jemand wiederholt abwertende Botschaften sendet und sie danach als „nur sachlich gemeint“ abtut, liegt das Problem nicht an deinem Beziehungs-Ohr. Dann solltest du Grenzen setzen und dir Unterstützung holen.',
   faqs: [
     {
       question: 'Was ist das Vier-Ohren-Modell einfach erklärt?',
-      answer: 'Das Modell besagt, dass jede Nachricht vier Botschaften enthält: eine Sachinformation, etwas über die sprechende Person, etwas über die Beziehung und einen Appell. Wer zuhört, kann den Satz mit jedem dieser vier „Ohren“ aufnehmen – und so ganz unterschiedlich verstehen.',
+      answer: 'Das Modell besagt, dass jede Nachricht vier Botschaften enthält: eine Sachinformation, etwas über die sprechende Person, etwas über die Beziehung und einen Appell. Wer zuhört, kann den Satz mit jedem dieser vier „Ohren“ aufnehmen und ihn je nach Ohr ganz unterschiedlich verstehen.',
     },
     {
       question: 'Von wem stammt das Vier-Ohren-Modell?',
@@ -135,7 +135,7 @@ export default {
     },
     {
       question: 'Wie hilft das Vier-Ohren-Modell in der Beziehung?',
-      answer: 'In Partnerschaften hören viele Sätze vor allem mit dem Beziehungs-Ohr: „Der Kühlschrank ist leer“ kommt dann als Vorwurf an, obwohl vielleicht nur eine Information oder eine Bitte gemeint war. Das Modell hilft, solche Momente zu erkennen und nachzufragen, statt zu deuten – etwa: „Ist das eine Bitte an mich, heute einzukaufen?“',
+      answer: 'In Partnerschaften hören viele Sätze vor allem mit dem Beziehungs-Ohr: „Der Kühlschrank ist leer“ kommt dann als Vorwurf an, obwohl vielleicht nur eine Information oder eine Bitte gemeint war. Mit dem Modell erkennst du solche Momente und fragst nach, statt zu deuten, etwa so: „Ist das eine Bitte an mich, heute einzukaufen?“',
     },
   ],
   relatedConflicts: [

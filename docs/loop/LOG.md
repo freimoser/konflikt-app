@@ -896,3 +896,26 @@ Google sah keinen Anlass zum Crawlen.
   dateModified. Überarbeitung 2026-11-29 zählt nur dort, wo sie Inhalt brachte (Tool-Seiten mit Anlaufstellen,
   alle Ratgeber mit eigenen Überschriften/Grundlage). Freunde-Tool-Seiten (keine Anlaufstellen) bleiben bei 2026-08-03.
 - Nachmessen: GSC „Gefunden – zurzeit nicht indexiert“ ab ca. 2026-12-10.
+
+---
+
+## 2026-12-10 – Texte entkünstlichen (Humanizer) und css-what-Sicherheitsfix
+**Stil-Audit:** neues `npm run audit:stil` (scripts/stil-audit.mjs, nur Bericht) zählt je Seite
+„nicht X, sondern Y“-Kontraste, angekündigte Pointen („Genau deshalb“, „Wichtig ist“ …), Floskeln
+und gehäufte Gedankenstriche. Vorher Ø 8,2 je 1.000 Wörter; Methoden Ø 14,0, Themen Ø 10,6.
+
+**Überarbeitet** (16 Seiten mit den meisten GSC-Impressionen, Fakten/Nummern/Anlaufstellen unverändert,
+Titel/Meta/Struktur unverändert, `updated` bewusst nicht erhöht – rein sprachlich):
+Ratgeber nachbarn/zu-laut 16,7→3,8 · nachbarn/parkplatz-streit 6,9→3,1 · nachbarn/beschwert-sich-staendig 5,5→3,3 ·
+freunde/sagt-immer-ab · kinder/ausgehzeiten 7,7→1,6 · kinder/zimmer-aufraeumen 4,8→1,6 · geschwister/funkstille 6,9→2,0 ·
+geschwister/geld-geliehen · ex-partner/redet-schlecht-vor-kindern 3,9→2,0 · partner/waesche-liegen-lassen 14,5→3,0 ·
+partner/keine-zeit 13,7→4,9 · partner/pinkeln-in-der-dusche 7,2→2,8 · eltern/mischt-sich-ein 12,4→3,6 ·
+Methoden vier-ohren-modell 10,3→3,9 · ich-botschaften 12,7→3,2 · gewaltfreie-kommunikation 15,7→1,7 ·
+Übersicht /methoden/ + Kurzbeschreibungen deeskalation-im-streit, schlagfertig-reagieren.
+Nächste Kandidaten laut Audit: übrige Methoden (glasl, schlagfertig, drama-dreieck, grenzen-setzen, watzlawick),
+Themen (passiv-aggressives-verhalten, streit-in-der-beziehung, ghosting, mental-load), weitere partner-/kollegen-Ratgeber.
+
+**Sicherheit:** neue Advisories (2026-12-02) für css-what <8.1.0 (über astro → svgo → css-select, nur Build-Zeit).
+svgo 4.1.0 pinnt css-what ^7, daher `overrides` css-select ^7.0.0 / css-what ^8.1.0; svgo mit Stil-Selektoren getestet,
+Build grün, `npm audit` 0. Hinweis: /usr/local/bin/node erreicht auf diesem Mac kein Netz (Timeout), /opt/homebrew/bin/node
+schon – npm-Befehle mit `PATH=/opt/homebrew/bin:$PATH` ausführen.

@@ -7,7 +7,7 @@ export default {
   icon: '🧯',
   h1: 'Streit deeskalieren: Was du in hitzigen Momenten sagen und tun kannst',
   meta: 'Streit deeskalieren: Warnsignale erkennen, Auszeit vereinbaren, Tempo senken. Konkrete Sätze für hitzige Momente und wann du lieber gehen solltest.',
-  summary: 'Wenn ein Streit hochkocht, helfen keine Argumente mehr, sondern Bremsen: Warnsignale erkennen, eine Pause vereinbaren, leiser werden und später in Ruhe reden.',
+  summary: 'Wenn ein Streit hochkocht, kommen Argumente nicht mehr an. Dann hilft bremsen: Warnsignale erkennen, eine Pause vereinbaren, leiser werden und später in Ruhe reden.',
   origin: 'Deeskalation ist kein Modell einer einzelnen Person, sondern eine etablierte Praxis aus Konfliktmoderation, Mediation, Paarberatung und sozialer Arbeit. Die hier beschriebenen Bausteine wie vereinbarte Auszeiten, Tempo senken und ein späteres Klärungsgespräch gehören dort zum gängigen Handwerkszeug.',
   intro: 'Ihr habt über etwas Kleines gesprochen, und plötzlich steht ihr euch gegenüber, die Stimmen werden lauter, jeder Satz trifft härter als der davor. In solchen Momenten weißt du oft sogar, dass es gerade kippt, und kannst trotzdem nicht aufhören. Das ist kein Charakterfehler: Unter Stress schaltet der Körper auf Verteidigung, und dann geht es nicht mehr ums Verstehen, sondern ums Gewinnen. Deeskalation bedeutet nicht, dass du nachgibst oder dein Anliegen aufgibst. Sie bedeutet, dass du das Gespräch aus der Gefahrenzone holst, damit ihr später wirklich über das reden könnt, worum es geht.',
   sections: [

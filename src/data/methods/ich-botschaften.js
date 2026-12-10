@@ -9,20 +9,20 @@ export default {
   meta: 'Ich-Botschaften statt Du-Vorwürfe: Aufbau in vier Teilen, versteckte Du-Botschaften erkennen und über zehn Umformulierungen für Beziehung, Job und Familie.',
   summary: 'Mit Ich-Botschaften sprichst du an, was dich stört, ohne dein Gegenüber zu bewerten. So bleibt ihr im Gespräch statt in der Verteidigung.',
   origin: 'Das Konzept geht auf den US-amerikanischen Psychologen Thomas Gordon zurück. Er machte Ich-Botschaften ab den 1960er-Jahren mit seinem Elterntraining bekannt; im deutschsprachigen Raum wurde es vor allem durch sein Buch „Familienkonferenz“ verbreitet.',
-  intro: 'Du willst etwas ansprechen, das dich schon länger stört – und kaum ist der erste Satz raus, verteidigt sich dein Gegenüber, holt zum Gegenschlag aus oder macht dicht. Oft liegt das nicht am Anliegen, sondern an der Form. Ein Satz wie „Du hörst mir nie zu“ klingt nach Urteil, und auf Urteile reagieren Menschen mit Abwehr. Ich-Botschaften drehen die Perspektive um: Du beschreibst, was passiert ist und was es bei dir auslöst. Damit sagst du nicht weniger, sondern etwas, das dein Gegenüber tatsächlich hören kann.',
+  intro: 'Du willst etwas ansprechen, das dich schon länger stört. Kaum ist der erste Satz raus, verteidigt sich dein Gegenüber, holt zum Gegenschlag aus oder macht dicht. Oft liegt das weniger am Anliegen selbst als an der Form. Ein Satz wie „Du hörst mir nie zu“ klingt nach Urteil, und auf Urteile reagieren Menschen mit Abwehr. Ich-Botschaften drehen die Perspektive um: Du beschreibst, was passiert ist und was es bei dir auslöst. Inhaltlich sagst du damit genauso viel, aber dein Gegenüber kann es tatsächlich hören.',
   sections: [
     {
       heading: 'Was ist der Unterschied zwischen Ich- und Du-Botschaften?',
       paragraphs: [
         'Eine Du-Botschaft macht die andere Person zum Thema: „Du bist unzuverlässig“, „Du denkst nur an dich“, „Du machst immer alles kaputt“. Sie enthält eine Bewertung, oft verallgemeinert mit „immer“ oder „nie“. Wer so angesprochen wird, fühlt sich angeklagt und beschäftigt sich vor allem damit, das Urteil zu widerlegen. Über das eigentliche Problem redet dann niemand mehr.',
-        'Eine Ich-Botschaft macht dein Erleben zum Thema: „Ich war enttäuscht, als du abgesagt hast.“ Du sprichst über etwas, das nur du wissen kannst – deine Wahrnehmung und dein Gefühl. Darüber lässt sich schwer streiten. Dein Gegenüber muss nicht zugeben, ein schlechter Mensch zu sein, um auf dich einzugehen. Genau das senkt die Schwelle, zuzuhören und etwas zu ändern.',
+        'Eine Ich-Botschaft macht dein Erleben zum Thema: „Ich war enttäuscht, als du abgesagt hast.“ Du sprichst über etwas, das nur du wissen kannst: deine Wahrnehmung und dein Gefühl. Darüber lässt sich schwer streiten. Dein Gegenüber muss nicht zugeben, ein schlechter Mensch zu sein, um auf dich einzugehen. Dadurch fällt es ihm leichter, zuzuhören und etwas zu ändern.',
       ],
     },
     {
       heading: 'Der Aufbau: Verhalten, Wirkung, Gefühl, Wunsch',
       paragraphs: [
-        'Thomas Gordon beschrieb die Ich-Botschaft ursprünglich mit drei Bausteinen: das konkrete Verhalten, seine Wirkung auf dich und dein Gefühl dazu. In der Praxis hat sich ein vierter Teil bewährt – ein klarer Wunsch. Ohne ihn weiß dein Gegenüber zwar, dass dich etwas stört, aber nicht, was es anders machen könnte.',
-        'Die Reihenfolge ist flexibel. Wichtig ist, dass jeder Teil beschreibend bleibt und keine Schuldzuweisung in einen der Bausteine rutscht.',
+        'Thomas Gordon beschrieb die Ich-Botschaft ursprünglich mit drei Bausteinen: das konkrete Verhalten, seine Wirkung auf dich und dein Gefühl dazu. In der Praxis hat sich ein vierter Teil bewährt: ein klarer Wunsch. Ohne ihn weiß dein Gegenüber zwar, dass dich etwas stört, aber nicht, was es anders machen könnte.',
+        'Die Reihenfolge ist flexibel. Achte aber darauf, dass jeder Teil beschreibend bleibt und in keinen der Bausteine eine Schuldzuweisung rutscht.',
       ],
       list: [
         'Verhalten: Was genau ist passiert? Beobachtbar, ohne Wertung. „Als du gestern zum dritten Mal auf dein Handy geschaut hast, während ich erzählt habe …“',
@@ -34,7 +34,7 @@ export default {
     {
       heading: 'Versteckte Du-Botschaften erkennen',
       paragraphs: [
-        'Nicht jeder Satz, der mit „Ich“ beginnt, ist eine Ich-Botschaft. „Ich finde, dass du egoistisch bist“ ist grammatisch ein Ich-Satz, inhaltlich aber ein Urteil über die andere Person. Dasselbe gilt für „Ich habe das Gefühl, dass du mich ausnutzt“ – „ausnutzen“ ist kein Gefühl, sondern eine Unterstellung. Dein Gegenüber hört den Vorwurf trotzdem heraus.',
+        'Nicht jeder Satz, der mit „Ich“ beginnt, ist eine Ich-Botschaft. „Ich finde, dass du egoistisch bist“ ist grammatisch ein Ich-Satz, inhaltlich aber ein Urteil über die andere Person. Dasselbe gilt für „Ich habe das Gefühl, dass du mich ausnutzt“: „Ausnutzen“ beschreibt kein Gefühl, es unterstellt etwas. Dein Gegenüber hört den Vorwurf trotz der Ich-Form heraus.',
         'Ein einfacher Test: Ersetze den Satzanfang gedanklich durch „Du bist …“. Wenn der Satz dann immer noch Sinn ergibt, steckt eine Du-Botschaft darin. Echte Gefühle sind Wörter wie traurig, enttäuscht, gestresst, verunsichert, wütend oder erschöpft. Wörter wie ignoriert, übergangen, manipuliert oder respektlos behandelt beschreiben dagegen, was die andere Person angeblich tut.',
       ],
       list: [
@@ -47,7 +47,7 @@ export default {
     {
       heading: 'Über zehn Umformulierungen aus dem Alltag',
       paragraphs: [
-        'Die folgenden Beispiele zeigen, wie sich ein typischer Vorwurf in eine Ich-Botschaft verwandeln lässt. Du musst nicht jeden Satz wörtlich übernehmen – such dir die Formulierung, die zu dir und eurer Beziehung passt.',
+        'Die folgenden Beispiele zeigen, wie sich ein typischer Vorwurf in eine Ich-Botschaft verwandeln lässt. Du musst nicht jeden Satz wörtlich übernehmen. Such dir die Formulierung, die zu dir und eurer Beziehung passt.',
       ],
       list: [
         'Partnerschaft: „Du lässt immer alles liegen!“ wird zu „Wenn nach dem Abendessen das Geschirr stehen bleibt, bin ich abends noch eine halbe Stunde beschäftigt, und das frustriert mich. Können wir den Abwasch aufteilen?“',
@@ -78,14 +78,14 @@ export default {
     {
       heading: 'Wann Ich-Botschaften nicht reichen',
       paragraphs: [
-        'Ich-Botschaften sind ein guter Einstieg, aber kein Zaubertrick. Wenn ein Konflikt schon lange schwelt, reicht ein gut formulierter Satz selten aus. Dann braucht es ein echtes Gespräch, in dem auch die andere Seite ihre Sicht schildern kann – hier hilft aktives Zuhören. Bei widersprüchlichen Interessen, etwa ums Geld oder um Zukunftspläne, geht es irgendwann um Lösungen, nicht nur um Gefühle.',
-        'Auch wenn dein Gegenüber deine Grenzen wiederholt ignoriert, obwohl du sie klar benannt hast, ist eine weitere Ich-Botschaft oft nicht der richtige Schritt. Dann geht es darum, Konsequenzen zu ziehen und Grenzen zu setzen. Und wer eine Ich-Botschaft als Technik einsetzt, um Druck auszuüben („Ich bin sehr traurig, wenn du nicht tust, was ich will“), verfehlt den Kern: Es geht um ehrliche Offenheit, nicht um Manipulation.',
+        'Ich-Botschaften sind ein guter Einstieg, aber kein Zaubertrick. Wenn ein Konflikt schon lange schwelt, reicht ein gut formulierter Satz selten aus. Dann braucht es ein echtes Gespräch, in dem auch die andere Seite ihre Sicht schildern kann. Dabei hilft aktives Zuhören. Bei widersprüchlichen Interessen, etwa ums Geld oder um Zukunftspläne, reicht es irgendwann nicht mehr, über Gefühle zu sprechen. Dann braucht ihr eine Lösung.',
+        'Auch wenn dein Gegenüber deine Grenzen wiederholt ignoriert, obwohl du sie klar benannt hast, ist eine weitere Ich-Botschaft oft nicht der richtige Schritt. Dann ist es Zeit, Konsequenzen zu ziehen und Grenzen zu setzen. Und wer eine Ich-Botschaft als Technik einsetzt, um Druck auszuüben („Ich bin sehr traurig, wenn du nicht tust, was ich will“), macht aus ehrlicher Offenheit ein Mittel zur Manipulation.',
       ],
     },
   ],
   steps: [
     'Werde dir klar, was dich stört: Welche konkrete Situation war es, nicht welche Charaktereigenschaft?',
-    'Beschreibe das Verhalten so, wie eine Kamera es aufnehmen würde – ohne „immer“, „nie“ oder Bewertungen.',
+    'Beschreibe das Verhalten so, wie eine Kamera es aufnehmen würde, also ohne „immer“, „nie“ oder Bewertungen.',
     'Benenne die Wirkung auf dich: Was hat es für dich praktisch bedeutet?',
     'Sprich dein Gefühl aus und prüfe, ob es wirklich ein Gefühl ist und keine versteckte Unterstellung.',
     'Formuliere einen konkreten, erfüllbaren Wunsch statt einer allgemeinen Forderung.',
@@ -104,7 +104,7 @@ export default {
     'Den Wunsch weglassen: Ohne klare Bitte bleibt offen, was sich ändern soll, und das Gespräch verläuft im Sand.',
     'Einen Satz auswendig aufsagen: Wirkt die Formulierung einstudiert, fühlt sich dein Gegenüber eher bearbeitet als ernst genommen.',
   ],
-  limits: 'Ich-Botschaften setzen voraus, dass beide grundsätzlich bereit sind, aufeinander einzugehen. Bei Gewalt, Drohungen, Kontrolle, Stalking oder akuter Gefahr ist keine Kommunikationsmethode der richtige erste Schritt – dann gehen Schutz und Hilfe vor, etwa über Beratungsstellen, Hilfetelefone oder die Polizei. Auch bei starkem Machtgefälle, zum Beispiel gegenüber Vorgesetzten, die dich wiederholt herabsetzen, reicht eine gute Formulierung allein oft nicht; dann können Betriebsrat, Personalabteilung oder eine externe Beratung sinnvoll sein.',
+  limits: 'Ich-Botschaften setzen voraus, dass beide grundsätzlich bereit sind, aufeinander einzugehen. Bei Gewalt, Drohungen, Kontrolle, Stalking oder akuter Gefahr ist keine Kommunikationsmethode der richtige erste Schritt. Dann gehen Schutz und Hilfe vor, etwa über Beratungsstellen, Hilfetelefone oder die Polizei. Auch bei starkem Machtgefälle, zum Beispiel gegenüber Vorgesetzten, die dich wiederholt herabsetzen, reicht eine gute Formulierung allein oft nicht; dann können Betriebsrat, Personalabteilung oder eine externe Beratung sinnvoll sein.',
   faqs: [
     {
       question: 'Was ist eine Ich-Botschaft einfach erklärt?',
@@ -120,7 +120,7 @@ export default {
     },
     {
       question: 'Was mache ich, wenn mein Gegenüber trotzdem abwehrend reagiert?',
-      answer: 'Bleib ruhig und hör dir an, was die andere Person sagt – oft steckt hinter der Abwehr eine eigene Verletzung. Du kannst deine Ich-Botschaft später wiederholen oder ein ruhigeres Gespräch vorschlagen.',
+      answer: 'Bleib ruhig und hör dir an, was die andere Person sagt. Oft steckt hinter der Abwehr eine eigene Verletzung. Du kannst deine Ich-Botschaft später wiederholen oder ein ruhigeres Gespräch vorschlagen.',
     },
     {
       question: 'Funktionieren Ich-Botschaften auch im Job?',
@@ -132,7 +132,7 @@ export default {
     },
     {
       question: 'Welche Nachteile haben Ich-Botschaften?',
-      answer: 'Mechanisch aufgesagt wirken sie schnell einstudiert, und hinter einer freundlichen Form kann trotzdem Druck stecken („Ich bin enttäuscht, dass du immer …“). Außerdem lösen sie keinen echten Interessenkonflikt – sie öffnen nur das Gespräch. Danach braucht es Zuhören und eine gemeinsame Lösung.',
+      answer: 'Mechanisch aufgesagt wirken sie schnell einstudiert, und hinter einer freundlichen Form kann trotzdem Druck stecken („Ich bin enttäuscht, dass du immer …“). Einen echten Interessenkonflikt lösen sie außerdem nicht, sie öffnen nur das Gespräch. Danach braucht es Zuhören und eine gemeinsame Lösung.',
     },
   ],
   relatedConflicts: [
