@@ -35,14 +35,14 @@ export default {
     {
       heading: 'Was hinter passiv-aggressivem Verhalten stecken kann',
       paragraphs: [
-        'Meist steckt dahinter kein Plan, sondern ein Gefühl, das keinen direkten Weg findet. Manche Menschen haben gelernt, dass offener Ärger bestraft oder belächelt wird. Andere fürchten, die Beziehung zu gefährden, wenn sie Nein sagen. Auch ein Machtgefälle spielt oft eine Rolle: Wer sich gegenüber Vorgesetzten, Eltern oder Schwiegereltern nicht offen wehren kann, zeigt Widerstand eher über Umwege.',
+        'Meist steckt dahinter ein Gefühl, das keinen direkten Weg findet, und nur selten ein Plan. Manche Menschen haben gelernt, dass offener Ärger bestraft oder belächelt wird. Andere fürchten, die Beziehung zu gefährden, wenn sie Nein sagen. Auch ein Machtgefälle spielt oft eine Rolle: Wer sich gegenüber Vorgesetzten, Eltern oder Schwiegereltern nicht offen wehren kann, zeigt Widerstand eher über Umwege.',
         'Das entschuldigt das Verhalten nicht, erklärt aber, warum Gegenangriffe selten helfen. Wer sich ohnehin nicht traut, Ärger offen zu zeigen, zieht sich bei Druck noch weiter zurück. Wirksamer ist, es leichter zu machen, das eigentliche Anliegen auszusprechen.',
       ],
     },
     {
       heading: 'So reagierst du ruhig und klar',
       paragraphs: [
-        'Ziel ist nicht, die andere Person zu entlarven, sondern das unausgesprochene Thema auf den Tisch zu holen. Beschreib das konkrete Verhalten, frag nach dem Anliegen und lade zu einem offenen Satz ein. Mögliche Formulierungen:',
+        'Du willst das unausgesprochene Thema auf den Tisch holen. Die andere Person zu entlarven bringt dich dabei nicht weiter. Beschreib das konkrete Verhalten, frag nach dem Anliegen und lade zu einem offenen Satz ein. Mögliche Formulierungen:',
       ],
       list: [
         '„Ich habe gerade ein ‚Wie du meinst‘ gehört und hatte den Eindruck, dass du eigentlich anderer Meinung bist. Stimmt das?“',
@@ -61,7 +61,7 @@ export default {
     {
       heading: 'Wenn du selbst passiv-aggressiv reagierst',
       paragraphs: [
-        'Vielleicht erkennst du dich in manchen Beispielen wieder. Das ist kein Grund zur Scham, sondern ein Hinweis: Da ist ein Ärger, der gehört werden will. Frag dich, was du eigentlich sagen möchtest, und übersetze es in eine Ich-Botschaft: „Ich bin genervt, weil ich schon dreimal allein den Müll rausgebracht habe. Ich wünsche mir, dass wir das abwechselnd machen.“',
+        'Vielleicht erkennst du dich in manchen Beispielen wieder. Schämen musst du dich dafür nicht. Es zeigt dir, dass da ein Ärger ist, der gehört werden will. Frag dich, was du eigentlich sagen möchtest, und übersetze es in eine Ich-Botschaft: „Ich bin genervt, weil ich schon dreimal allein den Müll rausgebracht habe. Ich wünsche mir, dass wir das abwechselnd machen.“',
         'Der direkte Satz fühlt sich zunächst riskanter an, ist aber fairer – für dein Gegenüber, das endlich weiß, worum es geht, und für dich, weil dein Anliegen eine echte Chance bekommt.',
       ],
     },
@@ -94,7 +94,7 @@ export default {
     },
     {
       question: 'Was sind Beispiele für passiv-aggressive Sätze?',
-      answer: 'Typisch sind „Wie du meinst“, „Mir geht es gut“ in gereiztem Ton, „Schön, dass du auch mal Zeit hast“ oder Lob mit Haken wie „Für deine Verhältnisse war das gut“. Entscheidend ist meist nicht der Satz allein, sondern der Ton und das wiederkehrende Muster.',
+      answer: 'Typisch sind „Wie du meinst“, „Mir geht es gut“ in gereiztem Ton, „Schön, dass du auch mal Zeit hast“ oder Lob mit Haken wie „Für deine Verhältnisse war das gut“. Den Ausschlag geben meist der Ton und das wiederkehrende Muster, weniger der einzelne Satz.',
     },
     {
       question: 'Wie reagiere ich auf passiv-aggressives Verhalten?',
