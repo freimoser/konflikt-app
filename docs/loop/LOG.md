@@ -919,3 +919,39 @@ Themen (passiv-aggressives-verhalten, streit-in-der-beziehung, ghosting, mental-
 svgo 4.1.0 pinnt css-what ^7, daher `overrides` css-select ^7.0.0 / css-what ^8.1.0; svgo mit Stil-Selektoren getestet,
 Build grün, `npm audit` 0. Hinweis: /usr/local/bin/node erreicht auf diesem Mac kein Netz (Timeout), /opt/homebrew/bin/node
 schon – npm-Befehle mit `PATH=/opt/homebrew/bin:$PATH` ausführen.
+
+---
+
+## 2026-12-30 – Voll-Audit (claude-seo, 10 Fach-Agenten), nur Analyse
+**Gesamt 81/100** (Vor-Audit ~82; nicht direkt vergleichbar, andere Prüfer). Technik 90 · Inhalt 78 · On-Page 72 ·
+Schema 89 · Ladezeit 97 (Lighthouse mobil, 6 Seiten, LCP ~1,0–1,3 s, CLS 0) · KI-Suche 63 · Bilder/Visuelles 76 · Sitemap 90.
+Kein Critical. Keine neueren GSC-Daten als 01.12. (Export steht aus).
+
+**Selbst nachgeprüft und bestätigt**
+- Rechtsaussagen live in ratgeber/chef/zu-viel-druck (FAQ: „oft unwirksam“, „arbeitsrechtlich sehr angreifbar“, „juristisch kein
+  betrieblicher Notfall“, „Ja. Kein Job ist ein Burnout wert.“) und chef/unfaire-behandlung (strafbar/AGG) – Verstoß gegen PRODUCT.md.
+  validate-data.mjs fängt diese Wörter nicht.
+- Fallbeispiele mit Vorname+Alter (47 Stellen, „Tobias“ 6×) und Überschriften wie „Was drei Familien geändert haben“ ohne Hinweis
+  „ausgedacht“ – widerspricht „keine erfundenen Erfahrungsberichte“ auf Über uns.
+- Partnerseiten (18) und escalation.js ohne 116 016 / 0800 1239900; Kinderseiten ohne 116 111 / 0800 111 0550.
+- Cloudflare „Email Address Obfuscation“ aktiv: Feedback-mailto → /cdn-cgi/l/email-protection (404 ohne JS), Impressum zeigt
+  ohne JS „[email protected]“. Fix: Schalter in Cloudflare (Scrape Shield) oder <!--email_off--> im Repo.
+- Glossar „Mikromanagement“: sameAs zeigt auf den Computerspiel-Begriff (Q1639826) – entfernen. „Allparteilichkeit“: Wikidata-Item
+  heißt „Unparteilichkeit“ – nur Wikipedia behalten.
+
+**Weitere Befunde (Agenten, nicht einzeln nachgeprüft)**
+- On-Page: „4-Ohren-Modell“ kommt im sichtbaren Text 0× vor; /methoden/ ist Linkliste statt Vergleichsartikel; 63/79 Ratgeber-Titel
+  noch „Warum …“ (erst GSC-Export abwarten); Titelrollen bei nachbarn/beschwert-sich-staendig vertauscht; Anker „Zum Gesprächsplan“ generisch.
+- KI-Suche: Crawler-Zugang 97; keine externen Erwähnungen gefunden; Marke kollidiert mit Schul-„Konfliktlotsen“ und
+  rechtohnestreit.de/konfliktlotse – Abgrenzung auf Über uns/Glossar/Organization.description fehlt; „Kurz gesagt“ der 13 Methoden
+  nur 22–34 Wörter ohne Definition; about nur 8/13 Methoden, 4/19 Themen; Quellen fehlen bei 5 Methoden, 14 Themen.
+- Mobil: Sprungmarken landen unter Sticky-Header (scroll-margin-top fehlt außer Ratgeber/Glossar), Header bei 320–360 px breiter
+  als der Bildschirm, „Üben“ fehlt mobil in der Navigation, Trainer-Feedback kann unter dem Fold liegen, Saisonbanner noch Weihnachten.
+- Schema: nackte @id-Referenzen (isPartOf/publisher/worksFor/founder) auf Seiten, die den Knoten nicht definieren.
+- Sitemap: Hub-lastmod kommt aus Git (8 Hubs stehen wegen Stil-Commit auf 10.12.); updated fehlt bei gewaltfreie-kommunikation,
+  watzlawick-axiome, ghosting (29.11.) und ratgeber/nachbarn/zu-laut (01.12.).
+- Technik: TLS 1.0/1.1 noch offen (Cloudflare Minimum TLS 1.2), www-Redirect über 2–3 Sprünge.
+- Backlinks: belegt nur der eigene GitHub-Link (nofollow); Rest nicht messbar → GSC „Links“ und Bing-Backlinks exportieren.
+
+**Korrektur zum Nachtrag 01.12.:** Veraltetes lastmod als Ursache der 87 nie gecrawlten /konflikt/-URLs ist nicht belegt
+(nie gecrawlte URLs brauchen kein neues Datum). Wahrscheinlicher: geringer Crawl-Bedarf bei junger Domain.
