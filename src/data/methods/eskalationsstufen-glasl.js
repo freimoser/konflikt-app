@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'eskalationsstufen-glasl',
   title: 'Eskalationsstufen nach Glasl',
   icon: '📉',
@@ -14,7 +14,7 @@ export default {
   sections: [
     {
       heading: 'Die 9 Stufen auf einen Blick',
-      figure: { src: '/img/eskalationsstufen-glasl.svg', alt: 'Schaubild: Treppe mit neun absteigenden Stufen. Stufen 1 bis 3 grün (beide können gewinnen), 4 bis 6 orange (eine Seite soll gewinnen), 7 bis 9 rot (beide verlieren).', caption: 'Die neun Eskalationsstufen nach Friedrich Glasl in drei Ebenen.', width: 720, height: 420 },
+      figure: { src: '/img/eskalationsstufen-glasl.svg', alt: 'Schaubild: Treppe mit neun absteigenden Stufen. Stufen 1 bis 3 grün (beide können gewinnen), 4 bis 6 orange (eine Seite soll gewinnen), 7 bis 9 rot (beide verlieren).', caption: 'Die neun Eskalationsstufen nach Friedrich Glasl in drei Ebenen.', width: 720, height: 420, mobile: { src: '/img/eskalationsstufen-glasl-mobil.svg', width: 360, height: 400 } },
       paragraphs: [
         'Glasls Modell in Kurzform: neun Stufen, gegliedert in drei Ebenen. Je tiefer ein Konflikt rutscht, desto schwerer finden die Beteiligten allein wieder heraus.',
       ],

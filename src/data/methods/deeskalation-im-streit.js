@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'deeskalation-im-streit',
   title: 'Deeskalation im Streit',
   seoTitle: 'Deeskalation im Streit: So gelingt sie', // <title> (≤ 44 Zeichen), Suchbegriff vorn

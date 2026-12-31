@@ -1,6 +1,7 @@
 export default {
   published: '2026-09-30',
   slug: 'respektieren-grenzen-nicht',
+  helpline: 'opfer',
   title: 'Respektieren Grenzen nicht',
   icon: '🚪',
   summary: 'Deine Eltern kommen unangemeldet, nutzen deinen Schlüssel, rufen mehrmals täglich an oder halten sich nicht an Absprachen zu deinen Kindern. Du willst den Kontakt behalten und trotzdem erreichen, dass ein Nein auch ein Nein bleibt.',

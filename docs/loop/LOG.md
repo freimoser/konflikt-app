@@ -1021,3 +1021,32 @@ Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export,
 ### Durchlauf 6 (31.12.) – GFK-Schaubild mobil
 - Eigene Hochformat-Grafik `gewaltfreie-kommunikation-mobil.svg` (360×420), per `<picture>` unter 600 px. Bei 375 px gemessen: 343 px breit,
   Schrift gut lesbar, kein Überlauf. `figure.mobile` steht jetzt für weitere Schaubilder bereit.
+
+### Durchlauf 7 (31.12.) – Nachmessung durch vier Agenten und deren Befunde
+**Nachmessung (Stand vor diesem Durchlauf, Einschätzungen der Agenten):** Inhalt 81 (30.12.: 78) · Suchintention 77 (72) ·
+KI-Suche 76 (63) · Mobil-Darstellung 84 (76). Technik, Schema, Ladezeit nicht neu bewertet. Mit alten Werten für diese drei gewichtet ≈ 84.
+Genannte Obergrenzen ohne Zutun des Betreibers: Inhalt ≈ 87–89, KI-Suche ≈ 83 (es fehlen Erwähnungen von außen, fachliche Prüfung, Profile).
+
+**Behoben**
+- Sicherheit: kinder/handyzeit riet bei sexuellen Bildern zum Sichern „als Beweis“. Jetzt: nichts weiterleiten, nichts löschen, Polizei sagt,
+  wie mit Gerät und Inhalten umzugehen ist. Betreiber soll Formulierung mit polizei-beratung.de abgleichen.
+- Rechts-/Zahlenaussagen: Mediation („Recht, vor Gericht zu gehen“), Mobbing (Arbeitslosengeld), chef/gehalt-abgelehnt (steuerlich, „5 % → 8–10 %“,
+  „Chefs sind angewiesen“), chef/mikromanagement („fast immer“), vermieter/schimmel („Halbwissen“), kinder/respektloser-ton (Gehirn-Aussage ohne Quelle).
+  `checkLegal` erkennt zusätzlich steuerlich, Arbeitslosengeld, Sperrzeit, „Recht, … Gericht“.
+- Tool-H1 ohne Subjekt (25 Seiten, z. B. „Mischen sich ständig ein“) → feste Titel in `display-title.js`; Startseite nutzt sie ebenfalls.
+- 51 Ratgeber-Kurzantworten nennen den Konflikt im ersten Satz (Reihenfolge Ursache → Lösung bleibt).
+- Methoden/Themen: Hinweis „Das Beispiel ist ausgedacht“; Methoden ohne Wikipedia-Entität bekommen `about` mit Namen; `updated` 31.12. für alle 13.
+- Hilfetelefone je Konflikt (`helpline`): TelefonSeelsorge bei chef/zu-viel-druck, Opfer-Telefon bei eltern/respektieren-grenzen-nicht und
+  freunde/grenzen-nicht-respektiert.
+- /methoden/: Article-Schema mit Autor und Datum, sichtbare Autorenzeile; WebSite mit alternateName; Glossar „Konfliktlotsen (Schule)“ mit Wikipedia.
+- Nachbarn: Link zum Umweltbundesamt (URL geprüft, 200); Ratgeber-Inhaltsverzeichnis nennt „Weitere Schritte und Anlaufstellen“.
+- Mobil: Trainer scrollt zur neuen Situation (gemessen: top 24 px, Fokus dort, Rückmeldung sichtbar), Glasl-Schaubild im Hochformat,
+  Glossar-Sprungmarke 27 px unter der A–Z-Leiste (vorher 13 px verdeckt), Startseite ohne Überlauf bei 320 px, Trainer-Auswahl begrenzt,
+  größere Tippflächen (FAQ, Inhaltsverzeichnis, Navigation), Weihnachtsthema auf der Startseite nur in der Saison.
+
+**Offen – im Repo machbar:** Ratgeber-H1/Meta an „Ursache + was hilft“ angleichen (60 Seiten), Eifersucht-Plan aus beiden Sichten,
+Vorlagen Lärmprotokoll und Mobbing-Tagebuch, Abschnitt „Druck durch den Ton“ bei chef/zu-viel-druck, Chef-Texte sprachlich überarbeiten,
+„Fachliche Grundlage“ je Seite konkret, Schaubilder für weitere Methoden.
+**Offen – Betreiber:** Quelle „Mediationsgesetz § 1“ behalten? · Hilfetelefone AT/CH freigeben · Erwähnungen von außen, echtes Profil (sameAs),
+fachliche Prüfung durch eine reale Person · Cloudflare Minimum TLS 1.2 · neuer GSC-Export.
+**Hinweis:** Rechner war stark ausgelastet (fremde Playwright-Läufe im Projekt „Soi 6 Runner“), Build dauerte 12 statt 1 Minute.

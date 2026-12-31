@@ -21,7 +21,7 @@ export default {
   },
   'ausgehzeiten': {
     toolAnswer: 'Sprich am nächsten Tag in Ruhe über die Sorge hinter der Regel und vereinbart gemeinsam eine Uhrzeit und eine Nachricht, falls es später wird. Zum Beispiel: „Ich vertraue dir, aber ich mache mir Sorgen, wenn ich nichts höre. Schreib mir kurz, wenn es später wird, dann bleibe ich ruhig.“',
-    ratgeberAnswer: 'Jugendliche wollen mehr Freiheit und Vertrauen, Eltern wollen Sicherheit, und wenn beides als Gegensatz verhandelt wird, endet jede Verspätung im Streit. Besser klappt es mit gemeinsam ausgehandelten Zeiten, die mit dem Alter wachsen, verlässlichem Melden bei Änderungen und dem Angebot, dein Kind jederzeit abzuholen.',
+    ratgeberAnswer: 'Beim Streit um Ausgehzeiten wollen Jugendliche mehr Freiheit, Eltern wollen Sicherheit. Wenn beides als Gegensatz verhandelt wird, endet jede Verspätung im Streit. Besser klappt es mit gemeinsam ausgehandelten Zeiten, die mit dem Alter wachsen, verlässlichem Melden bei Änderungen und dem Angebot, dein Kind jederzeit abzuholen.',
     ratgeberTitle: 'Teenager kommt zu spät nach Hause – was tun?',
   },
   'geschwisterstreit': {

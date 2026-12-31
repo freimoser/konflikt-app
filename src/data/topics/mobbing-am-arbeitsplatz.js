@@ -166,7 +166,7 @@ export default {
     },
     {
       question: 'Soll ich wegen Mobbing kündigen?',
-      answer: 'Triff diese Entscheidung möglichst nicht im akuten Stress. Eine eigene Kündigung oder ein Aufhebungsvertrag kann Folgen haben, zum Beispiel beim Arbeitslosengeld. Lass dich deshalb vorher beraten, etwa beim Betriebsrat, bei einer Gewerkschaft oder bei einer Fachanwältin oder einem Fachanwalt für Arbeitsrecht. Manchmal gibt es auch Alternativen wie eine Versetzung.',
+      answer: 'Triff diese Entscheidung möglichst nicht im akuten Stress. Lass dich vor einer eigenen Kündigung oder einem Aufhebungsvertrag beraten, etwa beim Betriebsrat, bei einer Gewerkschaft oder bei einer Fachanwältin oder einem Fachanwalt für Arbeitsrecht. Manchmal gibt es auch Alternativen wie eine Versetzung.',
     },
   ],
   relatedConflicts: [

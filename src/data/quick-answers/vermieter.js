@@ -16,7 +16,7 @@ export default {
   },
   'kommt-unangemeldet': {
     toolAnswer: 'Sag freundlich, aber deutlich, dass du Besuche vorher abstimmen möchtest, und biete einen festen Weg an, wie man dich erreicht. Zum Beispiel: „Ich lasse Sie gern rein, wenn wir vorher einen Termin ausmachen. Schreiben Sie mir einfach kurz, dann finden wir eine Zeit, die passt.“',
-    ratgeberAnswer: 'Unangekündigte Besuche entstehen oft aus Gewohnheit oder schlechter Organisation, greifen aber in deine Privatsphäre ein und lassen die Wohnung weniger wie dein Zuhause wirken. Langfristig helfen klare Absprachen zu Kontaktweg und Terminen, schriftliche Bestätigungen und bei Druck Unterstützung beim Mieterverein.',
+    ratgeberAnswer: 'Unangekündigte Besuche von Vermieter:innen entstehen oft aus Gewohnheit oder schlechter Organisation, greifen aber in deine Privatsphäre ein und lassen die Wohnung weniger wie dein Zuhause wirken. Langfristig helfen klare Absprachen zu Kontaktweg und Terminen, schriftliche Bestätigungen und bei Druck Unterstützung beim Mieterverein.',
     ratgeberTitle: 'Warum Vermieter einfach vorbeikommen',
   },
   'mieterhoehung-gespraech': {
@@ -26,7 +26,7 @@ export default {
   },
   'kaution-zurueck': {
     toolAnswer: 'Frag freundlich und schriftlich nach dem Stand, verweise auf das Übergabeprotokoll und bitte bei Abzügen um eine nachvollziehbare Aufstellung. Zum Beispiel: „Ich wollte nach meiner Kaution fragen. Könnten Sie mir mitteilen, wie der Stand ist, und mögliche Abzüge mit Belegen erläutern?“',
-    ratgeberAnswer: 'Nach dem Auszug ist der Kontakt oft lose, Abrechnungen bleiben liegen und Abzüge werden knapp oder ohne Erklärung mitgeteilt, was schnell Misstrauen weckt. Wichtig sind ein sorgfältiges Übergabeprotokoll mit Fotos, schriftliche und belegte Nachfragen und bei Uneinigkeit eine Beratung durch einen Mieterverein.',
+    ratgeberAnswer: 'Die Kaution dauert oft lange, weil nach dem Auszug der Kontakt lose ist und Abrechnungen liegen bleiben. Abzüge ohne Erklärung wecken dann schnell Misstrauen. Wichtig sind ein sorgfältiges Übergabeprotokoll mit Fotos, schriftliche und belegte Nachfragen und bei Uneinigkeit eine Beratung durch einen Mieterverein.',
     ratgeberTitle: 'Warum die Kaution oft so lange dauert',
   },
 };

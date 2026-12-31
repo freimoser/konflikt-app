@@ -20,7 +20,7 @@ const ALLOWED_NUMBERS = ['110', '112', '0800 1110111', '0800 1110222', '116 123'
 // PRODUCT.md: keine Rechtsauskünfte. Aussagen darüber, was rechtlich gilt, sind tabu;
 // Verweise auf Beratung („rechtliche Beratung“, „Mieterverein“) bleiben erlaubt.
 // Fragen (Wert endet auf „?“) dürfen die Wörter enthalten, die Antwort nicht.
-const LEGAL_CLAIM = /\b(unwirksam\w*|strafbar\w*|Straftatbestand\w*|rechtswidrig\w*|arbeitsrechtlich (?:sehr )?angreifbar|juristisch (?:kein\w*|gesehen)|gesetzlich verboten\w*|Mietminderung\w*|fristlos\w*|Arbeitszeitgesetz\w*|Entgelttransparenzgesetz|Gleichbehandlungsgesetz|AGG|Persönlichkeitsrecht\w*)\b|§/;
+const LEGAL_CLAIM = /\b(unwirksam\w*|strafbar\w*|Straftatbestand\w*|rechtswidrig\w*|arbeitsrechtlich (?:sehr )?angreifbar|juristisch (?:kein\w*|gesehen)|gesetzlich verboten\w*|Mietminderung\w*|fristlos\w*|Arbeitszeitgesetz\w*|Entgelttransparenzgesetz|Gleichbehandlungsgesetz|AGG|Persönlichkeitsrecht\w*|steuerlich\w*|Arbeitslosengeld\w*|Sperrzeit\w*|Recht, [^.]{0,40}Gericht)\b|§/;
 function checkLegal(where, text) {
   for (const m of text.matchAll(/"((?:[^"\\]|\\.)*)"/g)) {
     const value = m[1];

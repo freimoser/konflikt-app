@@ -1,5 +1,6 @@
 export default {
   published: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'schlagfertig-reagieren',
   title: 'Schlagfertig reagieren',
   seoTitle: 'Schlagfertigkeit: Antworten ohne Eskalation', // <title> (≤ 44 Zeichen), Suchbegriff vorn

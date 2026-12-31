@@ -1,5 +1,6 @@
 export default {
   published: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'drama-dreieck',
   title: 'Drama-Dreieck',
   seoTitle: 'Drama-Dreieck nach Karpman: Rollen, Ausweg', // <title> (≤ 44 Zeichen), Suchbegriff vorn

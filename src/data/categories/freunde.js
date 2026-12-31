@@ -665,6 +665,7 @@ export const freundeCategory = {
     },
     {
       slug: 'grenzen-nicht-respektiert',
+      helpline: 'opfer',
       title: 'Grenzen werden nicht respektiert',
       icon: '🛑',
       summary: 'Du sagst Nein, bittest um Abstand oder setzt eine persönliche Grenze, doch dein:e Freund:in übergeht, belächelt oder testet sie immer wieder.',

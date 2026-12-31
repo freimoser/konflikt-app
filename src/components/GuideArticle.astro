@@ -71,6 +71,7 @@ const schemas: object[] = [
     dateModified: updated,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${Astro.site!.origin}${pageUrl}` },
     isPartOf: websiteRef,
+    ...(!aboutTerm && section === 'methoden' ? { about: { '@type': 'Thing', name: method.title } } : {}),
     ...(aboutTerm ? { about: { '@type': 'Thing', name: aboutTerm.term, sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(aboutTerm.wikipedia.replace(/ /g, '_'))}`, ...(aboutTerm.wikidata ? [`https://www.wikidata.org/wiki/${aboutTerm.wikidata}`] : [])] } } : {}),
     ...(glossaryTerms.length ? { mentions: glossaryTerms.map((g: any) => ({ '@type': 'DefinedTerm', '@id': `${Astro.site!.origin}/glossar/#${g.slug}`, name: g.term, url: `${Astro.site!.origin}/glossar/#${g.slug}`, inDefinedTermSet: { '@id': GLOSSARY_ID } })) } : {}),
     author: AUTHOR_SCHEMA,
@@ -189,6 +190,7 @@ if (method.faqs?.length) {
       <section id="beispiel">
         <h2>Beispiel: vorher und nachher</h2>
         <p>{method.example.situation}</p>
+        <p class="example-note">Das Beispiel ist ausgedacht. Es zeigt, wie die Methode klingen kann.</p>
         <div class="compare">
           <div class="compare-before">
             <p class="compare-label">Vorher</p>
@@ -325,10 +327,11 @@ if (method.faqs?.length) {
   .toc { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin: 1.5rem 0; }
   .toc-title { font-weight: 700; margin-bottom: 0.5rem; }
   .toc ol { margin: 0; gap: 0; }
-  .toc a { display: inline-block; padding: 0.25rem 0; text-decoration: underline; text-decoration-color: var(--border); }
+  .toc a { display: inline-block; padding: 0.6rem 0; text-decoration: underline; text-decoration-color: var(--border); }
   .check-cta { display: block; background: #FFF3E0; border: 1px solid #FFE0B2; border-radius: var(--radius-sm); padding: 1rem 1.1rem; color: var(--text); margin: 1.5rem 0; }
   .check-cta:hover { border-color: var(--accent); color: var(--text); }
   .answer { background: #F0F7F4; border-left: 4px solid var(--primary); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin: 1rem 0 1.25rem; }
+  .example-note { font-size: 0.9rem; color: var(--text-light); margin: 0 0 0.75rem; }
   .sources { margin-top: 2rem; font-size: 0.9rem; }
   .sources ul { padding-left: 1.2rem; }
   .sources a { text-decoration: underline; }
@@ -354,7 +357,7 @@ if (method.faqs?.length) {
   .link-list a:hover { border-color: var(--primary-light); }
   .muted { color: var(--text-light); font-size: 0.85rem; }
   .faq { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin-bottom: 0.5rem; }
-  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq summary { cursor: pointer; font-weight: 600; padding: 0.6rem 0; }
   .diagram { margin: 1rem 0 1.5rem; }
   .diagram img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-white); }
   .diagram figcaption { font-size: 0.85rem; color: var(--text-light); margin-top: 0.4rem; }

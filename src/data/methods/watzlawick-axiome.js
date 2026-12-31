@@ -1,6 +1,6 @@
 export default {
   published: '2026-10-26',
-  updated: '2026-11-29',
+  updated: '2026-12-31',
   slug: 'watzlawick-axiome',
   title: 'Die 5 Axiome nach Watzlawick',
   seoTitle: '5 Axiome nach Watzlawick mit Beispielen', // <title> (≤ 44 Zeichen), Suchbegriff vorn

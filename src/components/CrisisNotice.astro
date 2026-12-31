@@ -4,9 +4,11 @@ export interface Props {
   context?: string;
   /** Kategorie-ID: blendet passende Hilfetelefone ein (nur Nummern aus der geprüften Liste, ohne Zeitangaben). */
   category?: string;
+  /** Überschreibt die Kategorie: Schlüssel aus HELPLINES (z. B. 'seelsorge', 'opfer'). */
+  helpline?: string;
 }
 
-const { context, category } = Astro.props;
+const { context, category, helpline: helplineKey } = Astro.props;
 const HELPLINES: Record<string, { lead: string; lines: { label: string; number: string }[] }> = {
   partner: {
     lead: 'Bei Gewalt, Drohungen oder Kontrolle in der Beziehung:',
@@ -24,7 +26,15 @@ const HELPLINES: Record<string, { lead: string; lines: { label: string; number: 
   },
 };
 HELPLINES['ex-partner'] = HELPLINES.partner;
-const helpline = category ? HELPLINES[category] : undefined;
+HELPLINES.seelsorge = {
+  lead: 'Wenn dich die Situation seelisch stark belastet, kostenlos und anonym:',
+  lines: [{ label: 'TelefonSeelsorge', number: '0800 1110111' }, { label: 'oder', number: '116 123' }],
+};
+HELPLINES.opfer = {
+  lead: 'Bei Drohungen, Nachstellung oder Übergriffen:',
+  lines: [{ label: 'WEISSER RING Opfer-Telefon', number: '116 006' }],
+};
+const helpline = (helplineKey && HELPLINES[helplineKey]) || (category ? HELPLINES[category] : undefined);
 const baseUrl = import.meta.env.BASE_URL;
 const hilfeUrl = `${baseUrl}/hilfe-in-krisen/`.replace(/\/\/+/g, '/');
 ---

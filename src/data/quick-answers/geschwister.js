@@ -11,7 +11,7 @@ export default {
     toolAnswer:
       'Benenne das ständige Vergleichen ruhig als Muster und sag klar, dass du beim Wettbewerb nicht mehr mitmachst. Zum Beispiel: „Lass uns mal über etwas anderes reden als Gehalt und Wohnung, ich will mich mit dir nicht mehr messen.“',
     ratgeberAnswer:
-      'Oft wurzelt die Konkurrenz in der Kindheit, als Geschwister um Lob und Aufmerksamkeit der Eltern rangen, und feste Familienrollen halten das Vergleichen bis heute am Laufen. Auf Dauer hilft, die eigenen Maßstäbe vom Geschwister zu lösen und gemeinsame Themen jenseits von Erfolg zu finden.',
+      'Die Konkurrenz unter Geschwistern wurzelt oft in der Kindheit, als sie um Lob und Aufmerksamkeit der Eltern rangen. Feste Familienrollen halten das Vergleichen bis heute am Laufen. Auf Dauer hilft, die eigenen Maßstäbe vom Geschwister zu lösen und gemeinsame Themen jenseits von Erfolg zu finden.',
     ratgeberTitle: 'Warum Geschwister sich ständig vergleichen',
   },
   'streit-bei-familienfesten': {
@@ -32,7 +32,7 @@ export default {
     toolAnswer:
       'Sag freundlich, aber eindeutig, dass du kein weiteres Geld leihst, und biete wenn möglich eine andere Form der Unterstützung an. Zum Beispiel: „Diesmal gebe ich dir kein Geld, aber ich setze mich gern mit dir hin und schaue, wie du das anders lösen kannst.“',
     ratgeberAnswer:
-      'Häufig stecken festgefahrene Familienrollen dahinter: Ein Geschwister gilt als das verlässliche Kind, das andere als Sorgenkind, und so wiederholt sich das Einspringen immer wieder. Dauerhaft helfen klare, früh ausgesprochene Grenzen und die Erlaubnis, Hilfe auch ohne Geld zu zeigen.',
+      'Wenn sich ein Geschwister immer wieder Geld leiht, stecken häufig festgefahrene Familienrollen dahinter: Eines gilt als das verlässliche Kind, das andere als Sorgenkind, und so wiederholt sich das Einspringen. Dauerhaft helfen klare, früh ausgesprochene Grenzen und die Erlaubnis, Hilfe auch ohne Geld zu zeigen.',
     ratgeberTitle: 'Warum Geschwister sich ständig Geld leihen',
   },
   'streit-ums-erbe': {

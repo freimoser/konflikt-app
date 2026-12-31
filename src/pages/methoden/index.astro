@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { methods } from '../../data/methods/index.js';
+import { AUTHOR_SCHEMA, OPERATOR } from '../../config/site';
+import { publisher, websiteRef } from '../../data/structured-data.js';
 
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 const breadcrumbs = [{ label: 'Start', url: '/' }, { label: 'Methoden' }];
@@ -32,9 +34,14 @@ const faqs = [
   { q: 'Was mache ich, wenn die andere Person nicht mitmacht?', a: 'Du kannst nur deinen eigenen Teil des Gesprächs gestalten. Bleibt jedes Angebot ohne Antwort, hilft eine klare Grenze oder eine neutrale dritte Person, zum Beispiel in einer Mediation. Bei Gewalt, Drohungen oder Angst geht es um Schutz, dann sind Beratungsstellen und der Notruf zuständig.' },
 ];
 
-const jsonLd = JSON.stringify({
+const PUBLISHED = '2026-09-30';
+const UPDATED = '2026-12-31'; // Vergleichstabelle und Kurzantwort neu
+const updatedLabel = new Date(UPDATED).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+const pageUrl = `${Astro.site!.origin}${baseUrl}/methoden/`;
+const listSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
+  '@id': `${pageUrl}#liste`,
   name: 'Methoden der Konfliktlösung',
   numberOfItems: methods.length,
   itemListElement: methods.map((m, i) => ({
@@ -43,7 +50,25 @@ const jsonLd = JSON.stringify({
     url: `${Astro.site!.origin}${baseUrl}/methoden/${m.slug}/`,
     name: m.title,
   })),
-});
+};
+const jsonLd = JSON.stringify([
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${pageUrl}#artikel`,
+    headline: `Methoden der Konfliktlösung: ${count} Ansätze im Vergleich`,
+    description: `${count} Methoden der Konfliktlösung im Vergleich: Herkunft, Kernidee und Einsatz.`,
+    inLanguage: 'de-DE',
+    datePublished: PUBLISHED,
+    dateModified: UPDATED,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+    isPartOf: websiteRef,
+    author: AUTHOR_SCHEMA,
+    publisher,
+    mainEntity: { '@id': `${pageUrl}#liste` },
+  },
+  listSchema,
+]);
 ---
 <BaseLayout
   title="Methoden der Konfliktlösung"
@@ -54,6 +79,7 @@ const jsonLd = JSON.stringify({
   <Breadcrumbs crumbs={breadcrumbs} />
 
   <h1>Methoden der Konfliktlösung: {count} Ansätze im Vergleich</h1>
+  <p class="byline">KI-gestützt erstellt, verantwortet von <a href={`${baseUrl}/ueber-uns/`} rel="author">{OPERATOR.name}</a> · Aktualisiert am <time datetime={UPDATED}>{updatedLabel}</time></p>
   <p class="answer">
     <strong>Kurz gesagt:</strong> Methoden der Konfliktlösung sind erprobte Vorgehensweisen für schwierige Gespräche.
     Für die meisten Alltagskonflikte reichen drei: Ich-Botschaften, um etwas anzusprechen, aktives Zuhören, um das
@@ -149,8 +175,10 @@ const jsonLd = JSON.stringify({
   .intro { color: var(--text-light); font-size: 1.05rem; }
   .answer { background: #F0F7F4; border-left: 4px solid var(--primary); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin: 1rem 0 1.25rem; }
   .note { font-size: 0.9rem; color: var(--text-light); }
+  .byline { font-size: 0.85rem; color: var(--text-light); margin: 0 0 0.5rem; }
+  .byline a { text-decoration: underline; }
   .faq { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin-bottom: 0.5rem; }
-  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq summary { cursor: pointer; font-weight: 600; padding: 0.6rem 0; }
   .faq p { margin: 0.75rem 0 0; color: var(--text-light); }
   .table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; }
   .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--bg-white); }

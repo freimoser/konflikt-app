@@ -15,6 +15,8 @@ export const escalation = {
       'Bei akuter, erheblicher Ruhestörung – etwa mitten in der Nacht – kannst du das Ordnungsamt oder die Polizei verständigen.',
       'Zu deinen Rechten beraten dich Mietervereine (für Mitglieder) oder eine Fachanwältin bzw. ein Fachanwalt für Miet- und Wohnungseigentumsrecht.',
     ],
+    // Externe Quelle, geprüft 2026-12-31 (Seite erreichbar, Thema Nachbarschaftslärm)
+    links: [{ text: 'Umweltbundesamt: Nachbarschaftslärm', url: 'https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/nachbarschaftslaerm' }],
   },
   vermieter: {
     intro: 'Wenn Nachfragen und ein freundliches Gespräch nicht reichen:',

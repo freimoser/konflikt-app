@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'feedback-geben',
   title: 'Feedback geben',
   seoTitle: 'Feedback geben ohne Kränkung: Beispiele', // <title> (≤ 44 Zeichen), Suchbegriff vorn

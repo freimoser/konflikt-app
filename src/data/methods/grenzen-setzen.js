@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'grenzen-setzen',
   title: 'Grenzen setzen',
   seoTitle: 'Grenzen setzen lernen: Sätze und Beispiele', // <title> (≤ 44 Zeichen), Suchbegriff vorn

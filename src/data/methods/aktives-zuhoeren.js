@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'aktives-zuhoeren',
   title: 'Aktives Zuhören',
   seoTitle: 'Aktives Zuhören: Techniken und Beispiele', // <title> (≤ 44 Zeichen), Suchbegriff vorn

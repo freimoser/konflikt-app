@@ -56,7 +56,7 @@ export default {
         'Schlichtung: Auch hier hilft eine dritte Person. Sie macht aber meist einen eigenen Lösungsvorschlag, den die Parteien annehmen oder ablehnen können. In der Mediation dagegen entwickelt ihr die Lösung selbst.',
         'Beratung: Eine Beratung, etwa bei einer Familienberatungsstelle oder bei einer Anwältin, unterstützt meist eine Person oder ein Paar mit Informationen und Empfehlungen. Eine Anwältin vertritt zudem klar deine Interessen. Die Mediatorin ist dagegen für alle Seiten da und gibt keine Rechtsberatung.',
         'Therapie: Paar- oder Familientherapie beschäftigt sich mit Beziehungsmustern, Gefühlen und oft mit der Vergangenheit. Mediation ist kein Ersatz dafür. Sie ist auf konkrete, lösbare Streitfragen und auf die Zukunft ausgerichtet, auch wenn Gefühle darin selbstverständlich Platz haben.',
-        'Gericht: Vor Gericht entscheidet eine Richterin oder ein Richter nach rechtlichen Maßstäben. Das schafft Klarheit, aber meist gibt es eine Seite, die sich als Verlierer:in fühlt, und die Beziehung leidet oft zusätzlich. Mediation kann einen Gerichtsweg manchmal ersetzen, manchmal ergänzen. Sie nimmt dir aber nicht das Recht, später doch noch vor Gericht zu gehen.',
+        'Gericht: Vor Gericht entscheidet eine Richterin oder ein Richter nach rechtlichen Maßstäben. Das schafft Klarheit, aber meist gibt es eine Seite, die sich als Verlierer:in fühlt, und die Beziehung leidet oft zusätzlich. Mediation kann einen Gerichtsweg manchmal ersetzen, manchmal ergänzen. Ob und wann ein Gerichtsweg für dich infrage kommt, klärt eine anwaltliche Beratung.',
       ],
     },
     {

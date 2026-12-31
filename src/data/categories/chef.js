@@ -127,6 +127,7 @@ export const chefCategory = {
     },
     {
       slug: 'zu-viel-druck',
+      helpline: 'seelsorge',
       updated: '2026-12-31',
       title: 'Zu viel Druck und Überstunden',
       icon: '😰',
@@ -448,7 +449,7 @@ export const chefCategory = {
     article: {
       title: 'Hilfe, mein Chef ist ein Mikromanager! So entkommst du der Kontrolle',
       meta: 'Leidest du unter Mikromanagement? Erfahre, warum dein Chef alles kontrollieren will und wie du dir Eigenverantwortung und Freiraum zurückholst.',
-      intro: 'Ein roter Faden der Frustration zieht sich durch deinen Arbeitstag: Du musst bei jeder E-Mail deinen Vorgesetzten ins CC setzen, harmlose Entscheidungen bedürfen dreier Freigaben und dein Chef steht gefühlt permanent hinter deinem Schreibtischstuhl. Mikromanagement ist ein echtes Produktivitäts- und Motivationskiller. Das ständige Einmischen in Details und die engmaschige Kontrolle signalisieren dir subtil: „Ich vertraue dir nicht, dass du deinen Job gut machst.“ Das Resultat sind demotivierte Mitarbeiter, die das Mitdenken einstellen, und überlastete Chefs, die im operativen Klein-Klein ertrinken. In diesem Ratgeber erfährst du, was hinter dem Kontrollzwang von Vorgesetzten steckt und wie du dir Schritt für Schritt deinen Freiraum und deine Eigenverantwortung zurückeroberst, ohne die Beziehung zu gefährden.',
+      intro: 'Ein roter Faden der Frustration zieht sich durch deinen Arbeitstag: Du musst bei jeder E-Mail deinen Vorgesetzten ins CC setzen, harmlose Entscheidungen bedürfen dreier Freigaben und dein Chef steht gefühlt permanent hinter deinem Schreibtischstuhl. Mikromanagement ist ein echter Produktivitäts- und Motivationskiller. Das ständige Einmischen in Details und die engmaschige Kontrolle signalisieren dir subtil: „Ich vertraue dir nicht, dass du deinen Job gut machst.“ Das Resultat sind demotivierte Mitarbeiter, die das Mitdenken einstellen, und überlastete Chefs, die im operativen Klein-Klein ertrinken. In diesem Ratgeber erfährst du, was hinter dem Kontrollzwang von Vorgesetzten steckt und wie du dir Schritt für Schritt deinen Freiraum und deine Eigenverantwortung zurückeroberst, ohne die Beziehung zu gefährden.',
       situation: 'Typische Anzeichen für Mikromanagement sind unzählige Status-Meetings, eine Flut an Rückfragen zu Nichtigkeiten und das ständige Überarbeiten deiner bereits guten Ergebnisse. Oft fordert der Chef, in alle Kommunikationsabläufe eingebunden zu sein. Wenn du einen Fehler machst, wird das als Bestätigung gesehen, dass man dich noch engmaschiger kontrollieren muss. Du hast das Gefühl, nicht nach Ergebnissen, sondern nach der exakten Befolgung eines vorgeschriebenen Weges bewertet zu werden. Deine Eigeninitiative stirbt ab, denn „am Ende ändert er es ja doch wieder so, wie er es haben will“. Das führt zu Frust, Dienst nach Vorschrift und oft zu dem Wunsch, das Team zu verlassen.',
       causes: [
         'Unsicherheit der Führungskraft: Insbesondere neu beförderte Vorgesetzte flüchten sich oft in die operative Detailkontrolle, weil ihnen das Führen auf strategischer Ebene (noch) schwerfällt.',
@@ -469,7 +470,7 @@ export const chefCategory = {
       faqs: [
         {
           question: 'Meint mein Chef das persönlich?',
-          answer: 'Selten. Mikromanagement ist fast immer ein Symptom der Unsicherheit oder Überlastung des Chefs selbst, nicht ein Zeichen persönlicher Abneigung.'
+          answer: 'Nicht unbedingt. Mikromanagement kann ein Zeichen von Unsicherheit oder Überlastung der Führungskraft sein und muss nichts mit dir persönlich zu tun haben.'
         },
         {
           question: 'Kann man einen echten Kontrollfreak überhaupt ändern?',
@@ -818,14 +819,14 @@ export const chefCategory = {
       causes: [
         'Echte Budgetrestriktionen: Das Unternehmen steckt in einer Krise und die liquiden Mittel für Gehaltsanpassungen fehlen tatsächlich.',
         'Fehlende Sichtbarkeit: Du leistest zwar gute Arbeit, aber hast es versäumt, deinen Return on Investment (ROI) – also wie du der Firma Geld sparst oder bringst – dem Chef klar aufzuzeigen.',
-        'Verhandlungstaktik: Viele Chefs sind angewiesen, erste Forderungen grundsätzlich abzublocken. Wer nicht nachfasst, spart der Firma Geld.'
+        'Verhandlungstaktik: Manche Führungskräfte lehnen eine erste Forderung zunächst ab und warten, ob du nachfasst.'
       ],
       mistakes: [
         'Emotionale Erpressung: „Wenn ich nicht mehr bekomme, bin ich morgen weg.“ (Nur tun, wenn du wirklich den unterschriftsreifen Vertrag der Konkurrenz auf dem Tisch hast).',
         'Mitleidstour: Argumentieren mit privaten Kosten wie Hausbau, Kindern oder Inflation. Ein Unternehmen bezahlt Leistung, keine privaten Lebensentscheidungen.',
         'Ein unverbindliches „Schauen wir mal“ akzeptieren, ohne einen festen Termin für das nächste Gespräch zu vereinbaren.'
       ],
-      strategy: 'Wandle das „Nein“ in ein „Wie“ oder ein „Wann“ um. Wenn der Chef das Gehalt ablehnt, musst du den genauen Grund isolieren. Frage sachlich: „Liegt es an meiner Leistung oder am Budget?“ Wenn er „Leistung“ sagt, frage nach exakten, messbaren Zielen. Vereinbare schriftlich: „Wenn ich Ziel X bis Datum Y erreiche, steigt mein Gehalt um Z Prozent.“ Wenn er „Budget“ sagt, ist das Geld vielleicht im Gehaltstopf gesperrt, aber im Weiterbildungs- oder Sachmittel-Budget frei. Verhandle über Alternativen: Mehr Urlaubstage, einen Firmenwagen, ein Jobticket, Zuschüsse zur Kinderbetreuung oder die Kostenübernahme für einen teuren Zertifikatskurs. Diese Corporate Benefits sind für Arbeitgeber oft steuerlich attraktiver als eine Bruttolohnerhöhung. Wichtig: Verlasse den Raum niemals ohne einen neuen, konkreten Termin im Kalender.',
+      strategy: 'Wandle das „Nein“ in ein „Wie“ oder ein „Wann“ um. Wenn der Chef das Gehalt ablehnt, musst du den genauen Grund isolieren. Frage sachlich: „Liegt es an meiner Leistung oder am Budget?“ Wenn er „Leistung“ sagt, frage nach exakten, messbaren Zielen. Vereinbare schriftlich: „Wenn ich Ziel X bis Datum Y erreiche, steigt mein Gehalt um Z Prozent.“ Wenn er „Budget“ sagt, ist das Geld vielleicht im Gehaltstopf gesperrt, aber im Weiterbildungs- oder Sachmittel-Budget frei. Verhandle über Alternativen: Mehr Urlaubstage, einen Firmenwagen, ein Jobticket, Zuschüsse zur Kinderbetreuung oder die Kostenübernahme für einen teuren Zertifikatskurs. Wichtig: Verlasse den Raum niemals ohne einen neuen, konkreten Termin im Kalender.',
       examples: [
         'Beispiel 1: Der Chef sagt, es ist kein Geld da. Du antwortest: „Ich verstehe die Budgetlage. Um meine gewachsene Verantwortung dennoch wertzuschätzen: Können wir uns auf drei zusätzliche Urlaubstage und zwei feste Homeoffice-Tage pro Woche einigen?“',
         'Beispiel 2: Der Chef vertröstet auf nächstes Jahr. Deine Antwort: „Ich arbeite gern auf Ziele hin. Lass uns jetzt die Kriterien schriftlich festhalten, die ich erfüllen muss, damit die Gehaltserhöhung am 1. Januar automatisch in Kraft tritt.“'
@@ -838,7 +839,7 @@ export const chefCategory = {
         },
         {
           question: 'Wie hoch sollte meine Forderung sein?',
-          answer: 'Gehe mit einem Verhandlungspuffer ins Gespräch. Wenn du 5% mehr willst, fordere 8-10%, um Raum für Kompromisse zu haben.'
+          answer: 'Geh mit einem Verhandlungspuffer ins Gespräch: Nenne etwas mehr, als du am Ende erreichen willst, damit Raum für einen Kompromiss bleibt.'
         },
         {
           question: 'Soll ich ein Gegenangebot von einer anderen Firma erwähnen?',

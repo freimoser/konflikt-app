@@ -4,7 +4,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { categories, getAllConflicts } from '../data/categories/index.js';
 import { scenarios } from '../data/trainer.js';
 import { methods } from '../data/methods/index.js';
-import { getSeasonalTopics } from '../data/topics/index.js';
+import { getSeasonalTopics, isInSeason } from '../data/topics/index.js';
+import { displayTitle } from '../data/display-title.js';
 const seasonTopic = getSeasonalTopics()[0];
 
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -21,7 +22,8 @@ const featuredKeys = [
   'kollegen/klaut-ideen',
   'partner/keine-zeit',
   'kinder/handyzeit',
-  'schwiegereltern/feiertage-aufteilen',
+  // Weihnachtsthema nur in der Saison, sonst ein ganzjähriges Thema
+  isInSeason('weihnachten') ? 'schwiegereltern/feiertage-aufteilen' : 'kollegen/redet-schlecht',
 ];
 const featured = featuredKeys
   .map(key => allConflicts.find(c => `${c.category}/${c.slug}` === key))
@@ -53,6 +55,7 @@ const jsonLd = JSON.stringify([
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
     name: 'Konfliktlotse',
+    alternateName: 'konfliktlotse.app',
     publisher: { '@id': ORGANIZATION_ID },
     url: `${Astro.site.origin}/`,
     inLanguage: 'de-DE',
@@ -124,7 +127,7 @@ const jsonLd = JSON.stringify([
           <a href={`${baseUrl}/konflikt/${c.category}/${c.slug}/`} class="featured-link">
             <span class="featured-icon">{c.icon}</span>
             <span class="featured-text">
-              <span class="featured-title">{c.title}</span>
+              <span class="featured-title">{displayTitle(c.category, c)}</span>
               <span class="featured-cat">{c.categoryName}</span>
             </span>
           </a>
@@ -276,8 +279,12 @@ const jsonLd = JSON.stringify([
   }
   .category-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
+  }
+  @media (max-width: 359px) {
+    .category-card { padding: 1rem 0.4rem; }
+    .cat-name { font-size: 0.9rem; overflow-wrap: anywhere; }
   }
   @media (min-width: 640px) {
     .category-grid {
@@ -406,6 +413,6 @@ const jsonLd = JSON.stringify([
     padding: 0.9rem 1.1rem;
     margin-bottom: 0.5rem;
   }
-  .faq-item summary { cursor: pointer; font-weight: 600; }
+  .faq-item summary { cursor: pointer; font-weight: 600; padding: 0.6rem 0; }
   .faq-item p { margin: 0.75rem 0 0; color: var(--text-light); }
 </style>

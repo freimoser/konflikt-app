@@ -125,7 +125,7 @@ const jsonLd = JSON.stringify([
       <p class="answer"><strong>Kurz gesagt:</strong> {quick.toolAnswer}</p>
     )}
 
-    {conflict.safety && <CrisisNotice context={conflict.safety} category={category.id} />}
+    {conflict.safety && <CrisisNotice context={conflict.safety} category={category.id} helpline={conflict.helpline} />}
     {!conflict.safety && <CrisisNotice />}
 
     <section id="gespraechsplan" class="plan" aria-labelledby="plan-heading">
@@ -211,6 +211,7 @@ const jsonLd = JSON.stringify([
         <h2 id="escalation-heading">Wenn das Gespräch nicht reicht: weitere Schritte und Anlaufstellen</h2>
         <p>{escalationInfo.intro}</p>
         <ul>{escalationInfo.items.map((item: string) => <li>{item}</li>)}</ul>
+        {escalationInfo.links && <p>Weiterlesen: {escalationInfo.links.map((l: any, i: number) => <>{i > 0 && ', '}<a href={l.url} rel="noopener noreferrer">{l.text}</a></>)}</p>}
         {mentionsMediation && <p>Wie eine Vermittlung durch Dritte abläuft, steht in <a href={`${baseUrl}/themen/mediation-einfach-erklaert/`}>Mediation einfach erklärt</a>.</p>}
         <p class="escalation-note">Keine Rechtsberatung: Diese Hinweise zeigen dir, wo du dich verlässlich informieren kannst.</p>
       </section>

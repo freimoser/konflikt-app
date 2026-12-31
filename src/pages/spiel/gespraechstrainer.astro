@@ -220,17 +220,21 @@ const jsonLd = JSON.stringify(webApplication('Gesprächs-Trainer: Was antwortest
             const next = el.querySelector<HTMLElement>('[data-next]');
             if (next) { next.hidden = false; next.focus({ preventScroll: true }); }
             // Rückmeldung zur gewählten Antwort sichtbar machen (liegt mobil sonst unter dem Bildschirmrand).
-            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            opt.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+            opt.scrollIntoView({ block: 'nearest' });
           });
         });
         el.querySelector('[data-next]')?.addEventListener('click', () => {
           index++;
           show(index);
-          window.scrollTo({ top: 0 });
-          // Fokus auf die neue Situation, damit Tastatur und Screenreader dort weitermachen.
+          // Neue Situation ins Bild holen und fokussieren, damit Tastatur und Screenreader dort weitermachen.
           const target = index < deck.length ? deck[index] : result;
-          if (target) { target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true }); }
+          if (target) {
+            target.setAttribute('tabindex', '-1');
+            target.scrollIntoView({ block: 'start' });
+            target.focus({ preventScroll: true });
+          } else {
+            window.scrollTo({ top: 0 });
+          }
         });
       });
 
@@ -269,7 +273,7 @@ const jsonLd = JSON.stringify(webApplication('Gesprächs-Trainer: Was antwortest
   .lead { color: var(--text-light); font-size: 1.05rem; }
   .trainer-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; margin: 1rem 0 1.25rem; }
   .trainer-controls label { font-weight: 600; font-size: 0.9rem; }
-  .trainer-controls select { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-white); min-height: 44px; }
+  .trainer-controls select { max-width: 100%; min-width: 0; font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-white); min-height: 44px; }
   .trainer-progress { margin: 0; font-size: 0.85rem; color: var(--text-light); flex-basis: 100%; }
   .scenarios { display: flex; flex-direction: column; gap: 1.5rem; }
   /* Bis das Skript läuft: Steuerung zeigen und nur die erste Situation – gleiche Höhe wie danach, kein Layout-Sprung. */
@@ -287,6 +291,7 @@ const jsonLd = JSON.stringify(webApplication('Gesprächs-Trainer: Was antwortest
   .option summary::-webkit-details-marker { display: none; }
   .option summary:hover { background: #F0F7F4; }
   .option-text { font-style: italic; }
+  .scenario, .result { scroll-margin-top: 12px; }
   .scenario:focus, .result:focus { outline: none; } /* nur programmatischer Fokus beim Weiterblättern */
   .feedback { padding: 0 1rem 0.9rem; }
   .feedback p { margin: 0 0 0.25rem; font-size: 0.92rem; color: var(--text-light); }

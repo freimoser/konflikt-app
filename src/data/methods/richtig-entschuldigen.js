@@ -1,5 +1,6 @@
 export default {
   published: '2026-09-30',
+  updated: '2026-12-31',
   slug: 'richtig-entschuldigen',
   title: 'Richtig entschuldigen',
   seoTitle: 'Richtig entschuldigen: So wirkt es ehrlich', // <title> (≤ 44 Zeichen), Suchbegriff vorn

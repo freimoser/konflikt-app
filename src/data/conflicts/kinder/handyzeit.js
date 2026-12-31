@@ -1,6 +1,7 @@
 export default {
   published: '2026-09-30',
   slug: 'handyzeit',
+  updated: '2026-12-31',
   title: 'Streit ums Handy: Kind will ständig aufs Smartphone',
   icon: '📱',
   summary: 'Beim Essen, abends im Bett, nach der Schule sofort: Dein Kind hängt am Smartphone, und jede Erinnerung endet im Streit. Du willst Regeln, die halten, ohne jeden Abend Handy-Polizei zu spielen.',
@@ -10,7 +11,7 @@ export default {
     'Apps, Spiele und Feeds sind so gebaut, dass es schwerfällt aufzuhören. Das Kind hat nicht einfach zu wenig Willenskraft. Ohne klare Absprachen und äußere Hilfen wie feste Ablageorte ist Aufhören für viele Kinder schlicht sehr schwer.',
     'Regeln entstehen oft spontan im Ärger und ändern sich je nach Laune, Tag oder Elternteil. Wenn nicht klar ist, was gilt, wird jede Situation neu verhandelt. Hinzu kommt, dass auch Erwachsene oft selbst ständig aufs Handy schauen, was Regeln unglaubwürdig macht.'
   ],
-  safety: 'Streit um Bildschirmzeit ist ein häufiger Familienkonflikt. Anders ist es, wenn du merkst, dass dein Kind im Netz gemobbt, erpresst oder von Fremden bedrängt wird, wenn es sexuelle Nachrichten oder Bilder bekommt oder verschicken soll (Cybergrooming), wenn es von Selbstverletzung oder Suizidgedanken spricht oder Streit ums Handy in Gewalt umschlägt. Dann brauchst du kein Gesprächsskript über Regeln, sondern Schutz und Unterstützung. Bei akuter Gefahr wählst du 110 oder 112. Die TelefonSeelsorge erreichst du rund um die Uhr unter 0800 1110111, 0800 1110222 oder 116 123, auch wenn du als Elternteil selbst Rat brauchst. Wende dich außerdem an das Jugendamt oder eine Erziehungsberatungsstelle in deiner Nähe. Sichere Chatverläufe und Bilder als Beweis, ohne sie weiterzuleiten. Wenn dein Kind sich über Wochen völlig zurückzieht, kaum noch schläft, Schule und Freundschaften aufgibt, lass dich beraten, statt allein mit Verboten zu reagieren.',
+  safety: 'Streit um Bildschirmzeit ist ein häufiger Familienkonflikt. Anders ist es, wenn du merkst, dass dein Kind im Netz gemobbt, erpresst oder von Fremden bedrängt wird, wenn es sexuelle Nachrichten oder Bilder bekommt oder verschicken soll (Cybergrooming), wenn es von Selbstverletzung oder Suizidgedanken spricht oder Streit ums Handy in Gewalt umschlägt. Dann brauchst du kein Gesprächsskript über Regeln, sondern Schutz und Unterstützung. Bei akuter Gefahr wählst du 110 oder 112. Die TelefonSeelsorge erreichst du rund um die Uhr unter 0800 1110111, 0800 1110222 oder 116 123, auch wenn du als Elternteil selbst Rat brauchst. Wende dich außerdem an das Jugendamt oder eine Erziehungsberatungsstelle in deiner Nähe. Leite Nachrichten oder Bilder nicht weiter und lösche nichts. Die Polizei sagt dir, wie du mit dem Gerät und den Inhalten umgehen sollst. Wenn dein Kind sich über Wochen völlig zurückzieht, kaum noch schläft, Schule und Freundschaften aufgibt, lass dich beraten, statt allein mit Verboten zu reagieren.',
   one_party: {
     preparation: 'Beobachte ein paar Tage, ohne einzugreifen: Wann genau greift dein Kind zum Handy, wobei stört es dich am meisten, beim Essen, nachts, bei den Hausaufgaben oder beim Gaming? Entscheide dich für ein oder zwei Punkte, die dir wirklich wichtig sind, statt alles auf einmal zu regeln. Schau ehrlich auf dein eigenes Verhalten am Smartphone. Und überleg dir vorher, was du anbieten kannst, etwa feste Zeiten, in denen das Handy ausdrücklich erlaubt ist.',
     scripts: {
@@ -108,7 +109,7 @@ export default {
       'Ein Vater ärgert sich über die langen Gaming-Nachmittage seines vierzehnjährigen Sohnes. Er lässt sich das Spiel erklären und erfährt, dass Runden nicht einfach abgebrochen werden können, ohne dass das Team verliert. Sie vereinbaren feste Spielzeiten mit einem klaren Start, statt eines plötzlichen Endes. Der Sohn hört seitdem deutlich zuverlässiger auf.',
       'Eine Familie mit zwei Kindern führt handyfreie Mahlzeiten ein. Anfangs beschwert sich der Älteste, dass seine Eltern selbst ständig auf ihre Diensthandys schauen. Die Eltern nehmen den Hinweis an und legen ihre Geräte ebenfalls weg. Das Abendessen wird wieder zu einem Ort, an dem alle erzählen.'
     ],
-    help: 'Wenn du den Eindruck hast, dass dein Kind im Netz gemobbt, erpresst oder von Fremden bedrängt wird, oder wenn es sexuelle Nachrichten oder Bilder erhält, ist das kein Thema mehr für Bildschirmzeit-Regeln. Sichere Beweise, ohne sie weiterzuleiten, und hol dir Unterstützung. Bei akuter Gefahr wählst du 110 oder 112. Wenn dein Kind von Selbstverletzung oder Suizidgedanken spricht, nimm das immer ernst und such sofort Hilfe. Die TelefonSeelsorge ist rund um die Uhr unter 0800 1110111, 0800 1110222 oder 116 123 erreichbar, auch für dich als Elternteil. Das Jugendamt und Erziehungsberatungsstellen beraten Familien kostenlos und vertraulich, auch bei anhaltendem Streit ums Handy oder wenn du dir Sorgen machst, weil sich dein Kind stark zurückzieht, kaum schläft oder sich für nichts anderes mehr interessiert. Dieser Ratgeber ersetzt keine fachliche Beratung oder Diagnose.',
+    help: 'Wenn du den Eindruck hast, dass dein Kind im Netz gemobbt, erpresst oder von Fremden bedrängt wird, oder wenn es sexuelle Nachrichten oder Bilder erhält, ist das kein Thema mehr für Bildschirmzeit-Regeln. Leite nichts weiter, lösche nichts und hol dir Unterstützung. Die Polizei sagt dir, wie du mit dem Gerät und den Inhalten umgehen sollst. Bei akuter Gefahr wählst du 110 oder 112. Wenn dein Kind von Selbstverletzung oder Suizidgedanken spricht, nimm das immer ernst und such sofort Hilfe. Die TelefonSeelsorge ist rund um die Uhr unter 0800 1110111, 0800 1110222 oder 116 123 erreichbar, auch für dich als Elternteil. Das Jugendamt und Erziehungsberatungsstellen beraten Familien kostenlos und vertraulich, auch bei anhaltendem Streit ums Handy oder wenn du dir Sorgen machst, weil sich dein Kind stark zurückzieht, kaum schläft oder sich für nichts anderes mehr interessiert. Dieser Ratgeber ersetzt keine fachliche Beratung oder Diagnose.',
     faqs: [
       {
         question: 'Wie viel Handyzeit ist für mein Kind angemessen?',
@@ -116,7 +117,7 @@ export default {
       },
       {
         question: 'Sollte das Handy nachts aus dem Kinderzimmer?',
-        answer: 'Viele Familien machen gute Erfahrungen mit einem gemeinsamen Ladeplatz außerhalb der Schlafzimmer, an dem auch die Geräte der Eltern liegen. Ein einfacher Wecker ersetzt die Weckfunktion. So wird die Regel nicht als Strafe erlebt.'
+        answer: 'Eine Möglichkeit ist ein gemeinsamer Ladeplatz außerhalb der Schlafzimmer, an dem auch die Geräte der Eltern liegen. Ein einfacher Wecker ersetzt die Weckfunktion. So wird die Regel nicht als Strafe erlebt.'
       },
       {
         question: 'Darf ich die Chats meines Kindes lesen?',

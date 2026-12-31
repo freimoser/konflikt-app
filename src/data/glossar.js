@@ -269,6 +269,7 @@ export const glossar = [
   {
     slug: 'konfliktlotsen',
     term: 'Konfliktlotsen (Schule)',
+    wikipedia: 'Konfliktlotse', // sameAs, geprüft 2026-12-31 (de.wikipedia: Schüler mit Ausbildung in Konfliktreduktion)
     definition:
       'Konfliktlotsen heißen an vielen Schulen Schüler:innen, die als Streitschlichter:innen ausgebildet sind und bei Streit zwischen Mitschüler:innen vermitteln. Das Prinzip ähnelt der Mediation: Die Lotsen entscheiden nichts, sie helfen den Beteiligten, selbst eine Lösung zu finden. Die Website Konfliktlotse (konfliktlotse.app) ist kein Schulprogramm. Sie bietet Gesprächshilfen für Alltagskonflikte von Erwachsenen.',
     topic: 'streit-schlichten',
