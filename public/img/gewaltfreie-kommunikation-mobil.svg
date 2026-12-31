@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="360" height="420" role="img" aria-labelledby="t">
+  <title id="t">Die vier Schritte der Gewaltfreien Kommunikation</title>
+  <rect width="360" height="420" fill="#F8F9FA"/>
+  <g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="16" y="16" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="62" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">1</text>
+    <text x="72" y="50" font-size="20" font-weight="700" fill="#1B4332">Beobachtung</text>
+    <text x="72" y="74" font-size="15" fill="#5A5A5A">Was ist passiert?</text>
+    <text x="180" y="114" font-size="20" fill="#40916C" text-anchor="middle">▾</text>
+    <rect x="16" y="120" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="166" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">2</text>
+    <text x="72" y="154" font-size="20" font-weight="700" fill="#1B4332">Gefühl</text>
+    <text x="72" y="178" font-size="15" fill="#5A5A5A">Was löst es aus?</text>
+    <text x="180" y="218" font-size="20" fill="#40916C" text-anchor="middle">▾</text>
+    <rect x="16" y="224" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="270" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">3</text>
+    <text x="72" y="258" font-size="20" font-weight="700" fill="#1B4332">Bedürfnis</text>
+    <text x="72" y="282" font-size="15" fill="#5A5A5A">Was ist mir wichtig?</text>
+    <text x="180" y="322" font-size="20" fill="#40916C" text-anchor="middle">▾</text>
+    <rect x="16" y="328" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="374" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">4</text>
+    <text x="72" y="362" font-size="20" font-weight="700" fill="#1B4332">Bitte</text>
+    <text x="72" y="386" font-size="15" fill="#5A5A5A">Was wünsche ich mir?</text>
+  </g>
+</svg>

@@ -1017,3 +1017,7 @@ Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export,
 - 14 Themen-Artikel ohne eigene Quellen zeigen jetzt „Grundlage dieses Artikels“: keine Studien oder Statistiken, angewandte Methoden
   verlinkt, Quellen dort. Vorher per Skript geprüft: In diesen 14 Artikeln stehen keine Studien-, Prozent- oder Jahresangaben.
   Keine neuen Quellen erfunden.
+
+### Durchlauf 6 (31.12.) – GFK-Schaubild mobil
+- Eigene Hochformat-Grafik `gewaltfreie-kommunikation-mobil.svg` (360×420), per `<picture>` unter 600 px. Bei 375 px gemessen: 343 px breit,
+  Schrift gut lesbar, kein Überlauf. `figure.mobile` steht jetzt für weitere Schaubilder bereit.

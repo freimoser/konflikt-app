@@ -130,14 +130,21 @@ if (method.faqs?.length) {
       </ol>
     </nav>
 
-    {method.sections.map((s: { heading: string; paragraphs: string[]; list?: string[]; table?: { caption: string; head: string[]; rows: string[][] }; figure?: { src: string; alt: string; caption: string; width: number; height: number } }, i: number) => (
+    {method.sections.map((s: { heading: string; paragraphs: string[]; list?: string[]; table?: { caption: string; head: string[]; rows: string[][] }; figure?: { src: string; alt: string; caption: string; width: number; height: number; mobile?: { src: string; width: number; height: number } } }, i: number) => (
       <>
         <section id={sectionId(i)}>
           <h2>{s.heading}</h2>
           {s.paragraphs.map(p => <p>{p}</p>)}
           {s.figure && (
             <figure class="diagram">
-              <img src={`${baseUrl}${s.figure.src}`} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+              {s.figure.mobile ? (
+                <picture>
+                  <source media="(max-width: 600px)" srcset={`${baseUrl}${s.figure.mobile.src}`} width={s.figure.mobile.width} height={s.figure.mobile.height} />
+                  <img src={`${baseUrl}${s.figure.src}`} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+                </picture>
+              ) : (
+                <img src={`${baseUrl}${s.figure.src}`} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+              )}
               <figcaption>{s.figure.caption}</figcaption>
             </figure>
           )}
