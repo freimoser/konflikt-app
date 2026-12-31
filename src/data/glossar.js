@@ -1,5 +1,11 @@
 // Glossar „Konflikte & Kommunikation von A bis Z“
 // Begriffe alphabetisch. wikipedia/wikidata: geprüfte Entsprechung (nur bei gleicher Bedeutung) → `sameAs` im Schema. (deutsche Sortierung). slug = Sprungmarke (#slug).
+/** Erster Satz einer Definition. Trennt nicht nach Initialen („Marshall B.“) oder Abkürzungen. */
+export function firstSentence(text) {
+  const parts = text.split(/(?<![\s(][A-ZÄÖÜ]\.)(?<!\bz\.)(?<!\bz\.\s?B\.)(?<!\bu\.)(?<!\bbzw\.)(?<!\bca\.)(?<!\bu\.\s?a\.)(?<=[.!?])\s+(?=[A-ZÄÖÜ„])/);
+  return parts[0];
+}
+
 export const glossar = [
   {
     slug: 'aktives-zuhoeren',

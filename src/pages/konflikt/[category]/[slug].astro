@@ -355,43 +355,43 @@ const jsonLd = JSON.stringify([
     )}
 
   </section>
-</BaseLayout>
 
-<script>
-  (function() {
-    // Alte Links mit ?mode=… (geteilte URLs) führen weiterhin zum passenden Teil:
-    // one-party → Gesprächsplan, two-party → aufgeklappter gemeinsamer Ablauf.
-    const mode = new URLSearchParams(window.location.search).get('mode');
-    const target = mode === 'two-party' ? document.getElementById('gemeinsam')
-      : mode === 'one-party' ? document.getElementById('gespraechsplan') : null;
-    if (target) {
-      if (target.tagName === 'DETAILS') target.open = true;
-      target.scrollIntoView();
-    }
+  <script>
+    (function() {
+      // Alte Links mit ?mode=… (geteilte URLs) führen weiterhin zum passenden Teil:
+      // one-party → Gesprächsplan, two-party → aufgeklappter gemeinsamer Ablauf.
+      const mode = new URLSearchParams(window.location.search).get('mode');
+      const target = mode === 'two-party' ? document.getElementById('gemeinsam')
+        : mode === 'one-party' ? document.getElementById('gespraechsplan') : null;
+      if (target) {
+        if (target.tagName === 'DETAILS') target.open = true;
+        target.scrollIntoView();
+      }
 
-    document.querySelectorAll('[data-print]').forEach(function(btn) {
-      btn.addEventListener('click', function() { window.print(); });
-    });
-    // „Satz kopieren“: nur sichtbar, wenn die Zwischenablage verfügbar ist.
-    if (navigator.clipboard && window.isSecureContext) {
-      document.querySelectorAll('[data-copy]').forEach(function(btn) {
-        btn.hidden = false;
-        btn.addEventListener('click', function() {
-          navigator.clipboard.writeText(btn.getAttribute('data-copy') || '').then(function() {
-            const old = btn.textContent;
-            btn.textContent = 'Kopiert ✓';
-            setTimeout(function() { btn.textContent = old; }, 1800);
+      document.querySelectorAll('[data-print]').forEach(function(btn) {
+        btn.addEventListener('click', function() { window.print(); });
+      });
+      // „Satz kopieren“: nur sichtbar, wenn die Zwischenablage verfügbar ist.
+      if (navigator.clipboard && window.isSecureContext) {
+        document.querySelectorAll('[data-copy]').forEach(function(btn) {
+          btn.hidden = false;
+          btn.addEventListener('click', function() {
+            navigator.clipboard.writeText(btn.getAttribute('data-copy') || '').then(function() {
+              const old = btn.textContent;
+              btn.textContent = 'Kopiert ✓';
+              setTimeout(function() { btn.textContent = old; }, 1800);
+            });
           });
         });
-      });
-    }
+      }
 
-    // Zugeklappte Abschnitte (gemeinsamer Ablauf, „Weiterlesen“) für den Druck öffnen.
-    window.addEventListener('beforeprint', function() {
-      document.querySelectorAll('details').forEach(function(d) { d.open = true; });
-    });
-  })();
-</script>
+      // Zugeklappte Abschnitte (gemeinsamer Ablauf, „Weiterlesen“) für den Druck öffnen.
+      window.addEventListener('beforeprint', function() {
+        document.querySelectorAll('details').forEach(function(d) { d.open = true; });
+      });
+    })();
+  </script>
+</BaseLayout>
 
 <style>
   .tool-content { max-width: var(--max-width); }

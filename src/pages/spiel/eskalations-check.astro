@@ -163,79 +163,79 @@ const breadcrumbs = [
       </div>
     ))}
   </section>
-</BaseLayout>
 
-<script>
-  (function () {
-    const form = document.querySelector<HTMLFormElement>('[data-check]');
-    const result = document.querySelector<HTMLElement>('[data-result]');
-    if (!form || !result) return;
-    const submit = form.querySelector<HTMLButtonElement>('[data-submit]');
-    const hint = form.querySelector<HTMLElement>('[data-hint]');
-    const title = result.querySelector<HTMLElement>('[data-result-title]');
-    const text = result.querySelector<HTMLElement>('[data-result-text]');
-    const links = result.querySelector<HTMLElement>('[data-result-links]');
-    const reset = result.querySelector<HTMLButtonElement>('[data-reset]');
-    if (!submit || !hint || !title || !text || !links) return;
-    submit.hidden = false;
+  <script>
+    (function () {
+      const form = document.querySelector<HTMLFormElement>('[data-check]');
+      const result = document.querySelector<HTMLElement>('[data-result]');
+      if (!form || !result) return;
+      const submit = form.querySelector<HTMLButtonElement>('[data-submit]');
+      const hint = form.querySelector<HTMLElement>('[data-hint]');
+      const title = result.querySelector<HTMLElement>('[data-result-title]');
+      const text = result.querySelector<HTMLElement>('[data-result-text]');
+      const links = result.querySelector<HTMLElement>('[data-result-links]');
+      const reset = result.querySelector<HTMLButtonElement>('[data-reset]');
+      if (!submit || !hint || !title || !text || !links) return;
+      submit.hidden = false;
 
-    const groups = Array.from(new Set(Array.from(form.querySelectorAll<HTMLInputElement>('input[type=radio]')).map(i => i.name)));
+      const groups = Array.from(new Set(Array.from(form.querySelectorAll<HTMLInputElement>('input[type=radio]')).map(i => i.name)));
 
-    function bandFor(): string {
-      const data = new FormData(form!);
-      if (['s1', 's2', 's3'].some(n => data.get(n) === 'ja')) return 'safety';
-      let max = 0;
-      form!.querySelectorAll<HTMLInputElement>('input[data-level]:checked').forEach(i => {
-        max = Math.max(max, Number(i.dataset.level));
-      });
-      if (max >= 6) return 'l6';
-      if (max >= 4) return 'l4';
-      if (max >= 2) return 'l2';
-      return 'l1';
-    }
-
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const data = new FormData(form);
-      const missing = groups.filter(n => !data.get(n));
-      // Sicherheitsfragen mit „Ja“ werten sofort aus, auch wenn der Rest fehlt.
-      const safetyYes = ['s1', 's2', 's3'].some(n => data.get(n) === 'ja');
-      if (missing.length && !safetyYes) {
-        hint.hidden = false;
-        const first = form.querySelector<HTMLInputElement>(`input[name="${missing[0]}"]`);
-        first?.focus();
-        return;
+      function bandFor(): string {
+        const data = new FormData(form!);
+        if (['s1', 's2', 's3'].some(n => data.get(n) === 'ja')) return 'safety';
+        let max = 0;
+        form!.querySelectorAll<HTMLInputElement>('input[data-level]:checked').forEach(i => {
+          max = Math.max(max, Number(i.dataset.level));
+        });
+        if (max >= 6) return 'l6';
+        if (max >= 4) return 'l4';
+        if (max >= 2) return 'l2';
+        return 'l1';
       }
-      hint.hidden = true;
-      const key = bandFor();
-      const band = document.querySelector<HTMLElement>(`[data-band="${key}"]`);
-      if (!band) return;
-      title.textContent = band.querySelector('h3')?.textContent || '';
-      const paragraphs = band.querySelectorAll('p');
-      text.textContent = paragraphs[paragraphs.length - 1]?.textContent || '';
-      links.innerHTML = '';
-      band.querySelectorAll('a').forEach(a => {
-        const li = document.createElement('li');
-        const link = document.createElement('a');
-        link.href = a.getAttribute('href') || '#';
-        link.textContent = a.textContent;
-        li.appendChild(link);
-        links.appendChild(li);
-      });
-      result.className = `result result-${key}`;
-      result.hidden = false;
-      result.focus({ preventScroll: true });
-      result.scrollIntoView({ block: 'start' });
-    });
 
-    reset?.addEventListener('click', () => {
-      form.reset();
-      result.hidden = true;
-      hint.hidden = true;
-      window.scrollTo({ top: 0 });
-    });
-  })();
-</script>
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const data = new FormData(form);
+        const missing = groups.filter(n => !data.get(n));
+        // Sicherheitsfragen mit „Ja“ werten sofort aus, auch wenn der Rest fehlt.
+        const safetyYes = ['s1', 's2', 's3'].some(n => data.get(n) === 'ja');
+        if (missing.length && !safetyYes) {
+          hint.hidden = false;
+          const first = form.querySelector<HTMLInputElement>(`input[name="${missing[0]}"]`);
+          first?.focus();
+          return;
+        }
+        hint.hidden = true;
+        const key = bandFor();
+        const band = document.querySelector<HTMLElement>(`[data-band="${key}"]`);
+        if (!band) return;
+        title.textContent = band.querySelector('h3')?.textContent || '';
+        const paragraphs = band.querySelectorAll('p');
+        text.textContent = paragraphs[paragraphs.length - 1]?.textContent || '';
+        links.innerHTML = '';
+        band.querySelectorAll('a').forEach(a => {
+          const li = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = a.getAttribute('href') || '#';
+          link.textContent = a.textContent;
+          li.appendChild(link);
+          links.appendChild(li);
+        });
+        result.className = `result result-${key}`;
+        result.hidden = false;
+        result.focus({ preventScroll: true });
+        result.scrollIntoView({ block: 'start' });
+      });
+
+      reset?.addEventListener('click', () => {
+        form.reset();
+        result.hidden = true;
+        hint.hidden = true;
+        window.scrollTo({ top: 0 });
+      });
+    })();
+  </script>
+</BaseLayout>
 
 <style>
   .kicker { font-size: 0.85rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.25rem; }

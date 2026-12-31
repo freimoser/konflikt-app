@@ -10,7 +10,7 @@ import { topics as allTopics } from '../data/topics/index.js';
 import { getConflict } from '../data/categories/index.js';
 import { AUTHOR_SCHEMA, OPERATOR } from '../config/site';
 import { methodSources, topicSources, NO_SINGLE_SOURCE, CHECKED, TOPIC_CHECKED } from '../data/sources.js';
-import { glossar } from '../data/glossar.js';
+import { glossar, firstSentence } from '../data/glossar.js';
 import { ogImagePath } from '../data/og-pages.js';
 
 export interface Props {
@@ -244,7 +244,7 @@ if (method.faqs?.length) {
           {glossaryTerms.map((g: any) => (
             <div>
               <dt><a href={`${baseUrl}/glossar/#${g.slug}`}>{g.term}</a></dt>
-              <dd>{g.definition.split(/(?<=[.!?])\s+/)[0]}</dd>
+              <dd>{firstSentence(g.definition)}</dd>
             </div>
           ))}
         </dl>

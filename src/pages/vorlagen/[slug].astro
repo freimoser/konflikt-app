@@ -76,14 +76,14 @@ const breadcrumbs = [
       </ul>
     </section>
   )}
-</BaseLayout>
 
-<script>
-  document.querySelectorAll<HTMLButtonElement>('[data-print]').forEach(btn => {
-    btn.hidden = false;
-    btn.addEventListener('click', () => window.print());
-  });
-</script>
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('[data-print]').forEach(btn => {
+      btn.hidden = false;
+      btn.addEventListener('click', () => window.print());
+    });
+  </script>
+</BaseLayout>
 
 <style>
   .kicker { font-size: 0.85rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.25rem; }

@@ -6,6 +6,32 @@ import { methods } from '../../data/methods/index.js';
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 const breadcrumbs = [{ label: 'Start', url: '/' }, { label: 'Methoden' }];
 
+// Vergleichstabelle. Herkunft nur aus den belegten origin-Feldern der Methoden (Quellen dort).
+const COMPARE: Record<string, { origin: string; idea: string; use: string }> = {
+  'ich-botschaften': { origin: 'Thomas Gordon', idea: 'Sag, was du beobachtest, wie es auf dich wirkt und was du dir wünschst.', use: 'Etwas Störendes ansprechen, ohne anzugreifen' },
+  'aktives-zuhoeren': { origin: 'Carl Rogers', idea: 'Erst verstehen, dann antworten: wiedergeben, Gefühl benennen, offen fragen.', use: 'Wenn ihr aneinander vorbeiredet oder sich jemand nicht gehört fühlt' },
+  'vier-ohren-modell': { origin: 'Friedemann Schulz von Thun (1981)', idea: 'Jede Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung und Appell.', use: 'Missverständnisse verstehen und nachfragen' },
+  'watzlawick-axiome': { origin: 'Paul Watzlawick, Janet H. Beavin und Don D. Jackson (1967)', idea: 'Fünf Grundannahmen, zum Beispiel: Man kann nicht nicht kommunizieren.', use: 'Wiederkehrende Streitmuster erkennen' },
+  'drama-dreieck': { origin: 'Stephen B. Karpman (1968)', idea: 'Im Konflikt wechseln Menschen zwischen den Rollen Opfer, Verfolger und Retter.', use: 'Festgefahrene Rollen in Familie oder Team' },
+  'schlagfertig-reagieren': { origin: 'kein einzelner Urheber', idea: 'Ruhig antworten statt zurückschießen: nachfragen, spiegeln, umdeuten.', use: 'Sticheleien und abwertende Sprüche' },
+  'gewaltfreie-kommunikation': { origin: 'Marshall B. Rosenberg', idea: 'Vier Schritte: Beobachtung, Gefühl, Bedürfnis und Bitte.', use: 'Wenn es um tiefere Bedürfnisse geht' },
+  'grenzen-setzen': { origin: 'kein einzelner Urheber', idea: 'Sag, was du tust, wenn deine Grenze überschritten wird, und halte dich daran.', use: 'Wiederholte Übergriffe und Einmischung' },
+  'deeskalation-im-streit': { origin: 'kein einzelner Urheber', idea: 'Tempo senken, eine Pause vereinbaren und später in Ruhe weiterreden.', use: 'Wenn ein Streit gerade laut wird' },
+  'richtig-entschuldigen': { origin: 'kein einzelner Urheber', idea: 'Konkret benennen, Verantwortung übernehmen und Wiedergutmachung anbieten.', use: 'Wenn du selbst jemanden verletzt hast' },
+  'feedback-geben': { origin: 'kein einzelner Urheber', idea: 'Situation, Verhalten und Wirkung beschreiben, dann einen Wunsch äußern.', use: 'Rückmeldung im Job und im Team' },
+  'harvard-konzept': { origin: 'Roger Fisher und William Ury (1981)', idea: 'Über Interessen statt Positionen verhandeln und nach fairen Maßstäben entscheiden.', use: 'Wenn ihr euch auf etwas einigen müsst' },
+  'eskalationsstufen-glasl': { origin: 'Friedrich Glasl', idea: 'Neun Stufen zeigen, wie weit ein Konflikt schon eskaliert ist.', use: 'Einschätzen, ob ein Gespräch noch reicht' },
+};
+const compared = methods.filter(m => COMPARE[m.slug]);
+const count = methods.length;
+
+const faqs = [
+  { q: 'Welche Methode eignet sich für den Einstieg?', a: 'Ich-Botschaften. Sie bestehen aus einem einzigen Satz, den du vorher aufschreiben kannst: was du beobachtest, wie es auf dich wirkt und was du dir wünschst. Aktives Zuhören ist die passende Ergänzung für den Moment danach, wenn dein Gegenüber antwortet.' },
+  { q: 'Was ist der Unterschied zwischen Ich-Botschaften und Gewaltfreier Kommunikation?', a: 'Ich-Botschaften nach Thomas Gordon sind ein Satzbau für eine einzelne Rückmeldung. Die Gewaltfreie Kommunikation nach Marshall B. Rosenberg geht weiter: Sie fragt zusätzlich nach dem Bedürfnis hinter dem Gefühl und endet mit einer konkreten Bitte. Für kurze Alltagssituationen reicht oft die Ich-Botschaft.' },
+  { q: 'Kann ich mehrere Methoden kombinieren?', a: 'Ja, in der Praxis greifen sie ineinander. Ein typischer Ablauf: mit Deeskalation das Tempo herausnehmen, mit einer Ich-Botschaft das Thema ansprechen, aktiv zuhören und am Ende eine Vereinbarung treffen, wie sie das Harvard-Konzept beschreibt.' },
+  { q: 'Was mache ich, wenn die andere Person nicht mitmacht?', a: 'Du kannst nur deinen eigenen Teil des Gesprächs gestalten. Bleibt jedes Angebot ohne Antwort, hilft eine klare Grenze oder eine neutrale dritte Person, zum Beispiel in einer Mediation. Bei Gewalt, Drohungen oder Angst geht es um Schutz, dann sind Beratungsstellen und der Notruf zuständig.' },
+];
+
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -21,19 +47,49 @@ const jsonLd = JSON.stringify({
 ---
 <BaseLayout
   title="Methoden der Konfliktlösung"
-  fullTitle="Methoden der Konfliktlösung im Überblick | Konfliktlotse"
-  description="Methoden für schwierige Gespräche verständlich erklärt: Ich-Botschaften, aktives Zuhören, Gewaltfreie Kommunikation, Grenzen setzen, Harvard-Konzept."
+  fullTitle={`Konfliktlösung: ${count} Methoden im Vergleich | Konfliktlotse`}
+  description={`${count} Methoden der Konfliktlösung im Vergleich: Herkunft, Kernidee und Einsatz – von Ich-Botschaften über Gewaltfreie Kommunikation bis zum Harvard-Konzept.`}
   jsonLd={jsonLd}
 >
   <Breadcrumbs crumbs={breadcrumbs} />
 
-  <h1>Methoden der Konfliktlösung</h1>
+  <h1>Methoden der Konfliktlösung: {count} Ansätze im Vergleich</h1>
+  <p class="answer">
+    <strong>Kurz gesagt:</strong> Methoden der Konfliktlösung sind erprobte Vorgehensweisen für schwierige Gespräche.
+    Für die meisten Alltagskonflikte reichen drei: Ich-Botschaften, um etwas anzusprechen, aktives Zuhören, um das
+    Gegenüber zu verstehen, und eine klare Grenze, wenn sich nichts ändert. Die Tabelle zeigt alle {count} Methoden
+    mit Herkunft, Kernidee und Einsatz.
+  </p>
   <p class="intro">
     Hinter jedem guten Gesprächsplan stecken ein paar bewährte Werkzeuge. Hier findest du sie einzeln
     erklärt, jeweils mit Beispielsätzen, typischen Fehlern und den Grenzen der Methode. Alle musst du nicht
-    kennen. Für die meisten Alltagskonflikte reichen Ich-Botschaften, aktives Zuhören und eine klare Grenze.
+    kennen.
   </p>
 
+  <section>
+    <h2 id="vergleich">Alle {count} Methoden im Vergleich</h2>
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption>Methoden der Konfliktlösung: Herkunft, Kernidee und Einsatz</caption>
+        <thead><tr><th scope="col">Methode</th><th scope="col">Herkunft</th><th scope="col">Kernidee</th><th scope="col">Passt, wenn</th></tr></thead>
+        <tbody>
+          {compared.map(m => (
+            <tr>
+              <th scope="row"><a href={`${baseUrl}/methoden/${m.slug}/`}>{m.title}</a></th>
+              <td data-label="Herkunft">{COMPARE[m.slug].origin}</td>
+              <td data-label="Kernidee">{COMPARE[m.slug].idea}</td>
+              <td data-label="Passt, wenn">{COMPARE[m.slug].use}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="note">
+      Wo eine Methode auf einzelne Personen zurückgeht, nennt der jeweilige Artikel die Quelle mit Prüfdatum.
+    </p>
+  </section>
+
+  <h2 id="einzeln">Alle Methoden einzeln erklärt</h2>
   <div class="methods-grid">
     {methods.map(m => (
       <a class="method-tile" href={`${baseUrl}/methoden/${m.slug}/`}>
@@ -55,16 +111,64 @@ const jsonLd = JSON.stringify({
       <li><strong>Du hast selbst Mist gebaut:</strong> <a href={`${baseUrl}/methoden/richtig-entschuldigen/`}>Richtig entschuldigen</a></li>
       <li><strong>Ihr müsst euch auf etwas einigen:</strong> <a href={`${baseUrl}/methoden/harvard-konzept/`}>Harvard-Konzept</a></li>
       <li><strong>Du fragst dich, wie verfahren es schon ist:</strong> <a href={`${baseUrl}/methoden/eskalationsstufen-glasl/`}>Eskalationsstufen nach Glasl</a></li>
+      <li><strong>Ein harmloser Satz kam falsch an:</strong> <a href={`${baseUrl}/methoden/vier-ohren-modell/`}>Vier-Ohren-Modell</a></li>
+      <li><strong>Ihr führt immer wieder denselben Streit:</strong> <a href={`${baseUrl}/methoden/watzlawick-axiome/`}>Die 5 Axiome nach Watzlawick</a></li>
+      <li><strong>Einer klagt, einer greift an, einer rettet:</strong> <a href={`${baseUrl}/methoden/drama-dreieck/`}>Drama-Dreieck</a></li>
+      <li><strong>Du wirst mit Sprüchen gestichelt:</strong> <a href={`${baseUrl}/methoden/schlagfertig-reagieren/`}>Schlagfertig reagieren</a></li>
+      <li><strong>Du willst im Job eine Rückmeldung geben:</strong> <a href={`${baseUrl}/methoden/feedback-geben/`}>Feedback geben</a></li>
     </ul>
     <p>
       Lieber direkt loslegen? Wähle deinen <a href={`${baseUrl}/konflikt/`}>konkreten Konflikt</a> und
       bekomme fertige Formulierungen.
     </p>
   </section>
+
+  <section class="guide">
+    <h2 id="grenzen">Wo Methoden nicht reichen</h2>
+    <p>
+      Alle Methoden hier setzen voraus, dass beide Seiten sicher miteinander reden können. Kommt ihr allein nicht
+      weiter, kann eine neutrale dritte Person helfen. Wie das abläuft, steht in
+      {' '}<a href={`${baseUrl}/themen/mediation-einfach-erklaert/`}>Mediation einfach erklärt</a>.
+      Bei Gewalt, Drohungen oder Angst hilft keine Gesprächstechnik. Dann findest du Anlaufstellen unter
+      {' '}<a href={`${baseUrl}/hilfe-in-krisen/`}>Hilfe in Krisen</a>.
+    </p>
+  </section>
+
+  <section id="faq">
+    <h2>Häufige Fragen zu Methoden der Konfliktlösung</h2>
+    {faqs.map(f => (
+      <details class="faq">
+        <summary>{f.q}</summary>
+        <p>{f.a}</p>
+      </details>
+    ))}
+  </section>
 </BaseLayout>
 
 <style>
   .intro { color: var(--text-light); font-size: 1.05rem; }
+  .answer { background: #F0F7F4; border-left: 4px solid var(--primary); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin: 1rem 0 1.25rem; }
+  .note { font-size: 0.9rem; color: var(--text-light); }
+  .faq { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin-bottom: 0.5rem; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: 0.75rem 0 0; color: var(--text-light); }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--bg-white); }
+  .data-table caption { text-align: left; font-weight: 600; padding: 0 0 0.5rem; color: var(--text); }
+  .data-table th, .data-table td { border: 1px solid var(--border); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; line-height: 1.5; }
+  .data-table thead th { background: #F0F7F4; color: var(--primary-dark); }
+  .data-table tbody th { font-weight: 600; color: var(--text); }
+  .data-table tbody th a { text-decoration: underline; }
+  .data-table td { color: var(--text-light); }
+  @media (max-width: 600px) {
+    .data-table caption { display: block; }
+    .data-table thead { display: none; }
+    .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; width: 100%; }
+    .data-table tr { border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 0.75rem; overflow: hidden; }
+    .data-table th, .data-table td { border: none; border-top: 1px solid var(--border); }
+    .data-table tbody th { border-top: none; background: #F0F7F4; color: var(--primary-dark); }
+    .data-table td::before { content: attr(data-label); display: block; font-size: 0.8rem; font-weight: 600; color: var(--text); margin-bottom: 0.15rem; }
+  }
   .methods-grid { display: grid; grid-template-columns: 1fr; gap: 0.75rem; margin: 1.5rem 0 2rem; }
   @media (min-width: 600px) { .methods-grid { grid-template-columns: 1fr 1fr; } }
   .method-tile { display: flex; flex-direction: column; gap: 0.35rem; background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem; color: var(--text); transition: border-color 0.15s, transform 0.15s; }

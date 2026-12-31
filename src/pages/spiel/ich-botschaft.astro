@@ -140,75 +140,75 @@ const jsonLd = JSON.stringify(webApplication('Ich-Botschaft-Baukasten', '/spiel/
       Gegenreaktionen antwortest, probier den <a href={`${baseUrl}/spiel/gespraechstrainer/`}>Gesprächs-Trainer</a>.
     </p>
   </section>
-</BaseLayout>
 
-<script>
-  (function () {
-    const form = document.querySelector<HTMLFormElement>('[data-builder]');
-    if (!form) return;
-    const sel = (p: string) => form.querySelector<HTMLSelectElement>(`[data-part="${p}"]`)!;
-    const situation = sel('situation');
-    const feeling = sel('feeling');
-    const need = sel('need');
-    const request = sel('request');
-    const out = form.querySelector<HTMLElement>('[data-output]')!;
-    const hint = form.querySelector<HTMLElement>('[data-output-hint]')!;
-    const du = form.querySelector<HTMLElement>("[data-contrast]")!;
-    const link = form.querySelector<HTMLAnchorElement>('[data-conflict-link]')!;
-    const copy = form.querySelector<HTMLButtonElement>('[data-copy]')!;
-    const generic: Record<string, string> = { du: 'Wie siehst du das?', ihr: 'Wie seht ihr das?', Sie: 'Wie sehen Sie das?' };
-    form.hidden = false;
+  <script>
+    (function () {
+      const form = document.querySelector<HTMLFormElement>('[data-builder]');
+      if (!form) return;
+      const sel = (p: string) => form.querySelector<HTMLSelectElement>(`[data-part="${p}"]`)!;
+      const situation = sel('situation');
+      const feeling = sel('feeling');
+      const need = sel('need');
+      const request = sel('request');
+      const out = form.querySelector<HTMLElement>('[data-output]')!;
+      const hint = form.querySelector<HTMLElement>('[data-output-hint]')!;
+      const du = form.querySelector<HTMLElement>("[data-contrast]")!;
+      const link = form.querySelector<HTMLAnchorElement>('[data-conflict-link]')!;
+      const copy = form.querySelector<HTMLButtonElement>('[data-copy]')!;
+      const generic: Record<string, string> = { du: 'Wie siehst du das?', ihr: 'Wie seht ihr das?', Sie: 'Wie sehen Sie das?' };
+      form.hidden = false;
 
-    const label = (s: HTMLSelectElement) => s.selectedOptions[0]?.textContent?.trim() || '';
+      const label = (s: HTMLSelectElement) => s.selectedOptions[0]?.textContent?.trim() || '';
 
-    function syncRequests() {
-      const id = situation.value;
-      const address = situation.selectedOptions[0]?.dataset.address || 'du';
-      let firstVisible: HTMLOptionElement | null = null;
-      Array.from(request.options).forEach(o => {
-        if (o.dataset.generic !== undefined) {
-          o.textContent = generic[address] || generic.du;
-          o.hidden = false;
-          o.disabled = false;
-          return;
-        }
-        const show = o.dataset.for === id;
-        o.hidden = !show;
-        o.disabled = !show;
-        if (show && !firstVisible) firstVisible = o;
-      });
-      const current = request.selectedOptions[0];
-      if (!current || current.disabled) request.value = (firstVisible as HTMLOptionElement | null)?.value || 'offen';
-    }
-
-    function render() {
-      const s = label(situation).replace(/^Wenn\s+/, '');
-      const f = label(feeling).replace(/^…\s*/, '');
-      const n = label(need).replace(/^…\s*weil\s+/, '');
-      const r = label(request);
-      out.textContent = `Wenn ${s}, ${f}, weil ${n}. ${r}`;
-      du.textContent = `„${situation.selectedOptions[0]?.dataset.duText || ''}“`;
-      link.href = situation.selectedOptions[0]?.dataset.conflict || '#';
-      const hints = [feeling, need].map(x => x.selectedOptions[0]?.dataset.hint).filter(Boolean);
-      hint.hidden = !hints.length;
-      hint.textContent = hints.length ? `Achtung: ${hints.join(' ')}` : '';
-      copy.textContent = 'Satz kopieren';
-    }
-
-    situation.addEventListener('change', () => { syncRequests(); render(); });
-    [feeling, need, request].forEach(s => s.addEventListener('change', render));
-    copy.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(out.textContent || '');
-        copy.textContent = 'Kopiert ✓';
-      } catch {
-        copy.textContent = 'Kopieren nicht möglich – bitte markieren';
+      function syncRequests() {
+        const id = situation.value;
+        const address = situation.selectedOptions[0]?.dataset.address || 'du';
+        let firstVisible: HTMLOptionElement | null = null;
+        Array.from(request.options).forEach(o => {
+          if (o.dataset.generic !== undefined) {
+            o.textContent = generic[address] || generic.du;
+            o.hidden = false;
+            o.disabled = false;
+            return;
+          }
+          const show = o.dataset.for === id;
+          o.hidden = !show;
+          o.disabled = !show;
+          if (show && !firstVisible) firstVisible = o;
+        });
+        const current = request.selectedOptions[0];
+        if (!current || current.disabled) request.value = (firstVisible as HTMLOptionElement | null)?.value || 'offen';
       }
-    });
-    syncRequests();
-    render();
-  })();
-</script>
+
+      function render() {
+        const s = label(situation).replace(/^Wenn\s+/, '');
+        const f = label(feeling).replace(/^…\s*/, '');
+        const n = label(need).replace(/^…\s*weil\s+/, '');
+        const r = label(request);
+        out.textContent = `Wenn ${s}, ${f}, weil ${n}. ${r}`;
+        du.textContent = `„${situation.selectedOptions[0]?.dataset.duText || ''}“`;
+        link.href = situation.selectedOptions[0]?.dataset.conflict || '#';
+        const hints = [feeling, need].map(x => x.selectedOptions[0]?.dataset.hint).filter(Boolean);
+        hint.hidden = !hints.length;
+        hint.textContent = hints.length ? `Achtung: ${hints.join(' ')}` : '';
+        copy.textContent = 'Satz kopieren';
+      }
+
+      situation.addEventListener('change', () => { syncRequests(); render(); });
+      [feeling, need, request].forEach(s => s.addEventListener('change', render));
+      copy.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(out.textContent || '');
+          copy.textContent = 'Kopiert ✓';
+        } catch {
+          copy.textContent = 'Kopieren nicht möglich – bitte markieren';
+        }
+      });
+      syncRequests();
+      render();
+    })();
+  </script>
+</BaseLayout>
 
 <style>
   .kicker { font-size: 0.85rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.25rem; }

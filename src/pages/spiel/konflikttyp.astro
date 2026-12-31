@@ -99,77 +99,77 @@ const breadcrumbs = [
       </article>
     ))}
   </section>
-</BaseLayout>
 
-<script define:vars={{ pageUrl, styleNames: Object.fromEntries(styleEntries.map(([k, s]) => [k, s.name])) }}>
-  (function () {
-    var form = document.querySelector('[data-quiz]');
-    var result = document.querySelector('[data-result]');
-    if (!form || !result) return;
-    var submit = form.querySelector('[data-submit]');
-    var hint = form.querySelector('[data-hint]');
-    var share = result.querySelector('[data-share]');
-    var shareNote = result.querySelector('[data-share-note]');
-    submit.hidden = false;
+  <script define:vars={{ pageUrl, styleNames: Object.fromEntries(styleEntries.map(([k, s]) => [k, s.name])) }}>
+    (function () {
+      var form = document.querySelector('[data-quiz]');
+      var result = document.querySelector('[data-result]');
+      if (!form || !result) return;
+      var submit = form.querySelector('[data-submit]');
+      var hint = form.querySelector('[data-hint]');
+      var share = result.querySelector('[data-share]');
+      var shareNote = result.querySelector('[data-share-note]');
+      submit.hidden = false;
 
-    var names = Array.from(new Set(Array.from(form.querySelectorAll('input[type=radio]')).map(function (i) { return i.name; })));
-    var lastText = '';
+      var names = Array.from(new Set(Array.from(form.querySelectorAll('input[type=radio]')).map(function (i) { return i.name; })));
+      var lastText = '';
 
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var data = new FormData(form);
-      var missing = names.filter(function (n) { return !data.get(n); });
-      if (missing.length) {
-        hint.hidden = false;
-        var first = form.querySelector('input[name="' + missing[0] + '"]');
-        if (first) first.focus();
-        return;
-      }
-      hint.hidden = true;
-      var counts = {};
-      names.forEach(function (n) { var v = data.get(n); counts[v] = (counts[v] || 0) + 1; });
-      var ranked = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
-      var top = ranked[0];
-      var ties = ranked.filter(function (k) { return counts[k] === counts[top]; });
-      var card = document.querySelector('[data-style="' + top + '"]');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var data = new FormData(form);
+        var missing = names.filter(function (n) { return !data.get(n); });
+        if (missing.length) {
+          hint.hidden = false;
+          var first = form.querySelector('input[name="' + missing[0] + '"]');
+          if (first) first.focus();
+          return;
+        }
+        hint.hidden = true;
+        var counts = {};
+        names.forEach(function (n) { var v = data.get(n); counts[v] = (counts[v] || 0) + 1; });
+        var ranked = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
+        var top = ranked[0];
+        var ties = ranked.filter(function (k) { return counts[k] === counts[top]; });
+        var card = document.querySelector('[data-style="' + top + '"]');
 
-      result.querySelector('[data-result-title]').textContent = ties.map(function (k) { return styleNames[k]; }).join(' & ');
-      result.querySelector('[data-result-short]').textContent = card ? card.querySelector('.style-short').textContent : '';
-      result.querySelector('[data-result-mix]').textContent = 'Deine Verteilung: ' + ranked.map(function (k) {
-        return styleNames[k] + ' ' + counts[k] + '×';
-      }).join(', ');
-      result.querySelector('[data-result-anchor]').setAttribute('href', '#stil-' + top);
-      document.querySelectorAll('[data-style]').forEach(function (el) {
-        el.classList.toggle('is-mine', ties.indexOf(el.getAttribute('data-style')) !== -1);
-      });
-      lastText = 'Mein Konfliktstil: ' + ties.map(function (k) { return styleNames[k]; }).join(' & ') + '. Wie streitest du?';
-      if (share) share.hidden = false;
-      result.hidden = false;
-      result.focus({ preventScroll: true });
-      result.scrollIntoView({ block: 'start' });
-    });
-
-    // Teilen: nur Text + Link zur Testseite, keine Antworten, kein Tracking.
-    if (share) share.addEventListener('click', function () {
-      if (navigator.share) {
-        navigator.share({ title: 'Konflikttyp-Test', text: lastText, url: pageUrl }).catch(function () {});
-      } else if (navigator.clipboard) {
-        navigator.clipboard.writeText(lastText + ' ' + pageUrl).then(function () {
-          shareNote.textContent = 'Text und Link kopiert – du kannst ihn jetzt einfügen.';
-          shareNote.hidden = false;
+        result.querySelector('[data-result-title]').textContent = ties.map(function (k) { return styleNames[k]; }).join(' & ');
+        result.querySelector('[data-result-short]').textContent = card ? card.querySelector('.style-short').textContent : '';
+        result.querySelector('[data-result-mix]').textContent = 'Deine Verteilung: ' + ranked.map(function (k) {
+          return styleNames[k] + ' ' + counts[k] + '×';
+        }).join(', ');
+        result.querySelector('[data-result-anchor]').setAttribute('href', '#stil-' + top);
+        document.querySelectorAll('[data-style]').forEach(function (el) {
+          el.classList.toggle('is-mine', ties.indexOf(el.getAttribute('data-style')) !== -1);
         });
-      }
-    });
+        lastText = 'Mein Konfliktstil: ' + ties.map(function (k) { return styleNames[k]; }).join(' & ') + '. Wie streitest du?';
+        if (share) share.hidden = false;
+        result.hidden = false;
+        result.focus({ preventScroll: true });
+        result.scrollIntoView({ block: 'start' });
+      });
 
-    result.querySelector('[data-reset]').addEventListener('click', function () {
-      form.reset();
-      result.hidden = true;
-      shareNote.hidden = true;
-      document.querySelectorAll('[data-style]').forEach(function (el) { el.classList.remove('is-mine'); });
-      window.scrollTo({ top: 0 });
-    });
-  })();
-</script>
+      // Teilen: nur Text + Link zur Testseite, keine Antworten, kein Tracking.
+      if (share) share.addEventListener('click', function () {
+        if (navigator.share) {
+          navigator.share({ title: 'Konflikttyp-Test', text: lastText, url: pageUrl }).catch(function () {});
+        } else if (navigator.clipboard) {
+          navigator.clipboard.writeText(lastText + ' ' + pageUrl).then(function () {
+            shareNote.textContent = 'Text und Link kopiert – du kannst ihn jetzt einfügen.';
+            shareNote.hidden = false;
+          });
+        }
+      });
+
+      result.querySelector('[data-reset]').addEventListener('click', function () {
+        form.reset();
+        result.hidden = true;
+        shareNote.hidden = true;
+        document.querySelectorAll('[data-style]').forEach(function (el) { el.classList.remove('is-mine'); });
+        window.scrollTo({ top: 0 });
+      });
+    })();
+  </script>
+</BaseLayout>
 
 <style>
   .kicker { font-size: 0.85rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.25rem; }

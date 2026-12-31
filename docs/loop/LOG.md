@@ -992,3 +992,14 @@ Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export,
   Bewusst ohne Nennung von rechtohnestreit.de – Aussage über Dritte muss der Betreiber bestätigen.
 - Schema: `websiteRef` trägt Typ/Name/URL (auf allen Seiten auflösbar), `publisher` statt nackter @id in WebApplication, Krisenseite und
   Person.worksFor, `founder` mit Typ und Name; `numberOfItems` in den ItemLists von /methoden/ und /themen/.
+
+### Durchlauf 3 (31.12.) – Vergleichsartikel, Trainer, Skripte
+- /methoden/ ist jetzt ein Vergleichsartikel: Titel „Konfliktlösung: 13 Methoden im Vergleich“, Kurzantwort, Tabelle (Herkunft, Kernidee,
+  Einsatz – Herkunft nur aus belegten origin-Feldern), Situationsliste für alle 13 Methoden, Abschnitt „Wo Methoden nicht reichen“ mit Link
+  auf Mediation und Hilfe in Krisen, vier Fragen. Kein neues FAQPage-Schema (bringt bei Google nichts mehr).
+- Gesprächs-Trainer: nach der Antwort scrollt die Rückmeldung ins Bild, nach „Nächste Situation“ liegt der Fokus auf der neuen Situation
+  (im Browser geprüft).
+- Seiten-Skripte standen nach `</BaseLayout>` und landeten hinter `</html>`; jetzt im Layout (7 Seiten, Trainer/Suche/Kopieren getestet).
+- Glossar-Kurzdefinitionen brechen nicht mehr bei „Marshall B.“ ab (`firstSentence`).
+- Gemessen: Sprungmarke Ratgeber landet 19 px unter der Kopfleiste, Glossar 32 px unter der A–Z-Leiste; kein Überlauf bei 375 px.
+- Live geprüft: Impressum zeigt die E-Mail-Adresse jetzt ohne JavaScript im Klartext.
