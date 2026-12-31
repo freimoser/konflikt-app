@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/pages/methoden/index.astro"
+        ],
+        "createdAt": "2026-12-31T06:14:26.501Z",
+        "reason": "Agent: gleiche 'Kurz gesagt'-Box wie auf allen Methoden- und Ratgeberseiten (GuideArticle .answer); PRODUCT.md legt fest, dass das bestehende Design bleibt"
+      }
+    ]
+  }
+}
