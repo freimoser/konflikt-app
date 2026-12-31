@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 378" width="360" height="378" role="img" aria-labelledby="t">
+  <title id="t">Die vier Prinzipien des Harvard-Konzepts</title>
+  <rect width="360" height="378" fill="#F8F9FA"/>
+  <g font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="16" y="16" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="62" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">1</text>
+    <text x="72" y="61" font-size="17" font-weight="700" fill="#1B4332">Menschen und Problem trennen</text>
+    <rect x="16" y="106" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="152" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">2</text>
+    <text x="72" y="151" font-size="17" font-weight="700" fill="#1B4332">Interessen statt Positionen</text>
+    <rect x="16" y="196" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="242" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">3</text>
+    <text x="72" y="241" font-size="20" font-weight="700" fill="#1B4332">Optionen entwickeln</text>
+    <rect x="16" y="286" width="328" height="76" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="44" y="332" font-size="20" font-weight="700" fill="#B5651D" text-anchor="middle">4</text>
+    <text x="72" y="331" font-size="20" font-weight="700" fill="#1B4332">Faire Maßstäbe nutzen</text>
+  </g>
+</svg>

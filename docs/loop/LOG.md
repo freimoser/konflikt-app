@@ -1057,3 +1057,10 @@ fachliche Prüfung durch eine reale Person · Cloudflare Minimum TLS 1.2 · neue
 - partner/eifersucht: `scriptNotes` sagt je Formulierung, für wen sie gedacht ist; Kurzantwort nennt beide Sichten.
 - chef/zu-viel-druck: neue Frage zu Druck durch den Ton, Verweis auf den Mobbing-Artikel (ist bereits als Thema verlinkt).
 - Zurückgestellt bis zum GSC-Export: 60 Ratgeber-H1 an „Ursache + was hilft“ angleichen (Massenänderung an indexierten Seiten ohne Daten).
+
+### Durchlauf 9 (31.12.) – Chef-Texte, zwei Schaubilder
+- Chef-Ratgeber: zwölf harte oder unbelegte Formulierungen entschärft („Das perfide Spiel“, „Nein, niemals.“, „töten jegliche Motivation“,
+  „Manche Arbeitgeber nutzen das systematisch aus“ …). H1 chef/mikromanagement neu: „Mikromanagement vom Chef: So gewinnst du Vertrauen
+  und Freiraum zurück“. Offen: geschlechtsneutrale Formen statt „der Chef“ (50+ Stellen, von Hand).
+- Schaubilder für Ich-Botschaften (vier Teile) und Harvard-Konzept (vier Prinzipien), je Quer- und Hochformat, im Browser geprüft.
+  Damit haben 6 von 13 Methoden ein Bild.

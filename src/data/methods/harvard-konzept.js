@@ -14,6 +14,7 @@ export default {
   sections: [
     {
       heading: 'Was ist das Harvard-Konzept?',
+      figure: { src: '/img/harvard-konzept.svg', alt: 'Schaubild: Die vier Prinzipien des Harvard-Konzepts – Menschen und Problem trennen, Interessen statt Positionen, Optionen entwickeln, faire Maßstäbe nutzen.', caption: 'Die vier Prinzipien des Harvard-Konzepts nach Fisher und Ury.', width: 760, height: 200, mobile: { src: '/img/harvard-konzept-mobil.svg', width: 360, height: 378 } },
       paragraphs: [
         'Das Harvard-Konzept ist eine Methode für sachbezogenes Verhandeln, die am Küchentisch genauso funktioniert wie im Büro oder im Treppenhaus. Der Grundgedanke: Verhandeln ist kein Kampf, bei dem eine Seite gewinnen muss, sondern ein gemeinsames Lösen eines Problems.',
         'Fisher und Ury grenzen ihren Ansatz vom „harten“ und vom „weichen“ Verhandeln ab. Wer hart verhandelt, beharrt auf Positionen und setzt auf Druck. Wer weich verhandelt, gibt nach, um die Beziehung zu schonen, und fühlt sich hinterher oft übergangen. Das Harvard-Konzept verbindet beides auf neue Weise: weich zu den Menschen, hart in der Sache.',

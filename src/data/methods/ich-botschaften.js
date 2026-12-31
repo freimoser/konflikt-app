@@ -22,6 +22,7 @@ export default {
     },
     {
       heading: 'Der Aufbau: Verhalten, Wirkung, Gefühl, Wunsch',
+      figure: { src: '/img/ich-botschaften.svg', alt: 'Schaubild: Die vier Teile einer Ich-Botschaft – Verhalten, Wirkung, Gefühl, Wunsch – als Abfolge.', caption: 'Aufbau einer Ich-Botschaft: drei Bausteine nach Thomas Gordon, ergänzt um den Wunsch.', width: 760, height: 200, mobile: { src: '/img/ich-botschaften-mobil.svg', width: 360, height: 420 } },
       paragraphs: [
         'Thomas Gordon beschrieb die Ich-Botschaft ursprünglich mit drei Bausteinen: das konkrete Verhalten, seine Wirkung auf dich und dein Gefühl dazu. In der Praxis hat sich ein vierter Teil bewährt: ein klarer Wunsch. Ohne ihn weiß dein Gegenüber zwar, dass dich etwas stört, aber nicht, was es anders machen könnte.',
         'Die Reihenfolge ist flexibel. Achte aber darauf, dass jeder Teil beschreibend bleibt und in keinen der Bausteine eine Schuldzuweisung rutscht.',
