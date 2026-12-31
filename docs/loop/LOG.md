@@ -1003,3 +1003,12 @@ Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export,
 - Glossar-Kurzdefinitionen brechen nicht mehr bei „Marshall B.“ ab (`firstSentence`).
 - Gemessen: Sprungmarke Ratgeber landet 19 px unter der Kopfleiste, Glossar 32 px unter der A–Z-Leiste; kein Überlauf bei 375 px.
 - Live geprüft: Impressum zeigt die E-Mail-Adresse jetzt ohne JavaScript im Klartext.
+
+### Durchlauf 4 (31.12.) – Linktexte, interne Links
+- Ratgeber: Link im Hinweiskasten nennt jetzt den Gesprächsplan beim Namen („Gesprächsplan „Nachbar zu laut: So sprichst du es an““),
+  Knöpfe mit beschreibendem `aria-label`; Ich-Botschaften-Übung verlinkt mit dem Titel des jeweiligen Gesprächsplans.
+- Anlaufstellen-Kästen (Tool und Ratgeber) verlinken „Mediation einfach erklärt“, wenn dort Mediation, Schlichtung oder Schiedsstellen vorkommen.
+- Inhaltsverzeichnisse: Tippfläche der Links vergrößert (Ratgeber, Methoden, Themen).
+- Bewusst nicht geändert: Reihenfolge „Ursache, dann Lösung“ in den Ratgeber-Kurzantworten. Der Ratgeber beantwortet die Warum-Frage,
+  der Gesprächsplan die Was-sage-ich-Frage; gleiche Antworten würden die beiden Seiten je Konflikt einander angleichen.
+- Nicht geändert ohne Freigabe: Hilfetelefone für AT/CH (Frauenhelpline, Opferhilfe) – Nummern stehen nicht auf der geprüften Liste.

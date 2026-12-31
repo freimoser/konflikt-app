@@ -49,6 +49,7 @@ const matchingVorlage = vorlagen.find((v: any) => v.slug !== 'gespraech-vorberei
   (v.relatedConflicts || []).some((r: any) => r.category === category.id && r.slug === conflict.slug));
 const adsSensitive = Boolean(conflict.adsSensitive);
 const escalationInfo = getEscalation(category.id);
+const mentionsMediation = !!escalationInfo && /[Mm]ediation|Schlichtung|Schieds/.test(escalationInfo.items.join(' '));
 const glossaryTerms = glossar.filter((g: any) => (g.conflicts || []).some((c: any) => c.category === category.id && c.slug === conflict.slug));
 
 const h1 = displayTitle(category.id, conflict);
@@ -210,6 +211,7 @@ const jsonLd = JSON.stringify([
         <h2 id="escalation-heading">Wenn das Gespräch nicht reicht: weitere Schritte und Anlaufstellen</h2>
         <p>{escalationInfo.intro}</p>
         <ul>{escalationInfo.items.map((item: string) => <li>{item}</li>)}</ul>
+        {mentionsMediation && <p>Wie eine Vermittlung durch Dritte abläuft, steht in <a href={`${baseUrl}/themen/mediation-einfach-erklaert/`}>Mediation einfach erklärt</a>.</p>}
         <p class="escalation-note">Keine Rechtsberatung: Diese Hinweise zeigen dir, wo du dich verlässlich informieren kannst.</p>
       </section>
     )}

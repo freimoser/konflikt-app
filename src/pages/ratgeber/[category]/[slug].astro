@@ -34,6 +34,7 @@ export function getStaticPaths() {
 
 const { conflict, category } = Astro.props;
 const escalationInfo = getEscalation(category.id);
+const mentionsMediation = !!escalationInfo && /[Mm]ediation|Schlichtung|Schieds/.test(escalationInfo.items.join(' '));
 const H = getRatgeberHeadings(category.id, conflict.slug);
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pageUrl = `${baseUrl}/ratgeber/${category.id}/${conflict.slug}/`;
@@ -160,9 +161,9 @@ const jsonLd = JSON.stringify(schemas);
     <div class="tool-promo">
       <div class="tool-promo-content">
         <p class="promo-title">Akuter Konflikt?</p>
-        <p>Finde die richtigen Worte mit unserem Gesprächsleitfaden.</p>
+        <p>Fertige Formulierungen findest du im <a href={toolUrl}>Gesprächsplan „{toolTitle || conflict.title}“</a>.</p>
       </div>
-      <a href={toolUrl} class="btn-primary">Zum Gesprächsplan</a>
+      <a href={toolUrl} class="btn-primary" aria-label={`Gesprächsplan öffnen: ${toolTitle || conflict.title}`}>Zum Gesprächsplan</a>
     </div>
 
     <nav class="toc" aria-label="Inhalt">
@@ -240,6 +241,7 @@ const jsonLd = JSON.stringify(schemas);
           <h2>Weitere Schritte und Anlaufstellen</h2>
           <p>{escalationInfo.intro}</p>
           <ul>{escalationInfo.items.map((item: string) => <li>{item}</li>)}</ul>
+          {mentionsMediation && <p>Wie eine Vermittlung durch Dritte abläuft, steht in <a href={`${baseUrl}/themen/mediation-einfach-erklaert/`}>Mediation einfach erklärt</a>.</p>}
           <p class="escalation-note">Keine Rechtsberatung: Diese Hinweise zeigen dir, wo du dich verlässlich informieren kannst.</p>
         </section>
       )}
@@ -266,7 +268,7 @@ const jsonLd = JSON.stringify(schemas);
         <p class="promo-title">Bereit für das Gespräch?</p>
         <p>Im Gesprächsplan findest du drei fertige Formulierungen, den Ablauf Schritt für Schritt und Antworten auf typische Reaktionen.</p>
       </div>
-      <a href={toolUrl} class="btn-primary">Gesprächsplan öffnen</a>
+      <a href={toolUrl} class="btn-primary" aria-label={`Gesprächsplan öffnen: ${toolTitle || conflict.title}`}>Gesprächsplan öffnen</a>
     </div>
 
     <p class="editorial-note">
@@ -298,8 +300,8 @@ const jsonLd = JSON.stringify(schemas);
   .promo-title { font-weight: 700; font-size: 1.1rem; margin: 0 0 0.25rem; color: var(--text); }
   .toc { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.2rem; margin: 1.5rem 0; }
   .toc-title { font-weight: 700; margin: 0 0 0.4rem; }
-  .toc ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.25rem; }
-  .toc a { text-decoration: underline; text-decoration-color: var(--border); }
+  .toc ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0; }
+  .toc a { display: inline-block; padding: 0.3rem 0; text-decoration: underline; text-decoration-color: var(--border); } /* Tippfläche ≥ 28 px */
   .editorial-note { font-size: 0.85rem; color: var(--text-light); margin-top: 1.5rem; }
   .editorial-note a { text-decoration: underline; }
   .article-date { font-size: 0.85rem; color: var(--text-light); margin: 0.5rem 0 0; }

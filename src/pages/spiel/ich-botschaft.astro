@@ -1,5 +1,6 @@
 ---
 import { webApplication } from '../../data/structured-data.js';
+import { seoTitles } from '../../data/seo-titles.js';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { areas, feelings, needs, genericRequests } from '../../data/ich-baukasten.js';
@@ -121,7 +122,7 @@ const jsonLd = JSON.stringify(webApplication('Ich-Botschaft-Baukasten', '/spiel/
           <p class="ex-area">{e.area}</p>
           <p class="ex-du"><span>Statt:</span> „{e.du}“</p>
           <p class="ex-ich"><span>Besser:</span> „{e.ich}“</p>
-          <p class="ex-link"><a href={`${baseUrl}/konflikt/${e.conflict.category}/${e.conflict.slug}/`}>Zum Gesprächsplan</a></p>
+          <p class="ex-link"><a href={`${baseUrl}/konflikt/${e.conflict.category}/${e.conflict.slug}/`}>Gesprächsplan: {seoTitles[`${e.conflict.category}/${e.conflict.slug}`] || e.area}</a></p>
         </li>
       ))}
     </ul>
