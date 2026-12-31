@@ -15,7 +15,7 @@ export default {
     ratgeberTitle: 'Warum Paaren die Zeit füreinander fehlt',
   },
   'eifersucht': {
-    toolAnswer: 'Trenne im Gespräch das Gefühl vom Verhalten: Unsicherheit darf Thema sein, Kontrolle nicht. Zum Beispiel: „Ich nehme deine Unsicherheit ernst, aber mein Handy bleibt meins. Lass uns lieber darüber reden, was dir Sicherheit geben würde.“',
+    toolAnswer: 'Trenne das Gefühl vom Verhalten: Unsicherheit darf Thema sein, Kontrolle nicht. Bist du selbst eifersüchtig: „Bei mir ist Unsicherheit entstanden. Ich möchte darüber reden, ohne dich zu kontrollieren.“ Wirst du kontrolliert: „Ich nehme deine Unsicherheit ernst, aber mein Handy bleibt meins.“',
     ratgeberAnswer: 'Eifersucht entsteht oft aus alten Verletzungen oder eigener Unsicherheit, die durch heutige Situationen wieder angestoßen werden. Vertrauen wächst, wenn ihr Gefühle offen besprecht, euch aufeinander verlassen könnt und Kontrolle klar ausschließt.',
     ratgeberTitle: 'Woher Eifersucht kommt und was dagegen hilft',
   },

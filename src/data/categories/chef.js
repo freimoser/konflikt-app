@@ -238,6 +238,10 @@ export const chefCategory = {
             answer: 'Ob das in deinem Fall gilt, steht in deinem Vertrag und lässt sich nur rechtlich prüfen. Das kann diese Seite nicht. Frag beim Betriebsrat, bei deiner Gewerkschaft oder bei einer arbeitsrechtlichen Beratung nach. Im Gespräch kannst du unabhängig davon ansprechen, wie viele Stunden es zuletzt waren und was das mit deiner Arbeit macht.'
           },
           {
+            question: 'Was, wenn der Druck vom Ton kommt und nicht von der Arbeitsmenge?',
+            answer: 'Dann geht es um den Umgang miteinander. Benenne das Verhalten konkret und sag, was du brauchst: „Wenn du mich vor dem Team anschreist, kann ich nicht sachlich antworten. Kritik möchte ich unter vier Augen hören.“ Wiederholen sich Abwertungen oder Einschüchterung, notiere die Vorfälle mit Datum und hol dir Unterstützung beim Betriebsrat. Der Artikel „Mobbing am Arbeitsplatz“ beschreibt, was bei Mobbing durch Vorgesetzte hilft.'
+          },
+          {
             question: 'Sollte ich wegen zu viel Druck kündigen?',
             answer: 'Das kannst nur du entscheiden. Drei Fragen helfen beim Sortieren: Hat sich nach einem klaren Gespräch etwas geändert? Leidet deine Gesundheit? Gibt es im Unternehmen noch jemanden, der etwas ändern kann? Bei gesundheitlichen Beschwerden sprich zuerst mit deiner Hausärztin oder deinem Hausarzt und triff die Entscheidung nicht an einem besonders schlechten Tag.'
           },

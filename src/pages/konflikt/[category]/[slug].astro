@@ -140,6 +140,7 @@ const jsonLd = JSON.stringify([
           {conflict.one_party?.scripts?.direkt && (
             <div class="script-variant">
               <h4 id="variante-direkt">Klar & Direkt</h4>
+              {conflict.one_party.scriptNotes?.direkt && <p class="script-note">{conflict.one_party.scriptNotes.direkt}</p>}
               <div class="script-text"><p>„{conflict.one_party.scripts.direkt}“</p></div>
               <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.direkt} aria-describedby="variante-direkt" hidden>Satz kopieren</button>
             </div>
@@ -147,6 +148,7 @@ const jsonLd = JSON.stringify([
           {conflict.one_party?.scripts?.sanft && (
             <div class="script-variant">
               <h4 id="variante-sanft">Sanft & Verbindend</h4>
+              {conflict.one_party.scriptNotes?.sanft && <p class="script-note">{conflict.one_party.scriptNotes.sanft}</p>}
               <div class="script-text"><p>„{conflict.one_party.scripts.sanft}“</p></div>
               <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.sanft} aria-describedby="variante-sanft" hidden>Satz kopieren</button>
             </div>
@@ -154,6 +156,7 @@ const jsonLd = JSON.stringify([
           {conflict.one_party?.scripts?.sachlich && (
             <div class="script-variant">
               <h4 id="variante-sachlich">Sachlich & Neutral</h4>
+              {conflict.one_party.scriptNotes?.sachlich && <p class="script-note">{conflict.one_party.scriptNotes.sachlich}</p>}
               <div class="script-text"><p>„{conflict.one_party.scripts.sachlich}“</p></div>
               <button type="button" class="copy-btn no-print" data-copy={conflict.one_party.scripts.sachlich} aria-describedby="variante-sachlich" hidden>Satz kopieren</button>
             </div>
@@ -425,6 +428,7 @@ const jsonLd = JSON.stringify([
   .answer { background: #F0F7F4; border-left: 4px solid var(--primary); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin: 0.5rem 0 1.25rem; }
   .problem-box { border-left: 4px solid var(--accent); }
   .copy-btn { font: inherit; font-size: 0.8rem; font-weight: 600; margin-top: 0.4rem; background: transparent; border: 1px solid var(--border); border-radius: 20px; padding: 0.3rem 0.8rem; cursor: pointer; color: var(--primary-dark); min-height: 44px; }
+  .script-note { font-size: 0.85rem; font-weight: 600; color: var(--text-light); margin: 0 0 0.4rem; }
   .copy-btn:hover { border-color: var(--primary-light); background: #F0F7F4; }
   .print-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 2rem 0 0; }
   .print-btn { font: inherit; font-weight: 600; background: var(--bg-white); border: 2px solid var(--primary-light); color: var(--primary-dark); border-radius: var(--radius-sm); padding: 0.6rem 1.1rem; cursor: pointer; min-height: 44px; }

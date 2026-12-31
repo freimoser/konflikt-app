@@ -1050,3 +1050,10 @@ Vorlagen Lärmprotokoll und Mobbing-Tagebuch, Abschnitt „Druck durch den Ton�
 **Offen – Betreiber:** Quelle „Mediationsgesetz § 1“ behalten? · Hilfetelefone AT/CH freigeben · Erwähnungen von außen, echtes Profil (sameAs),
 fachliche Prüfung durch eine reale Person · Cloudflare Minimum TLS 1.2 · neuer GSC-Export.
 **Hinweis:** Rechner war stark ausgelastet (fremde Playwright-Läufe im Projekt „Soi 6 Runner“), Build dauerte 12 statt 1 Minute.
+
+### Durchlauf 8 (31.12.) – Vorlagen, Eifersucht aus beiden Sichten
+- Neue Druckvorlagen `/vorlagen/laermprotokoll/` und `/vorlagen/mobbing-tagebuch/` (239 Seiten). Tool-Seiten verlinken sie über
+  `relatedConflicts`, Themen-Artikel über das neue Feld `relatedTopics` (Mobbing-Artikel). Sitemap-Liste und llms.txt ergänzt.
+- partner/eifersucht: `scriptNotes` sagt je Formulierung, für wen sie gedacht ist; Kurzantwort nennt beide Sichten.
+- chef/zu-viel-druck: neue Frage zu Druck durch den Ton, Verweis auf den Mobbing-Artikel (ist bereits als Thema verlinkt).
+- Zurückgestellt bis zum GSC-Export: 60 Ratgeber-H1 an „Ursache + was hilft“ angleichen (Massenänderung an indexierten Seiten ohne Daten).

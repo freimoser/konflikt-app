@@ -49,7 +49,7 @@ setIfMissing('/methoden/', maxDate(...methodDates));
 setIfMissing('/themen/', maxDate(...topicDates));
 const vorlagenDate = gitDate('src/data/vorlagen.js', 'src/pages/vorlagen');
 setIfMissing('/vorlagen/', vorlagenDate);
-for (const slug of ['gespraech-vorbereiten', 'familienrat-protokoll', 'wg-vereinbarung', 'vereinbarung-nach-streit']) setIfMissing(`/vorlagen/${slug}/`, vorlagenDate);
+for (const slug of ['gespraech-vorbereiten', 'familienrat-protokoll', 'wg-vereinbarung', 'vereinbarung-nach-streit', 'laermprotokoll', 'mobbing-tagebuch']) setIfMissing(`/vorlagen/${slug}/`, vorlagenDate);
 setIfMissing('/glossar/', gitDate('src/data/glossar.js', 'src/pages/glossar.astro'));
 setIfMissing('/spiel/', gitDate('src/pages/spiel/index.astro'));
 setIfMissing('/spiel/gespraechstrainer/', gitDate('src/data/trainer.js', 'src/pages/spiel/gespraechstrainer.astro'));

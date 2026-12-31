@@ -419,6 +419,12 @@ export const partnerCategory = {
           direkt: 'Ich akzeptiere nicht, dass Eifersucht zu Kontrolle wird. Wir können über Unsicherheit, Grenzen und Absprachen reden, aber Handy-Kontrollen, Kontaktverbote oder Druck sind für mich keine Lösung.',
           sachlich: 'Als du gestern mehrfach wegen meiner Nachrichten nachgefragt hast, wurde das Gespräch für mich angespannt. Lass uns klären, welche Information dir Sicherheit gibt und welche Grenze meine Privatsphäre schützt.'
         },
+        // Für wen welcher Satz gedacht ist (erscheint unter der Variantenüberschrift)
+        scriptNotes: {
+          sanft: 'Wenn du selbst eifersüchtig bist',
+          direkt: 'Wenn dein:e Partner:in dich aus Eifersucht kontrolliert',
+          sachlich: 'Wenn dein:e Partner:in eifersüchtig nachfragt',
+        },
         steps: [
           'Benenne zuerst den konkreten Anlass, nicht eine pauschale Charaktereigenschaft wie krankhaft eifersüchtig oder respektlos freiheitsliebend.',
           'Unterscheide Gefühl und Verhalten: Eifersucht darf ausgesprochen werden, Kontrolle braucht Grenzen.',

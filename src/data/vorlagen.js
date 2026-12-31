@@ -383,4 +383,119 @@ export const vorlagen = [
     ],
     relatedMethods: ['richtig-entschuldigen', 'gewaltfreie-kommunikation', 'harvard-konzept'],
   },
+  {
+    slug: 'laermprotokoll',
+    title: 'Lärmprotokoll zum Ausdrucken',
+    seoTitle: 'Lärmprotokoll Vorlage zum Ausdrucken',
+    meta: 'Lärmprotokoll als Vorlage zum Ausdrucken: Datum, Uhrzeit, Dauer, Art des Geräuschs und Auswirkung sachlich festhalten – für das Gespräch mit Nachbarn.',
+    icon: '🔊',
+    intro:
+      'Ein Lärmprotokoll hilft dir, im Gespräch konkret zu bleiben: Wann war es laut, wie lange und wie hat es dich beeinträchtigt? Drucke das Blatt aus und trage jede Störung möglichst am selben Tag ein. Schreib nur auf, was du selbst gehört hast, ohne Wertungen. Das Protokoll ersetzt das Gespräch nicht. Es macht es leichter, sachlich zu bleiben.',
+    sections: [
+      {
+        heading: '1. Bevor du anfängst',
+        hint: 'Ein Protokoll ist für wiederkehrende Störungen gedacht. Bei einem einzelnen lauten Abend reicht meist ein freundliches Wort am nächsten Tag.',
+        checks: [
+          'Ich habe meine Nachbar:innen schon einmal ruhig angesprochen oder plane das Gespräch.',
+          'Ich notiere nur, was ich selbst wahrgenommen habe.',
+          'Ich schreibe sachlich: was, wann, wie lange – ohne Vermutungen über Absichten.',
+          'Ich fühle mich sicher. Bei Drohungen oder Angst hole ich mir Unterstützung (im Notfall 110).',
+        ],
+      },
+      {
+        heading: '2. Protokoll',
+        hint: 'Eine Zeile je Störung. „Auswirkung“ meint zum Beispiel: aufgewacht, Kind konnte nicht schlafen, Telefonat abgebrochen.',
+        table: {
+          columns: ['Datum', 'Uhrzeit von – bis', 'Art des Geräuschs', 'Wo gehört (Raum)', 'Auswirkung', 'Wer hat es noch gehört?'],
+          rows: 14,
+        },
+      },
+      {
+        heading: '3. Was ich schon versucht habe',
+        hint: 'Diese Notizen helfen, wenn du später Hausverwaltung, Vermieter:in oder eine Schlichtungsstelle einbeziehst.',
+        fields: [
+          'Wann habe ich das Gespräch gesucht, und was wurde vereinbart?',
+          'Was hat sich danach geändert?',
+          'Mein nächster Schritt:',
+        ],
+        lines: 2,
+      },
+    ],
+    tips: [
+      'Zeig das Protokoll im Gespräch nicht als Anklageschrift. Nenne zwei oder drei Beispiele daraus und frag, wie ihr es gemeinsam lösen könnt.',
+      'Trage auch ruhige Tage ein, wenn sich etwas gebessert hat. Das zeigt, dass eine Absprache wirkt.',
+      'Was in eurem Haus gilt, steht meist in der Hausordnung oder im Mietvertrag. Verbindlich berät dich ein Mieterverein.',
+    ],
+    relatedConflicts: [
+      { category: 'nachbarn', slug: 'zu-laut' },
+      { category: 'nachbarn', slug: 'haustiere-stoeren' },
+      { category: 'nachbarn', slug: 'beschwert-sich-staendig' },
+      { category: 'mitbewohner', slug: 'laerm-in-der-wg' },
+    ],
+    relatedMethods: ['ich-botschaften', 'deeskalation-im-streit', 'eskalationsstufen-glasl'],
+  },
+  {
+    slug: 'mobbing-tagebuch',
+    title: 'Mobbing-Tagebuch zum Ausdrucken',
+    seoTitle: 'Mobbing-Tagebuch Vorlage zum Ausdrucken',
+    meta: 'Mobbing-Tagebuch als Vorlage zum Ausdrucken: Vorfälle mit Datum, Beteiligten, Wortlaut, Folgen und Zeug:innen sachlich dokumentieren.',
+    icon: '📓',
+    intro:
+      'Mit einem Mobbing-Tagebuch hältst du Vorfälle fest, solange die Erinnerung frisch ist. Das hilft dir, das Muster selbst klarer zu sehen, und macht deine Schilderung für Führungskraft, Betriebsrat oder Beratungsstelle nachvollziehbar. Drucke das Blatt aus, fülle für jeden Vorfall einen Block aus und bewahre es privat auf.',
+    sections: [
+      {
+        heading: '1. So führst du das Tagebuch',
+        hint: 'Je konkreter deine Notizen sind, desto leichter können andere sie nachvollziehen.',
+        checks: [
+          'Ich schreibe möglichst am selben Tag auf, was passiert ist.',
+          'Ich trenne Fakten (was wurde gesagt oder getan) von dem, wie es mir damit ging.',
+          'Ich bewahre das Tagebuch privat auf, nicht auf einem Firmenrechner oder in einem geteilten Ordner.',
+          'Bei Unsicherheit, was ich speichern oder weitergeben darf, frage ich beim Betriebsrat oder in einer Beratung nach.',
+        ],
+      },
+      {
+        heading: '2. Vorfall',
+        hint: 'Ein Block je Vorfall. Kopiere diese Seite, wenn du mehr Platz brauchst.',
+        fields: [
+          'Datum, Uhrzeit und Ort:',
+          'Wer war beteiligt, und wer hat es mitbekommen?',
+          'Was genau wurde gesagt oder getan? (möglichst wörtlich)',
+          'Welche Folgen hatte es für meine Arbeit oder meinen Tag?',
+          'Wie ging es mir danach, körperlich und seelisch?',
+          'Wem habe ich davon erzählt, und wie wurde reagiert?',
+        ],
+        lines: 2,
+      },
+      {
+        heading: '3. Übersicht',
+        hint: 'Trage jeden Vorfall zusätzlich in einer Zeile ein. So wird sichtbar, wie oft und über welchen Zeitraum etwas passiert.',
+        table: {
+          columns: ['Datum', 'Was ist passiert? (Stichwort)', 'Beteiligte', 'Zeug:innen', 'Gemeldet an'],
+          rows: 12,
+        },
+      },
+      {
+        heading: '4. Meine Ansprechpersonen',
+        hint: 'Du musst das nicht allein tragen. Notiere, an wen du dich wenden kannst.',
+        fields: [
+          'Vertrauensperson im Betrieb (z. B. Betriebsrat, Personalrat, Vertrauensstelle):',
+          'Unterstützung außerhalb (z. B. Hausärztin oder Hausarzt, Beratungsstelle, Gewerkschaft):',
+          'Mein nächster Schritt und bis wann:',
+        ],
+        lines: 2,
+      },
+    ],
+    tips: [
+      'Nicht jeder Konflikt ist Mobbing. Der Themen-Artikel „Mobbing am Arbeitsplatz“ erklärt den Unterschied und die nächsten Schritte.',
+      'Nimm Beschwerden wie Schlafprobleme, Erschöpfung oder Angst ernst und sprich mit deiner Hausärztin oder deinem Hausarzt.',
+      'Bei starker seelischer Belastung erreichst du die TelefonSeelsorge unter 0800 1110111 oder 116 123.',
+    ],
+    relatedConflicts: [
+      { category: 'kollegen', slug: 'redet-schlecht' },
+      { category: 'chef', slug: 'unfaire-behandlung' },
+      { category: 'kollegen', slug: 'keine-zusammenarbeit' },
+    ],
+    relatedTopics: ['mobbing-am-arbeitsplatz'],
+    relatedMethods: ['grenzen-setzen', 'ich-botschaften', 'eskalationsstufen-glasl'],
+  },
 ];

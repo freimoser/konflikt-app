@@ -11,6 +11,7 @@ import { getConflict } from '../data/categories/index.js';
 import { AUTHOR_SCHEMA, OPERATOR } from '../config/site';
 import { methodSources, topicSources, NO_SINGLE_SOURCE, CHECKED, TOPIC_CHECKED } from '../data/sources.js';
 import { glossar, firstSentence } from '../data/glossar.js';
+import { vorlagen } from '../data/vorlagen.js';
 import { ogImagePath } from '../data/og-pages.js';
 
 export interface Props {
@@ -38,6 +39,7 @@ const published = method.published || '2026-09-30';
 const updated = method.updated || published;
 const updatedLabel = new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 
+const topicVorlage = section === 'themen' ? vorlagen.find((v: any) => (v.relatedTopics || []).includes(method.slug)) : undefined;
 const sectionId = (i: number) => `abschnitt-${i + 1}`;
 const sources = (section === 'methoden' ? methodSources[method.slug] : topicSources[method.slug]) || [];
 // Glossarbegriffe, die auf diese Methode bzw. dieses Thema verweisen (Querverlinkung + `mentions` im Schema)
@@ -205,6 +207,10 @@ if (method.faqs?.length) {
       </section>
     )}
 
+    {topicVorlage && (
+      <p class="vorlage-link">{topicVorlage.icon} Zum Ausdrucken: <a href={`${baseUrl}/vorlagen/${topicVorlage.slug}/`}>{topicVorlage.title}</a></p>
+    )}
+
     <section id="fehler">
       <h2>Typische Fehler</h2>
       <ul>{method.pitfalls.map((p: string) => <li>{p}</li>)}</ul>
@@ -331,6 +337,8 @@ if (method.faqs?.length) {
   .check-cta { display: block; background: #FFF3E0; border: 1px solid #FFE0B2; border-radius: var(--radius-sm); padding: 1rem 1.1rem; color: var(--text); margin: 1.5rem 0; }
   .check-cta:hover { border-color: var(--accent); color: var(--text); }
   .answer { background: #F0F7F4; border-left: 4px solid var(--primary); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin: 1rem 0 1.25rem; }
+  .vorlage-link { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.75rem 1rem; }
+  .vorlage-link a { text-decoration: underline; font-weight: 600; }
   .example-note { font-size: 0.9rem; color: var(--text-light); margin: 0 0 0.75rem; }
   .sources { margin-top: 2rem; font-size: 0.9rem; }
   .sources ul { padding-left: 1.2rem; }
