@@ -7,6 +7,8 @@ export default {
   h1: 'Die 9 Eskalationsstufen nach Glasl: Wo steht dein Konflikt?',
   meta: 'Die 9 Eskalationsstufen nach Glasl mit Alltagsbeispiel: Erkenne, wo dein Konflikt steht, was jetzt hilft und ab wann Schutz vor Gespräch geht.',
   summary: 'Das Stufenmodell von Friedrich Glasl zeigt, wie Konflikte Schritt für Schritt kippen – und welche Art von Hilfe auf welcher Stufe noch trägt.',
+  // „Kurz gesagt“ auf der Seite: Definition zuerst (wer, was, wozu). Fällt auf summary zurück.
+  answer: 'Die neun Eskalationsstufen sind ein Modell des österreichischen Konfliktforschers Friedrich Glasl. Es beschreibt, wie ein Konflikt in drei Ebenen kippt: von der Verhärtung über Drohungen bis zum gemeinsamen Schaden. Auf den ersten Stufen reicht meist ein direktes Gespräch. Später braucht es eine neutrale dritte Person oder eine Entscheidung von außen.',
   origin: 'Das Modell stammt von Friedrich Glasl, einem österreichischen Konfliktforscher und Organisationsberater. Er beschreibt darin neun Stufen, auf denen Konflikte eskalieren, gegliedert in drei Ebenen, und hat es in seinem Standardwerk „Konfliktmanagement“ ausgearbeitet.',
   intro: 'Kaum ein Streit beginnt mit einem großen Knall. Meistens fängt es mit einer Kleinigkeit an: ein gereizter Ton, eine Bemerkung, die hängen bleibt. Irgendwann merkst du, dass ihr nicht mehr über die Sache sprecht, sondern darüber, wer recht hat – und später darüber, wer der schlechtere Mensch ist. Das Modell von Friedrich Glasl hilft dir, diesen Verlauf zu erkennen, während du mittendrin steckst. Es sagt dir nicht, wer schuld ist. Es zeigt dir, wo ihr gerade steht, und vor allem: welche Art von Lösung auf dieser Stufe noch realistisch ist.',
   sections: [

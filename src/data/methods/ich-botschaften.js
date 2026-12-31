@@ -8,6 +8,8 @@ export default {
   h1: 'Ich-Botschaften: So sprichst du Kritik an, ohne anzugreifen (mit Beispielen)',
   meta: 'Ich-Botschaften statt Du-Vorwürfe: Aufbau in vier Teilen, versteckte Du-Botschaften erkennen und über zehn Umformulierungen für Beziehung, Job und Familie.',
   summary: 'Mit Ich-Botschaften sprichst du an, was dich stört, ohne dein Gegenüber zu bewerten. So bleibt ihr im Gespräch statt in der Verteidigung.',
+  // „Kurz gesagt“ auf der Seite: Definition zuerst (wer, was, wozu). Fällt auf summary zurück.
+  answer: 'Eine Ich-Botschaft ist ein Satz, der beschreibt, was du beobachtest, wie es auf dich wirkt und was du dir wünschst, statt das Gegenüber zu bewerten. Das Konzept geht auf den US-amerikanischen Psychologen Thomas Gordon zurück. Beispiel: „Wenn das Geschirr stehen bleibt, ärgert mich das. Ich wünsche mir, dass wir abends gemeinsam aufräumen.“',
   origin: 'Das Konzept geht auf den US-amerikanischen Psychologen Thomas Gordon zurück. Er machte Ich-Botschaften ab den 1960er-Jahren mit seinem Elterntraining bekannt; im deutschsprachigen Raum wurde es vor allem durch sein Buch „Familienkonferenz“ verbreitet.',
   intro: 'Du willst etwas ansprechen, das dich schon länger stört. Kaum ist der erste Satz raus, verteidigt sich dein Gegenüber, holt zum Gegenschlag aus oder macht dicht. Oft liegt das weniger am Anliegen selbst als an der Form. Ein Satz wie „Du hörst mir nie zu“ klingt nach Urteil, und auf Urteile reagieren Menschen mit Abwehr. Ich-Botschaften drehen die Perspektive um: Du beschreibst, was passiert ist und was es bei dir auslöst. Inhaltlich sagst du damit genauso viel, aber dein Gegenüber kann es tatsächlich hören.',
   sections: [

@@ -12,6 +12,7 @@ const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Themen-Ratgeber',
+  numberOfItems: topics.length,
   itemListElement: topics.map((t, i) => ({
     '@type': 'ListItem',
     position: i + 1,

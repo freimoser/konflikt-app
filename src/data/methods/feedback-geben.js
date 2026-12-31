@@ -8,6 +8,8 @@ export default {
   h1: 'Feedback geben ohne Kränkung: Aufbau, Beispiele, typische Fehler',
   meta: 'Feedback geben, das ankommt: Situation, Verhalten, Wirkung, der richtige Zeitpunkt, Beispiele für Job und Alltag – und warum das Sandwich oft scheitert.',
   summary: 'Gutes Feedback beschreibt eine konkrete Situation, das beobachtete Verhalten und seine Wirkung. So kann dein Gegenüber etwas damit anfangen, statt sich verteidigen zu müssen.',
+  // „Kurz gesagt“ auf der Seite: Definition zuerst (wer, was, wozu). Fällt auf summary zurück.
+  answer: 'Feedback ist eine Rückmeldung zu einem konkreten Verhalten. Verbreitet ist der Aufbau Situation, Verhalten, Wirkung: Du nennst den Anlass, beschreibst, was du beobachtet hast, und sagst, wie es auf dich gewirkt hat. Danach folgt ein Wunsch oder eine Frage. So kann dein Gegenüber etwas damit anfangen und muss sich nicht verteidigen.',
   origin: 'Feedback ist keine Methode einer einzelnen Person, sondern eine etablierte Praxis aus Organisationsentwicklung, Führungs- und Kommunikationstrainings. Strukturen wie „Situation – Verhalten – Wirkung“ sind dort weit verbreitet und werden in vielen Varianten gelehrt.',
   intro: 'Du willst jemandem sagen, dass etwas nicht gut gelaufen ist – der Kollegin, deinem Mitbewohner, deiner Partnerin. Und schon beim Gedanken daran zögerst du: Klingt das zu hart? Wird die Person beleidigt sein? Also sagst du lieber nichts, bis es irgendwann doch aus dir herausplatzt, dann aber als Vorwurf. Feedback muss nicht kränken. Wenn du klar beschreibst, was du beobachtet hast und was es bewirkt, gibst du deinem Gegenüber etwas, womit es arbeiten kann. Das gilt für Kritik genauso wie für Anerkennung, die im Alltag oft viel zu kurz kommt.',
   sections: [

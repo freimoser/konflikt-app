@@ -982,3 +982,13 @@ gewaltfreie-kommunikation, watzlawick-axiome, ghosting (29.11.).
 
 **Offen (nächste Durchläufe):** Markenabgrenzung, „4-Ohren-Modell“, Kurzantworten der Methoden, Vergleichsartikel /methoden/, Schema-@id-Referenzen,
 Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export, Erwähnungen von außen.
+
+### Durchlauf 2 (31.12.) – KI-Suche, Marke, Schema
+- Methoden: neues Feld `answer` (42–59 Wörter, Definition zuerst: wer, was, wozu) für alle 13 Methoden; „Kurz gesagt“ nutzt es,
+  `summary` bleibt für Karten. Fakten nur aus den belegten `origin`-Feldern. Vier-Ohren-Seite nennt jetzt „4-Ohren-Modell“,
+  „Vier-Seiten-Modell“ und „Kommunikationsquadrat“ im sichtbaren Text (Titel unverändert, GSC-Daten abwarten).
+- Marke: Abschnitt „Der Name Konfliktlotse“ auf Über uns (Abgrenzung zu Schul-Konfliktlotsen, keine Beratungs-/Schlichtungsstelle),
+  Glossarbegriff „Konfliktlotsen (Schule)“, Organization mit `alternateName`, `description`, `disambiguatingDescription`.
+  Bewusst ohne Nennung von rechtohnestreit.de – Aussage über Dritte muss der Betreiber bestätigen.
+- Schema: `websiteRef` trägt Typ/Name/URL (auf allen Seiten auflösbar), `publisher` statt nackter @id in WebApplication, Krisenseite und
+  Person.worksFor, `founder` mit Typ und Name; `numberOfItems` in den ItemLists von /methoden/ und /themen/.

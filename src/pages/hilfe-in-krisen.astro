@@ -1,6 +1,6 @@
 ---
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { websiteRef, ORGANIZATION_ID } from '../data/structured-data.js';
+import { websiteRef, publisher } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { helplineSources, CHECKED } from '../data/sources.js';
 const checkedLabel = new Date(CHECKED).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -13,7 +13,7 @@ const jsonLd = JSON.stringify({
   description: 'Notruf, TelefonSeelsorge und Beratungsstellen bei akuter Gefahr, Gewalt oder seelischen Krisen.',
   lastReviewed: CHECKED,
   isPartOf: websiteRef,
-  publisher: { '@id': ORGANIZATION_ID },
+  publisher,
 });
 ---
 <BaseLayout 

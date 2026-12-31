@@ -6,7 +6,8 @@ export const ORGANIZATION_ID = `${SITE}/#organization`;
 export const WEBSITE_ID = `${SITE}/#website`;
 export const GLOSSARY_ID = `${SITE}/glossar/#begriffe`;
 /** Verweis auf die Website-Entität (Startseite definiert sie vollständig). */
-export const websiteRef = { '@id': WEBSITE_ID };
+/* Mit Typ, Name und URL, damit der Knoten auch auf Seiten auflösbar ist, die die Website nicht selbst definieren. */
+export const websiteRef = { '@type': 'WebSite', '@id': WEBSITE_ID, name: 'Konfliktlotse', url: `${SITE}/` };
 
 /** Herausgeber-Entität (Startseite). Logo ≥ 112 px, wie von Google verlangt. */
 export const organization = {
@@ -14,10 +15,13 @@ export const organization = {
   '@type': 'Organization',
   '@id': ORGANIZATION_ID,
   name: 'Konfliktlotse',
+  alternateName: 'konfliktlotse.app',
+  description: 'Deutschsprachige Ratgeber-Website für Alltagskonflikte: Gesprächspläne, Formulierungen und Methoden für Streit mit Partner:in, Familie, Nachbarn, WG und im Job.',
+  disambiguatingDescription: 'Private Ratgeber-Website. Nicht zu verwechseln mit Konfliktlotsen an Schulen, also Schüler:innen, die als Streitschlichter:innen ausgebildet sind.',
   url: `${SITE}/`,
   logo: { '@type': 'ImageObject', url: `${SITE}/logo-512.png`, width: 512, height: 512 },
   email: OPERATOR.email,
-  founder: { '@id': PERSON_ID },
+  founder: { '@type': 'Person', '@id': PERSON_ID, name: OPERATOR.name, url: `${SITE}/ueber-uns/` },
 };
 
 /** Übersichtsseite als Liste ihrer Einträge. `items`: [{ name, path }] mit Pfad ab Domain-Root. */
@@ -49,8 +53,8 @@ export function webApplication(name, path, description) {
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     url: `${SITE}${path}`,
     description,
-    publisher: { '@id': ORGANIZATION_ID },
-    isPartOf: { '@id': WEBSITE_ID },
+    publisher,
+    isPartOf: websiteRef,
   };
 }
 

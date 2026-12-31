@@ -1,6 +1,6 @@
 ---
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { ORGANIZATION_ID, websiteRef } from '../data/structured-data.js';
+import { websiteRef, publisher } from '../data/structured-data.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getAllConflicts } from '../data/categories/index.js';
 import { methods } from '../data/methods/index.js';
@@ -25,7 +25,7 @@ const jsonLd = JSON.stringify({
     name: OPERATOR.name,
     description: 'Betreiber von Konfliktlotse und inhaltlich verantwortlich für alle Texte.',
     url: `${Astro.site!.origin}${baseUrl}/ueber-uns/`,
-    worksFor: { '@id': ORGANIZATION_ID },
+    worksFor: publisher,
     address: { '@type': 'PostalAddress', addressLocality: 'München', addressCountry: 'DE' },
   },
   about: websiteRef,
@@ -95,6 +95,18 @@ const jsonLd = JSON.stringify({
     <p>
       Wenn dir ein Fehler auffällt oder eine Formulierung in der Praxis nicht funktioniert hat, sag uns Bescheid – wir
       überarbeiten Inhalte laufend.
+    </p>
+
+    <h2 id="name">Der Name „Konfliktlotse“</h2>
+    <p>
+      Ein Lotse begleitet ein Schiff durch schwieriges Fahrwasser und geht danach wieder von Bord. So ist diese Website
+      gemeint: Sie hilft dir, ein schwieriges Gespräch vorzubereiten. Führen und entscheiden musst du es selbst.
+    </p>
+    <p>
+      Das Wort gibt es auch anderswo. An vielen Schulen heißen Schüler:innen so, die als Streitschlichter:innen
+      ausgebildet sind und bei Streit auf dem Schulhof vermitteln. Diese Website ist kein Schulprogramm und bildet
+      niemanden aus. konfliktlotse.app ist ein privates Online-Angebot mit Gesprächshilfen für Alltagskonflikte von
+      Erwachsenen. Es ist keine Beratungsstelle, keine Mediation und keine Schlichtungsstelle.
     </p>
 
     <h2>Wer dahintersteht</h2>

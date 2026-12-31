@@ -108,7 +108,7 @@ if (method.faqs?.length) {
       <p class="method-date">KI-gestützt erstellt, verantwortet von <a href={`${baseUrl}/ueber-uns/`} rel="author">{OPERATOR.name}</a> · Aktualisiert am <time datetime={updated}>{updatedLabel}</time></p>
     </header>
 
-    <p class="answer"><strong>Kurz gesagt:</strong> {method.summary}</p>
+    <p class="answer"><strong>Kurz gesagt:</strong> {method.answer || method.summary}</p>
 
     <p class="lead">{method.intro}</p>
 

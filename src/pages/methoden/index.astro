@@ -10,6 +10,7 @@ const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Methoden der Konfliktlösung',
+  numberOfItems: methods.length,
   itemListElement: methods.map((m, i) => ({
     '@type': 'ListItem',
     position: i + 1,
