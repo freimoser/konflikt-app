@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-12-31',
   slug: 'mobbing-am-arbeitsplatz',
   title: 'Mobbing am Arbeitsplatz',
   seoTitle: 'Mobbing am Arbeitsplatz: Was du tun kannst', // <title> (≤ 44 Zeichen), Suchbegriff vorn
@@ -162,7 +162,7 @@ export default {
     },
     {
       question: 'Ist Mobbing strafbar?',
-      answer: 'In Deutschland gibt es keinen eigenen Straftatbestand „Mobbing“. Einzelne Handlungen, die beim Mobbing vorkommen, etwa Beleidigungen, Bedrohungen, Nachstellung oder körperliche Übergriffe, können aber strafbar sein. Ob das in deinem Fall zutrifft, kann eine Fachanwältin oder ein Fachanwalt einschätzen. Bei Bedrohung oder Gewalt wende dich an die Polizei.',
+      answer: 'Das hängt vom einzelnen Verhalten ab und lässt sich hier nicht beurteilen. Diese Seite gibt keine rechtliche Einschätzung. Eine Fachanwältin oder ein Fachanwalt für Arbeitsrecht, deine Gewerkschaft oder der Betriebsrat können deinen Fall einordnen. Bei Bedrohung oder Gewalt wende dich an die Polizei (110).',
     },
     {
       question: 'Soll ich wegen Mobbing kündigen?',

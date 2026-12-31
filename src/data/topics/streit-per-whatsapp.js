@@ -1,5 +1,6 @@
 export default {
   published: '2026-09-30',
+  updated: '2026-12-31',
   slug: 'streit-per-whatsapp',
   title: 'Streit per WhatsApp',
   kicker: 'Kommunikation',
@@ -64,7 +65,7 @@ export default {
       heading: 'Nicht nachts antworten und keine Screenshots weiterleiten',
       paragraphs: [
         'Späte Abende sind für Chat-Streits besonders riskant. Du bist müde, die Selbstkontrolle lässt nach, Gedanken kreisen, und eine Nachricht, die um Mitternacht völlig angemessen wirkt, liest sich am nächsten Morgen oft ganz anders. Wenn dich eine Nachricht spät aufwühlt, schreib deine Antwort höchstens in die Notizen-App, nicht in den Chat. Lies sie am nächsten Tag noch einmal und entscheide dann, ob und was du schickst. Du kannst auch kurz signalisieren, dass du dich später meldest: „Ich habe deine Nachricht gesehen und möchte in Ruhe antworten. Ich melde mich morgen.“',
-        'Ein zweiter Brandbeschleuniger ist das Weiterleiten von Screenshots. Es ist verlockend, sich bei Freund:innen Bestätigung zu holen oder einen privaten Chat in einer Gruppe zu zeigen. Für die andere Person ist das aber ein Vertrauensbruch, oft schlimmer als der eigentliche Streit. Private Nachrichten ohne Zustimmung weiterzugeben, kann zudem Persönlichkeitsrechte berühren. Wenn du Rat brauchst, beschreib die Situation lieber in eigenen Worten. Anders ist es, wenn du bedroht oder belästigt wirst: Dann ist das Sichern von Nachrichten wichtig, um dich zu schützen, aber als Beweis für Polizei oder Beratungsstelle, nicht zum Herumzeigen.',
+        'Ein zweiter Brandbeschleuniger ist das Weiterleiten von Screenshots. Es ist verlockend, sich bei Freund:innen Bestätigung zu holen oder einen privaten Chat in einer Gruppe zu zeigen. Für die andere Person ist das aber ein Vertrauensbruch, oft schlimmer als der eigentliche Streit. Wenn du Rat brauchst, beschreib die Situation lieber in eigenen Worten. Anders ist es, wenn du bedroht oder belästigt wirst: Dann ist das Sichern von Nachrichten wichtig, um dich zu schützen, aber als Beweis für Polizei oder Beratungsstelle, nicht zum Herumzeigen.',
       ],
     },
     {
@@ -116,7 +117,7 @@ export default {
     },
     {
       question: 'Darf ich Screenshots von einem Chat weiterleiten?',
-      answer: 'Private Nachrichten ohne Zustimmung weiterzugeben, verletzt meist das Vertrauen und kann auch Persönlichkeitsrechte berühren. Anders ist es bei Bedrohungen oder Belästigung: Dann solltest du Nachrichten sichern und sie Polizei oder einer Beratungsstelle zeigen.',
+      answer: 'Private Nachrichten ohne Zustimmung weiterzugeben, verletzt meist das Vertrauen. Anders ist es bei Bedrohungen oder Belästigung: Dann solltest du Nachrichten sichern und sie Polizei oder einer Beratungsstelle zeigen.',
     },
   ],
   relatedConflicts: [

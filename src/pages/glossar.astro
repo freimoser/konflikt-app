@@ -37,7 +37,7 @@ const jsonLd = JSON.stringify({
     '@id': `${pageUrl}#${g.slug}`,
     name: g.term,
     inDefinedTermSet: { '@id': GLOSSARY_ID },
-    ...(g.wikipedia ? { sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(g.wikipedia.replace(/ /g, '_'))}`, `https://www.wikidata.org/wiki/${g.wikidata}`] } : {}),
+    ...(g.wikipedia ? { sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(g.wikipedia.replace(/ /g, '_'))}`, ...(g.wikidata ? [`https://www.wikidata.org/wiki/${g.wikidata}`] : [])] } : {}),
     description: g.definition,
     url: `${pageUrl}#${g.slug}`,
   })),
@@ -104,7 +104,11 @@ const breadcrumbs = [{ label: 'Start', url: '/' }, { label: 'Glossar' }];
   .az { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 1.25rem 0; position: sticky; top: 56px; background: var(--bg); padding: 0.5rem 0; z-index: 5; }
   .az a { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-white); font-weight: 700; color: var(--primary-dark); }
   .az a:hover { border-color: var(--primary-light); }
-  .letter { scroll-margin-top: 110px; }
+  .letter, .entry { scroll-margin-top: 64px; } /* zusätzlich zur Kopfleiste: klebende A–Z-Leiste */
+  @media (max-width: 520px) {
+    .az { top: 0; } /* Kopfleiste klebt mobil nicht */
+    .letter, .entry { scroll-margin-top: 150px; } /* A–Z-Leiste bricht mobil auf bis zu drei Zeilen um */
+  }
   .letter h2 { font-size: 1.6rem; color: var(--primary); border-bottom: 2px solid var(--border); padding-bottom: 0.25rem; }
   .entry { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.9rem 1.1rem; margin: 0.75rem 0; scroll-margin-top: 110px; }
   .entry:target { border-color: var(--accent); box-shadow: 0 0 0 3px #FFE0B2; }

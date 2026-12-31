@@ -5,7 +5,7 @@ export default {
     causes: 'Warum sich manche Mitbewohner:innen einfach bedienen',
     mistakes: 'Zettel am Kühlschrank, Sammelliste, Vergeltung: Was nicht hilft',
     strategy: 'Früh ansprechen und sichtbare Regeln für Fächer und Vorrat finden',
-    examples: 'Aufschnitt, Shampoo, Dauerproblem: Wie drei WGs Regeln fanden',
+    examples: 'Aufschnitt, Shampoo, Dauerproblem: drei Beispiele für WG-Regeln',
     help: 'Wenn Geld oder Wertsachen fehlen oder jemand dein Zimmer betritt',
   },
   'mitbewohner/laerm-in-der-wg': {
@@ -37,7 +37,7 @@ export default {
     causes: 'Warum eine WG irgendwann nicht mehr passt',
     mistakes: 'Per Nachricht, mit Halbwissen, unter Druck: Fehler beim Auszug',
     strategy: 'Vertrag prüfen, offen sprechen, Nachfolge und Übergabe regeln',
-    examples: 'Wie Jonas, Miriam und eine Vierer-WG den Auszug angingen',
+    examples: 'Drei Beispiele: So lässt sich ein Auszug ansprechen',
     help: 'Wann Mieterverein, Mediation oder Polizei die richtige Adresse sind',
   },
 };

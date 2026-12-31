@@ -45,7 +45,7 @@ export const topics = [
 // Saison-Fenster (Monate 1–12, inklusive): Saison-Themen werden nur in diesem Zeitraum
 // hervorgehoben. Maßgeblich ist das Build-Datum – regelmäßig deployen hält das aktuell.
 const SEASONS = {
-  weihnachten: { from: 9, to: 12 }, // ab September: Google braucht Vorlauf zum Indexieren
+  weihnachten: { from: 9, to: 12, toDay: 26 }, // ab September: Google braucht Vorlauf zum Indexieren; nach den Feiertagen ist Schluss
   sommer: { from: 5, to: 8 },
 };
 
@@ -53,6 +53,7 @@ export function isInSeason(season, date = new Date()) {
   const win = SEASONS[season];
   if (!win) return false;
   const m = date.getMonth() + 1;
+  if (m === win.to && win.toDay && date.getDate() > win.toDay) return false;
   return m >= win.from && m <= win.to;
 }
 

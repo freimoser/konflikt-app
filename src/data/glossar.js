@@ -18,8 +18,7 @@ export const glossar = [
   {
     slug: 'allparteilichkeit',
     term: 'Allparteilichkeit',
-    wikipedia: 'Allparteilichkeit', // sameAs, geprüft 2026-11-29 (de.wikipedia, Q3149193)
-    wikidata: 'Q3149193',
+    wikipedia: 'Allparteilichkeit', // sameAs, geprüft 2026-11-29 (de.wikipedia); Wikidata Q3149193 heißt „Unparteilichkeit“ und bleibt deshalb weg
     definition:
       'Allparteilichkeit ist die Haltung, mit der eine vermittelnde Person allen Konfliktbeteiligten gleichermaßen zugewandt ist. Anders als bei Neutralität hält sie sich nicht einfach heraus, sondern setzt sich aktiv dafür ein, dass jede Seite gehört und verstanden wird. Beispiel: Du schlichtest zwischen zwei Geschwistern und fasst die Sicht beider fair zusammen, ohne ein Urteil zu fällen.',
     topic: 'streit-schlichten',
@@ -348,8 +347,7 @@ export const glossar = [
   {
     slug: 'mikromanagement',
     term: 'Mikromanagement',
-    wikipedia: 'Micromanagement', // sameAs, geprüft 2026-11-29 (de.wikipedia, Q1639826)
-    wikidata: 'Q1639826',
+    // kein sameAs: de.wikipedia „Micromanagement“ und Q1639826 meinen den Computerspiel-Begriff (geprüft 2026-12-30)
     definition:
       'Führungsstil, bei dem eine Führungskraft Aufgaben bis ins Detail vorgibt und kontrolliert, statt Ziele zu vereinbaren und Verantwortung zu übergeben. Mitarbeitende erleben das oft als Misstrauen. Häufige Ursachen sind Unsicherheit, Druck von oben oder unklare Erwartungen.',
     conflicts: [{ category: 'chef', slug: 'mikromanagement' }, { category: 'chef', slug: 'unklare-erwartungen' }],

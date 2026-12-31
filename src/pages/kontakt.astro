@@ -14,7 +14,7 @@ import { OPERATOR } from '../config/site';
       hat? Schreib uns gern eine E-Mail:
     </p>
     <p class="contact-mail">
-      <a href={`mailto:${OPERATOR.email}?subject=Konfliktlotse`}>{OPERATOR.email}</a>
+      <Fragment set:html="<!--email_off-->" /><a href={`mailto:${OPERATOR.email}?subject=Konfliktlotse`}>{OPERATOR.email}</a><Fragment set:html="<!--/email_off-->" />
     </p>
 
     <h2>Worüber wir uns besonders freuen</h2>

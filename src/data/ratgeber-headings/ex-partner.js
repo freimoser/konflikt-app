@@ -5,7 +5,7 @@ export default {
     causes: 'Warum der Eltern-Chat nach der Trennung so leicht entgleist',
     mistakes: 'Rechtfertigen, sofort antworten, Kinder hineinziehen',
     strategy: 'Kurz und klar antworten, Vorwürfe stehen lassen, Kanäle ordnen',
-    examples: 'Wie Julia, Deniz und Anna ihre Nachrichten verändert haben',
+    examples: 'Drei Beispiele: So werden Nachrichten sachlicher',
     help: 'Wenn Schreiben nicht reicht: Familienberatung, Mediation, Schutz',
   },
   'ex-partner/streit-bei-der-uebergabe': {
@@ -21,7 +21,7 @@ export default {
     causes: 'Woher Abwertungen und Ausfragen nach der Trennung kommen',
     mistakes: 'Zurückschlagen, nachforschen, schweigen: Was nicht hilft',
     strategy: 'Dein Kind entlasten, mit dem anderen Elternteil sachlich reden',
-    examples: 'Was Mias Mutter, Tom und Aylin konkret getan haben',
+    examples: 'Drei Beispiele: Was du konkret tun kannst',
     help: 'Wenn dein Kind dauerhaft belastet wirkt: Beratung und Schutz',
   },
   'ex-partner/kosten-fuer-die-kinder': {
@@ -45,7 +45,7 @@ export default {
     causes: 'Warum sich ein gemeinsamer Freundeskreis so schwer teilen lässt',
     mistakes: 'Ausfragen, Lager bilden, Szenen auf Feiern',
     strategy: 'Niemand muss sich entscheiden: eigene Freundschaften pflegen',
-    examples: 'Wie drei Getrennte mit dem Freundeskreis umgegangen sind',
+    examples: 'Drei Beispiele für den Umgang mit dem Freundeskreis',
     help: 'Isolation, Überwachung, Krise: Wann du dir Hilfe holen solltest',
   },
 };

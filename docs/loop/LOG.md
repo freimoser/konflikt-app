@@ -955,3 +955,30 @@ Kein Critical. Keine neueren GSC-Daten als 01.12. (Export steht aus).
 
 **Korrektur zum Nachtrag 01.12.:** Veraltetes lastmod als Ursache der 87 nie gecrawlten /konflikt/-URLs ist nicht belegt
 (nie gecrawlte URLs brauchen kein neues Datum). Wahrscheinlicher: geringer Crawl-Bedarf bei junger Domain.
+
+---
+
+## 2026-12-31 – Audit-Befunde beheben, Durchlauf 1 (Regelverstöße, Hilfetelefone, Mobil)
+**Inhalt/Regeln**
+- Rechtsaussagen entfernt: chef/zu-viel-druck (5 FAQ + Hilfe-Absatz), chef/unfaire-behandlung (Sicherheit, Hilfe, FAQ Vetternwirtschaft),
+  chef/gehalt-abgelehnt, chef/mikromanagement, themen/mobbing-am-arbeitsplatz („strafbar“), themen/streit-per-whatsapp. Antworten verweisen
+  jetzt auf Betriebsrat, Gewerkschaft, Beratung. „Sollte ich kündigen?“ ohne pauschales „Ja“.
+- `validate-data.mjs`: neue Prüfung `checkLegal` (unwirksam, strafbar, AGG, §, Mietminderung, fristlos … – Fragen ausgenommen). Bricht den Build.
+- Beispiele: Hinweis „Die Beispiele sind ausgedacht …“ auf allen 79 Ratgebern; 17 Überschriften, die Beispiele als geschehen darstellten,
+  neutral formuliert; Über uns erklärt die Kennzeichnung.
+- Hilfetelefone: `CrisisNotice` zeigt je Kategorie Nummern aus der geprüften Liste – partner und ex-partner: 116 016 / 0800 1239900;
+  kinder: 116 111 / 0800 111 0550 (Tool- und Ratgeberseiten, ohne Zeitangaben).
+- Glossar: sameAs „Mikromanagement“ entfernt (Computerspiel-Begriff), „Allparteilichkeit“ ohne Wikidata. Kleine Textfehler (um um, *Wirkung*,
+  „Dieses Tool“ im Ratgeber) behoben.
+
+**Mobil/Bedienung**
+- Kopfleiste ≤520 px zweizeilig und nicht klebend: kein seitlicher Überlauf bei 320 px (gemessen: scrollWidth = 320), „Üben“ sichtbar,
+  Suche mit 44 px Tippfläche. Global `scroll-padding-top` für Sprungmarken; Glossar-Offsets angepasst.
+- Saison-Banner endet am 26.12. (`toDay`), Kopier-Knöpfe per `aria-describedby` unterscheidbar.
+- E-Mail-Links in `<!--email_off-->` gesetzt (Impressum, Datenschutz, Kontakt, Feedback) – Cloudflare-Verschleierung greift dort nicht mehr.
+
+**Daten:** `updated` gesetzt für die geänderten Chef-Seiten und zwei Themen (31.12.), nachgetragen für nachbarn/zu-laut (01.12.),
+gewaltfreie-kommunikation, watzlawick-axiome, ghosting (29.11.).
+
+**Offen (nächste Durchläufe):** Markenabgrenzung, „4-Ohren-Modell“, Kurzantworten der Methoden, Vergleichsartikel /methoden/, Schema-@id-Referenzen,
+Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export, Erwähnungen von außen.

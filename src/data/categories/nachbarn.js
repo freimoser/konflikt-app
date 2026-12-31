@@ -9,6 +9,7 @@ export const nachbarnCategory = {
   conflicts: [
     {
       slug: 'zu-laut',
+      updated: '2026-12-01',
       title: 'Nachbar:in ist zu laut',
       icon: '🔊',
       summary: 'Musik, Schritte, Gespräche oder Partys dringen durch Wand, Decke oder Treppenhaus. Du brauchst Ruhe, willst aber keinen Hauskrieg starten.',

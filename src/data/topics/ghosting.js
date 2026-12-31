@@ -1,5 +1,6 @@
 export default {
   published: '2026-10-26',
+  updated: '2026-11-29',
   slug: 'ghosting',
   title: 'Ghosting',
   seoTitle: 'Ghosting: Bedeutung und wie du reagierst', // <title> (≤ 44 Zeichen), Suchbegriff vorn

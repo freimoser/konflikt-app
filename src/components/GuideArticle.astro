@@ -71,7 +71,7 @@ const schemas: object[] = [
     dateModified: updated,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${Astro.site!.origin}${pageUrl}` },
     isPartOf: websiteRef,
-    ...(aboutTerm ? { about: { '@type': 'Thing', name: aboutTerm.term, sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(aboutTerm.wikipedia.replace(/ /g, '_'))}`, `https://www.wikidata.org/wiki/${aboutTerm.wikidata}`] } } : {}),
+    ...(aboutTerm ? { about: { '@type': 'Thing', name: aboutTerm.term, sameAs: [`https://de.wikipedia.org/wiki/${encodeURIComponent(aboutTerm.wikipedia.replace(/ /g, '_'))}`, ...(aboutTerm.wikidata ? [`https://www.wikidata.org/wiki/${aboutTerm.wikidata}`] : [])] } } : {}),
     ...(glossaryTerms.length ? { mentions: glossaryTerms.map((g: any) => ({ '@type': 'DefinedTerm', '@id': `${Astro.site!.origin}/glossar/#${g.slug}`, name: g.term, url: `${Astro.site!.origin}/glossar/#${g.slug}`, inDefinedTermSet: { '@id': GLOSSARY_ID } })) } : {}),
     author: AUTHOR_SCHEMA,
     ...(sources.length ? { citation: sources.map((q: any) => (q.url ? { '@type': 'CreativeWork', name: q.text, url: q.url } : q.text)) } : {}),

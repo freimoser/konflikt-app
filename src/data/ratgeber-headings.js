@@ -48,7 +48,7 @@ export const ratgeberHeadingsBase = {
     causes: 'Warum Geschwister so oft aneinandergeraten',
     mistakes: 'Was Eltern beim Schlichten oft falsch machen',
     strategy: 'Wann Eltern eingreifen sollten und wie sie fair schlichten',
-    examples: 'Wie Familien den Dauerstreit entschärft haben',
+    examples: 'Beispiele: So lässt sich der Dauerstreit entschärfen',
     help: 'Erziehungsberatung, Jugendamt, Kinderschutz: Hilfe von außen',
   },
   'vermieter/schimmel': {
@@ -56,7 +56,7 @@ export const ratgeberHeadingsBase = {
     causes: 'Warum der Streit um Schimmel so schnell persönlich wird',
     mistakes: 'Schuldfrage, Überstreichen, Drohungen: Was die Klärung blockiert',
     strategy: 'Dokumentieren, schriftlich melden, Ortstermin vorschlagen',
-    examples: 'Drei Schimmelfälle und wie Mieter:innen reagiert haben',
+    examples: 'Drei Schimmel-Beispiele und mögliche Reaktionen',
     help: 'Wer bei Schimmel rechtlich und fachlich weiterhilft',
   },
   'mitbewohner/putzplan-ignoriert': {
@@ -64,7 +64,7 @@ export const ratgeberHeadingsBase = {
     causes: 'Warum sich nicht alle an den Putzplan halten',
     mistakes: 'Woran Gespräche über den Putzplan häufig scheitern',
     strategy: 'So erarbeitet ihr gemeinsam einen fairen Putzplan',
-    examples: 'Wie drei WGs den Haushaltsstreit angegangen sind',
+    examples: 'Drei Beispiele: So kann eine WG den Haushaltsstreit angehen',
     help: 'Wenn es um mehr als den Abwasch geht: Hilfe und Beratung',
   },
   'nachbarn/haustiere-stoeren': {
@@ -112,7 +112,7 @@ export const ratgeberHeadingsBase = {
     causes: 'Liegen geblieben oder strittig: Gründe für die Verzögerung',
     mistakes: 'Schweigen, Drohen, vorschnell zustimmen: häufige Fehler',
     strategy: 'So fragst du mit Unterlagen schriftlich nach der Kaution',
-    examples: 'Wie Jana, Tobias und Aylin nachgehakt haben',
+    examples: 'Drei Beispiele: So kannst du nachhaken',
     help: 'Wo du dich zur Kaution beraten lassen kannst',
   },
   'geschwister/streit-ums-erbe': {
@@ -120,7 +120,7 @@ export const ratgeberHeadingsBase = {
     causes: 'Beim Erben geht es selten nur ums Geld',
     mistakes: 'Was Erbstreit unter Geschwistern verschärft',
     strategy: 'Tempo drosseln, Themen trennen, Einsatz anerkennen',
-    examples: 'Elternhaus, Pflegezeit, Schmuck: drei Geschwistergeschichten',
+    examples: 'Elternhaus, Pflegezeit, Schmuck: drei Beispiele',
     help: 'Notariat, Mediation, Trauergruppen: Wer euch unterstützt',
   },
   'kinder/ausgehzeiten': {

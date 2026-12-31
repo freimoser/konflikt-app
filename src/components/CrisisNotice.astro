@@ -2,9 +2,29 @@
 export interface Props {
   /** Konfliktspezifischer Sicherheitstext (Feld `safety`), ganzer Absatz. */
   context?: string;
+  /** Kategorie-ID: blendet passende Hilfetelefone ein (nur Nummern aus der geprüften Liste, ohne Zeitangaben). */
+  category?: string;
 }
 
-const { context } = Astro.props;
+const { context, category } = Astro.props;
+const HELPLINES: Record<string, { lead: string; lines: { label: string; number: string }[] }> = {
+  partner: {
+    lead: 'Bei Gewalt, Drohungen oder Kontrolle in der Beziehung:',
+    lines: [
+      { label: 'Hilfetelefon „Gewalt gegen Frauen“', number: '116 016' },
+      { label: 'Hilfetelefon „Gewalt an Männern“', number: '0800 1239900' },
+    ],
+  },
+  kinder: {
+    lead: 'Nummer gegen Kummer, kostenlos und anonym:',
+    lines: [
+      { label: 'Kinder- und Jugendtelefon', number: '116 111' },
+      { label: 'Elterntelefon', number: '0800 111 0550' },
+    ],
+  },
+};
+HELPLINES['ex-partner'] = HELPLINES.partner;
+const helpline = category ? HELPLINES[category] : undefined;
 const baseUrl = import.meta.env.BASE_URL;
 const hilfeUrl = `${baseUrl}/hilfe-in-krisen/`.replace(/\/\/+/g, '/');
 ---
@@ -14,6 +34,9 @@ const hilfeUrl = `${baseUrl}/hilfe-in-krisen/`.replace(/\/\/+/g, '/');
       <p class="crisis-title"><strong>Ist das noch ein Alltagskonflikt?</strong></p>
       <p>{context}</p>
       <p class="crisis-link">Bei Gewalt, Bedrohung oder Angst: <a href={hilfeUrl}>Hilfe in Krisen finden</a> · Notruf <a href="tel:110">110</a></p>
+      {helpline && (
+        <p class="crisis-link">{helpline.lead}{helpline.lines.map((l, i) => <>{i > 0 ? ' · ' : ' '}{l.label}{' '}<a href={`tel:${l.number.replace(/\s/g, '')}`}>{l.number}</a></>)}</p>
+      )}
     </>
   ) : (
     <p>

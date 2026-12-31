@@ -155,7 +155,7 @@ const jsonLd = JSON.stringify(schemas);
       </div>
     )}
 
-    {conflict.safety && <CrisisNotice context={conflict.safety} />}
+    {conflict.safety && <CrisisNotice context={conflict.safety} category={category.id} />}
 
     <div class="tool-promo">
       <div class="tool-promo-content">
@@ -221,6 +221,7 @@ const jsonLd = JSON.stringify(schemas);
       {article.examples && article.examples.length > 0 && (
         <section id="beispiele">
           <h2>{H.examples}</h2>
+          <p class="basis-note">Die Beispiele sind ausgedacht. Sie zeigen, wie ein Vorgehen aussehen kann, und sind keine Berichte echter Personen.</p>
           <ul>
             {article.examples.map(ex => <li>{ex}</li>)}
           </ul>
@@ -299,7 +300,6 @@ const jsonLd = JSON.stringify(schemas);
   .toc-title { font-weight: 700; margin: 0 0 0.4rem; }
   .toc ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.25rem; }
   .toc a { text-decoration: underline; text-decoration-color: var(--border); }
-  .content-body section { scroll-margin-top: 70px; }
   .editorial-note { font-size: 0.85rem; color: var(--text-light); margin-top: 1.5rem; }
   .editorial-note a { text-decoration: underline; }
   .article-date { font-size: 0.85rem; color: var(--text-light); margin: 0.5rem 0 0; }

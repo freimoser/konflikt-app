@@ -29,7 +29,7 @@ export default {
     causes: 'Gelernte Strenge, eigene Themen, alte Rollen: Woher Kritik kommt',
     mistakes: 'Gegenargument, Ausbruch, Gegenkritik: Was das Muster nährt',
     strategy: 'Innere Haltung, ein klares Gespräch, gleiche Reaktion im Alltag',
-    examples: 'Körper, Enkel, Unordnung: Wie drei Erwachsene reagiert haben',
+    examples: 'Körper, Enkel, Unordnung: drei Beispiele für eine Antwort',
     help: 'Wenn Kritik zur Abwertung wird: Beratung, Abstand, Schutz',
   },
   'eltern/respektieren-grenzen-nicht': {

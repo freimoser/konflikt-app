@@ -5,7 +5,7 @@ export default {
     causes: 'Warum Mängelmeldungen liegen bleiben',
     mistakes: 'Nur telefonieren, plötzlich explodieren, eigenmächtig handeln',
     strategy: 'Mangel dokumentieren, freundlich nachfragen, Absprachen festhalten',
-    examples: 'Heizung, Fenster, Wasserhahn: Wie Mieter:innen nachgehakt haben',
+    examples: 'Heizung, Fenster, Wasserhahn: drei Beispiele zum Nachhaken',
     help: 'Wann Mieterverein, Beratung oder Notruf die richtige Adresse sind',
   },
   'vermieter/kommt-unangemeldet': {
@@ -21,7 +21,7 @@ export default {
     causes: 'Warum ein Brief zur Mieterhöhung so viel Unsicherheit auslöst',
     mistakes: 'Wütend antworten, liegen lassen, spontan zustimmen',
     strategy: 'Erst prüfen lassen, dann mit Fragen ins Gespräch gehen',
-    examples: 'Leonie, Emre und ein älterer Mieter: drei Gesprächsverläufe',
+    examples: 'Leonie, Emre und ein älterer Mieter: drei Beispielgespräche',
     help: 'Wer die Erhöhung prüft und wann ein Gespräch nicht mehr reicht',
   },
 };

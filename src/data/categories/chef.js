@@ -112,7 +112,7 @@ export const chefCategory = {
           },
           {
             question: 'Kann ich das Problem auch schriftlich ansprechen?',
-            answer: 'Schriftlich ist oft missverständlich. Nutze eine E-Mail nur, um um ein persönliches oder telefonisches Gespräch zu bitten.'
+            answer: 'Schriftlich ist oft missverständlich. Nutze eine E-Mail nur für die Bitte um ein persönliches oder telefonisches Gespräch.'
           },
           {
             question: 'Was tun, wenn meine Ideen von Kollegen als ihre eigenen ausgegeben werden?',
@@ -127,6 +127,7 @@ export const chefCategory = {
     },
     {
       slug: 'zu-viel-druck',
+      updated: '2026-12-31',
       title: 'Zu viel Druck und Überstunden',
       icon: '😰',
       summary: 'Die Arbeit nimmt überhand – ständige Überstunden und unrealistische Deadlines zehren an deinen Kräften.',
@@ -221,27 +222,27 @@ export const chefCategory = {
           'Beispiel 1: Der Chef kommt mit einer „dringenden“ Zusatzaufgabe. Deine Antwort: „Gerne übernehme ich das. Damit verschiebt sich die Deadline für Projekt X allerdings auf nächsten Mittwoch. Ist das für dich in Ordnung?“',
           'Beispiel 2: Eine Anfrage für Wochenendarbeit. Deine Antwort: „Am Wochenende bin ich privat eingebunden und nicht erreichbar. Ich setze mich am Montagmorgen als Erstes an diese Aufgabe.“'
         ],
-        help: 'Wenn die Überlastung bereits zu körperlichen oder psychischen Symptomen wie Schlafstörungen, Tinnitus, Magenproblemen oder ständiger Niedergeschlagenheit geführt hat, ist der erste Weg der zum Hausarzt. Gesundheit geht immer vor. Wenn das Unternehmen systematisch Arbeitszeitgesetze bricht (z.B. Missachtung der Ruhezeiten) und Gespräche verweigert, ist der Betriebsrat oder im Extremfall die Gewerbeaufsicht einzuschalten.',
+        help: 'Wenn die Überlastung bereits zu körperlichen oder psychischen Symptomen wie Schlafstörungen, Tinnitus, Magenproblemen oder ständiger Niedergeschlagenheit geführt hat, ist der erste Weg der zum Hausarzt. Gesundheit geht immer vor. Wenn Gespräche verweigert werden und du den Eindruck hast, dass Arbeits- und Ruhezeiten dauerhaft nicht eingehalten werden, sind Betriebsrat, Gewerkschaft oder eine arbeitsrechtliche Beratung die richtigen Anlaufstellen. Diese Seite gibt keine rechtliche Einschätzung.',
         faqs: [
           {
             question: 'Darf ich Überstunden einfach verweigern?',
-            answer: 'Wenn es keine vertragliche oder tarifliche Regelung gibt und kein absoluter betrieblicher Notfall vorliegt, bist du grundsätzlich nur zur vertraglichen Arbeitszeit verpflichtet. Es ist ratsam, dies professionell zu kommunizieren.'
+            answer: 'Das hängt von deinem Arbeitsvertrag, einem möglichen Tarifvertrag und Betriebsvereinbarungen ab. Diese Seite kann das für deinen Fall nicht beurteilen. Verbindlich klären das der Betriebsrat, deine Gewerkschaft oder eine arbeitsrechtliche Beratung. Für das Gespräch gilt unabhängig davon: Sag früh und sachlich, was du schaffst und was liegen bleibt.'
           },
           {
-            question: 'Was ist ein betrieblicher Notfall?',
-            answer: 'Ein Brand, eine Überschwemmung oder ein unvorhersehbarer Systemausfall. „Schlechte Planung des Chefs“ ist juristisch kein betrieblicher Notfall.'
+            question: 'Wie sage ich Nein zu Überstunden, ohne unkollegial zu wirken?',
+            answer: 'Nenne, was du bis wann schaffst, und gib eine Wahl zurück: „Bis Donnerstag schaffe ich A oder B. Was hat Vorrang?“ Die Entscheidung über die Reihenfolge bleibt bei deinem Chef, und du hast trotzdem eine Grenze gesetzt.'
           },
           {
             question: 'Mein Chef sagt, Überstunden sind mit dem Gehalt abgegolten.',
-            answer: 'Solche Pauschalklauseln in Arbeitsverträgen sind oft unwirksam. Es muss klar definiert sein, wie viele Überstunden maximal abgegolten sind.'
+            answer: 'Ob das in deinem Fall gilt, steht in deinem Vertrag und lässt sich nur rechtlich prüfen. Das kann diese Seite nicht. Frag beim Betriebsrat, bei deiner Gewerkschaft oder bei einer arbeitsrechtlichen Beratung nach. Im Gespräch kannst du unabhängig davon ansprechen, wie viele Stunden es zuletzt waren und was das mit deiner Arbeit macht.'
           },
           {
             question: 'Sollte ich wegen zu viel Druck kündigen?',
-            answer: 'Wenn Gespräche nichts bringen, die Kultur toxisch ist und deine Gesundheit leidet: Ja. Kein Job ist ein Burnout wert.'
+            answer: 'Das kannst nur du entscheiden. Drei Fragen helfen beim Sortieren: Hat sich nach einem klaren Gespräch etwas geändert? Leidet deine Gesundheit? Gibt es im Unternehmen noch jemanden, der etwas ändern kann? Bei gesundheitlichen Beschwerden sprich zuerst mit deiner Hausärztin oder deinem Hausarzt und triff die Entscheidung nicht an einem besonders schlechten Tag.'
           },
           {
             question: 'Wie gehe ich mit der Angst um, wegen einer Verweigerung gefeuert zu werden?',
-            answer: 'Mach dir bewusst, dass Fachkräfte gesucht werden. Dokumentiere deine hervorragende Arbeit innerhalb der regulären Zeit. Eine Kündigung wegen verweigerter unbezahlter Dauer-Überstunden ist arbeitsrechtlich sehr angreifbar.'
+            answer: 'Die Angst ist verständlich. Sachlich bleibst du, wenn du festhältst, was du in der regulären Zeit erledigst, und Absprachen kurz schriftlich bestätigst. Was dein Arbeitgeber in deinem Fall darf, klären Betriebsrat, Gewerkschaft oder eine arbeitsrechtliche Beratung.'
           }
         ]
       }
@@ -369,6 +370,7 @@ export const chefCategory = {
   },
   {
     slug: 'mikromanagement',
+    updated: '2026-12-31',
     title: 'Chef ist ein Mikromanager',
     icon: '🕵️',
     summary: 'Ständige Kontrolle und mangelndes Vertrauen ersticken deine Eigeninitiative und machen den Job zur Qual.',
@@ -463,7 +465,7 @@ export const chefCategory = {
         'Beispiel 1: Du merkst, dass der Chef anfängt, in deinen Texten jedes Wort umzudrehen. Deine Reaktion: „Lass uns einmal generell klären: Geht es um inhaltliche Fehler oder um stilistische Präferenzen? Wenn wir das Ziel definieren, kann ich den Text eigenständig fertigstellen.“',
         'Beispiel 2: Der Chef fragt zum dritten Mal am Tag nach dem Status. Deine Antwort: „Alles läuft nach Plan. Ich schlage vor, ich richte dir ein Dashboard/einen Report ein, wo du den Status jederzeit einsehen kannst, ohne dass wir uns dazu extra abstimmen müssen.“'
       ],
-      help: 'Mikromanagement ist belastend, erfordert aber in der Regel keinen Anwalt oder Betriebsrat, es sei denn, es geht in krankhafte Überwachung (z.B. heimliche Software-Überwachung, Kontrolle der Toilettenzeiten) über. In solch extremen Fällen der Persönlichkeitsrechtsverletzung ist der Betriebsrat sofort einzuschalten.',
+      help: 'Mikromanagement ist belastend, braucht aber in der Regel weder Anwalt noch Betriebsrat. Anders ist es, wenn du dich überwacht fühlst, etwa durch heimliche Software oder die Kontrolle von Toilettenzeiten. Dann wende dich an den Betriebsrat oder lass dich arbeitsrechtlich beraten.',
       faqs: [
         {
           question: 'Meint mein Chef das persönlich?',
@@ -490,6 +492,7 @@ export const chefCategory = {
   },
   {
     slug: 'unfaire-behandlung',
+    updated: '2026-12-31',
     title: 'Unfaire Behandlung / Bevorzugung',
     icon: '⚖️',
     summary: 'Du hast das Gefühl, dass mit zweierlei Maß gemessen wird. Andere werden bevorzugt, während du benachteiligt wirst.',
@@ -499,7 +502,7 @@ export const chefCategory = {
       'Unbewusste Voreingenommenheit (Bias) oder Vetternwirtschaft innerhalb der Abteilung.',
       'Der bevorzugte Kollege fordert Vorteile aktiv und lautstark ein, während du still darauf wartest, fair behandelt zu werden.'
     ],
-    safety: 'Wenn die Ungleichbehandlung auf Merkmalen wie Geschlecht, Herkunft, Religion, Alter oder sexueller Orientierung beruht, handelt es sich um Diskriminierung (AGG). Dies ist ein Fall für den Betriebsrat oder rechtliche Schritte.',
+    safety: 'Wenn du vermutest, dass die Ungleichbehandlung mit Geschlecht, Herkunft, Religion, Alter, Behinderung oder sexueller Orientierung zusammenhängt, geht es um mögliche Diskriminierung. Wende dich dann an den Betriebsrat, die Beschwerdestelle deines Arbeitgebers oder die Antidiskriminierungsstelle des Bundes. Diese Seite kann das nicht rechtlich einordnen.',
     one_party: {
       preparation: 'Dokumentiere sachliche Fakten. „Gefühlte“ Unfairness lässt sich schwer argumentieren. Sammle Beweise für ungleiche Ressourcenverteilung oder Projektvergabe.',
       scripts: {
@@ -584,7 +587,7 @@ export const chefCategory = {
         'Beispiel 1: Du gehst bei einer Beförderung leer aus. Dein Gesprächseinstieg: „Ich hatte gehofft, für die Teamleitung infrage zu kommen. Um mich weiterzuentwickeln, brauche ich dein ehrliches Feedback: Welche konkreten Qualifikationen fehlen mir noch im Vergleich zu dem Kollegen, der die Stelle bekommen hat?“',
         'Beispiel 2: Ressourcenverteilung. „Mir ist aufgefallen, dass das Budget für Messebesuche sehr einseitig verteilt ist. Wie können wir sicherstellen, dass hier alle Teammitglieder ähnliche Chancen zur Kundenakquise bekommen?“'
       ],
-      help: 'Wenn die Ungleichbehandlung auf sogenannten geschützten Merkmalen beruht (z.B. Herkunft, Geschlecht, Religion, Behinderung, Alter), handelt es sich um gesetzlich verbotene Diskriminierung (Allgemeines Gleichbehandlungsgesetz, AGG). In einem solchen Fall ist der Gang zum Betriebsrat, zur Gleichstellungsbeauftragten oder eine rechtliche Beratung dringend angeraten. Auch bei systematischer, extremer Bevorzugung, die Züge von Bossing an dir annimmt, solltest du externe Hilfe suchen.',
+      help: 'Wenn du vermutest, dass die Ungleichbehandlung mit Herkunft, Geschlecht, Religion, Behinderung, Alter oder sexueller Orientierung zusammenhängt, geht es um mögliche Diskriminierung. Dann sind der Betriebsrat, die Gleichstellungsbeauftragte, die Antidiskriminierungsstelle des Bundes oder eine rechtliche Beratung die richtigen Anlaufstellen. Diese Seite kann deinen Fall nicht rechtlich einordnen. Auch bei systematischer, extremer Bevorzugung, die Züge von Bossing an dir annimmt, solltest du externe Hilfe suchen.',
       faqs: [
         {
           question: 'Sollte ich mit Kollegen über die unfaire Behandlung sprechen?',
@@ -592,11 +595,11 @@ export const chefCategory = {
         },
         {
           question: 'Was ist, wenn der Chef leugnet, dass er ungleich behandelt?',
-          answer: 'Bleibe bei deinen vorbereiteten Fakten. Argumentiere, dass selbst wenn es keine Absicht ist, die *Wirkung* im Team verheerend ist und transparente Regeln helfen würden.'
+          answer: 'Bleibe bei deinen vorbereiteten Fakten. Argumentiere, dass selbst wenn es keine Absicht ist, die Wirkung im Team verheerend ist und transparente Regeln helfen würden.'
         },
         {
           question: 'Ist Vetternwirtschaft strafbar?',
-          answer: 'Im öffentlichen Dienst gelten strenge Regeln. In der Privatwirtschaft ist es meist „nur“ schlechtes Management, es sei denn, es geht um Compliance-Verstöße (z.B. Auftragsvergabe an Verwandte).'
+          answer: 'Das lässt sich nicht pauschal sagen und hängt vom Einzelfall ab. Diese Seite gibt keine rechtliche Einschätzung. Wenn du einen Regelverstoß vermutest, sind der Betriebsrat, eine Compliance- oder Hinweisgeberstelle im Unternehmen oder eine rechtliche Beratung zuständig.'
         },
         {
           question: 'Wie gehe ich mit dem bevorzugten Kollegen um?',
@@ -732,6 +735,7 @@ export const chefCategory = {
   },
   {
     slug: 'gehalt-abgelehnt',
+    updated: '2026-12-31',
     title: 'Gehaltserhöhung abgelehnt',
     icon: '💸',
     summary: 'Du leistest mehr, aber eine Gehaltserhöhung wird vertröstet, abgelehnt oder mit fadenscheinigen Argumenten abgewiesen.',
@@ -741,7 +745,7 @@ export const chefCategory = {
       'Taktisches Hinhalten: Es wird so lange gespart, bis der Mitarbeiter wirklich mit Kündigung droht.',
       'Du hast deinen gestiegenen Wert (Return on Investment) für das Unternehmen nicht klar genug und nicht mit Zahlen belegt kommuniziert.'
     ],
-    safety: 'Dies ist ein Verhandlungskonflikt. Er wird jedoch zum ernsten Problem, wenn du massiv unterbezahlt bist (z.B. unter Mindestlohn oder signifikant unter Branchenschnitt) und dies zur Ausbeutung führt. Auch der Gender Pay Gap (Frauen verdienen bei gleicher Arbeit weniger) ist ein strukturelles und potenziell rechtliches Problem (Entgelttransparenzgesetz).',
+    safety: 'Dies ist ein Verhandlungskonflikt. Ernst wird es, wenn du deutlich unter dem liegst, was für vergleichbare Arbeit üblich ist, oder wenn du vermutest, dass du wegen deines Geschlechts weniger verdienst. Dann helfen Betriebsrat, Gewerkschaft oder eine rechtliche Beratung weiter.',
     one_party: {
       preparation: 'Sammle Fakten: Wie viel Prozent mehr Umsatz hast du generiert? Wie viele Stunden hast du gespart? Informiere dich über marktübliche Gehälter in deiner Position.',
       scripts: {
@@ -826,7 +830,7 @@ export const chefCategory = {
         'Beispiel 1: Der Chef sagt, es ist kein Geld da. Du antwortest: „Ich verstehe die Budgetlage. Um meine gewachsene Verantwortung dennoch wertzuschätzen: Können wir uns auf drei zusätzliche Urlaubstage und zwei feste Homeoffice-Tage pro Woche einigen?“',
         'Beispiel 2: Der Chef vertröstet auf nächstes Jahr. Deine Antwort: „Ich arbeite gern auf Ziele hin. Lass uns jetzt die Kriterien schriftlich festhalten, die ich erfüllen muss, damit die Gehaltserhöhung am 1. Januar automatisch in Kraft tritt.“'
       ],
-      help: 'Solltest du feststellen, dass Kollegen mit gleicher Qualifikation und Erfahrung (besonders bei unterschiedlichem Geschlecht) für die exakt gleiche Arbeit deutlich mehr verdienen, könnte ein Verstoß gegen das Entgelttransparenzgesetz vorliegen. In diesem Fall kann es ratsam sein, sich rechtlich beraten zu lassen (Gewerkschaft, Fachanwalt). Wenn ein Unternehmen dauerhaft (über mehrere Jahre) keine Anpassung zulässt, ist der Wechsel zu einem anderen Arbeitgeber oft die effektivste Maßnahme für einen Gehaltssprung.',
+      help: 'Solltest du feststellen, dass Kollegen mit gleicher Qualifikation und Erfahrung (besonders bei unterschiedlichem Geschlecht) für die exakt gleiche Arbeit deutlich mehr verdienen, lass dich beraten, zum Beispiel beim Betriebsrat, bei deiner Gewerkschaft oder anwaltlich. Wenn ein Unternehmen dauerhaft (über mehrere Jahre) keine Anpassung zulässt, ist der Wechsel zu einem anderen Arbeitgeber oft die effektivste Maßnahme für einen Gehaltssprung.',
       faqs: [
         {
           question: 'Wann ist der beste Zeitpunkt für eine Gehaltsverhandlung?',

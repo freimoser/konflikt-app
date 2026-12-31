@@ -21,7 +21,7 @@ export default {
     causes: 'Erwartungsdruck, alte Themen, Alkohol: Warum Feste eskalieren',
     mistakes: 'Die Aussprache am Festtisch und andere Fehler, die nachwirken',
     strategy: 'Konflikte vor dem Fest klären und den Festtag entlasten',
-    examples: 'Wie Anna, Kevin und Miriam ihre Familienfeste entschärft haben',
+    examples: 'Drei Beispiele: So werden Familienfeste entspannter',
     help: 'Wann Mediation hilft und wann du einem Fest fernbleiben darfst',
   },
   'geschwister/funkstille': {

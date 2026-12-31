@@ -13,7 +13,7 @@ export default {
     causes: 'Was hinter Trödeln und Widerstand bei Hausaufgaben steckt',
     mistakes: 'Vorsagen, vergleichen, nur nach Noten fragen',
     strategy: 'Fester Rahmen, klare Rollen: Wem gehören die Hausaufgaben?',
-    examples: 'Erst Pause, dann Aufgaben: Was drei Familien geändert haben',
+    examples: 'Erst Pause, dann Aufgaben: drei Beispiele',
     help: 'Schulangst, Bauchweh, Mobbing: Wenn mehr dahintersteckt',
   },
   'kinder/respektloser-ton': {

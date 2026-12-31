@@ -29,7 +29,7 @@ export default {
     causes: 'Warum manche Nachbar:innen jedes Geräusch bemerken',
     mistakes: 'Abwehren, entschuldigen, zurückschlagen: drei Sackgassen',
     strategy: 'Beschwerden sortieren, Kleines ändern, dann ruhig reden',
-    examples: 'Kinderlärm, Spätschicht, Besuch: Wie Betroffene reagiert haben',
+    examples: 'Kinderlärm, Spätschicht, Besuch: drei Beispiele',
     help: 'Wenn Beschwerden in Schikane kippen: Verwaltung, Schlichtung, 110',
   },
 };

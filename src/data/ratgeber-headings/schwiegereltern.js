@@ -29,7 +29,7 @@ export default {
     causes: 'Warum es so schwer ist, den eigenen Eltern zu widersprechen',
     mistakes: 'Muttersöhnchen-Vorwurf, Ultimatum, Stellvertreterkampf',
     strategy: 'Als Team auftreten: kleine, konkrete Bitten statt großer Appelle',
-    examples: 'Was Miriam, Tobias und Jana über Loyalität gelernt haben',
+    examples: 'Drei Beispiele zum Thema Loyalität',
     help: 'Paarberatung bei Loyalitätskonflikten, Schutz bei Kontrolle',
   },
   'schwiegereltern/feiertage-aufteilen': {

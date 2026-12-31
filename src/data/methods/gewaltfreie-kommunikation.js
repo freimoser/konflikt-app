@@ -1,6 +1,6 @@
 export default {
   published: '2026-09-30',
-  updated: '2026-10-26',
+  updated: '2026-11-29',
   slug: 'gewaltfreie-kommunikation',
   title: 'Gewaltfreie Kommunikation',
   seoTitle: 'Gewaltfreie Kommunikation mit Beispielen', // <title> (≤ 44 Zeichen), Suchbegriff vorn
