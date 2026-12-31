@@ -1012,3 +1012,8 @@ Trainer-Fokus, Quellen bei Themen. Nutzerseitig: Cloudflare TLS 1.2, GSC-Export,
 - Bewusst nicht geändert: Reihenfolge „Ursache, dann Lösung“ in den Ratgeber-Kurzantworten. Der Ratgeber beantwortet die Warum-Frage,
   der Gesprächsplan die Was-sage-ich-Frage; gleiche Antworten würden die beiden Seiten je Konflikt einander angleichen.
 - Nicht geändert ohne Freigabe: Hilfetelefone für AT/CH (Frauenhelpline, Opferhilfe) – Nummern stehen nicht auf der geprüften Liste.
+
+### Durchlauf 5 (31.12.) – Grundlage bei Themen
+- 14 Themen-Artikel ohne eigene Quellen zeigen jetzt „Grundlage dieses Artikels“: keine Studien oder Statistiken, angewandte Methoden
+  verlinkt, Quellen dort. Vorher per Skript geprüft: In diesen 14 Artikeln stehen keine Studien-, Prozent- oder Jahresangaben.
+  Keine neuen Quellen erfunden.
